@@ -1,0 +1,34 @@
+name: build-test
+
+on: 
+  push:
+    branches:
+    - '**'
+    - '!preview'
+    - '!develop'
+    - '!master'
+
+jobs:
+  build-test:
+
+    runs-on: ubuntu-latest
+
+    steps:
+    - uses: actions/checkout@v3
+    - name: Setup .NET
+      uses: actions/setup-dotnet@v3
+      with:
+        dotnet-version: |
+            2.1.x
+            3.1.x
+        source-url: https://nuget.pkg.github.com/wuit-ea-dras-v2/index.json
+      env:
+        NUGET_AUTH_TOKEN: ${{secrets.READ_PACKAGES_TOKEN}}
+    - name: Clean Working Directory
+      run: dotnet clean --configuration Release
+    - name: Restore dependencies
+      run: dotnet restore ./EA.Maximo.sln
+    - name: Build
+      run: dotnet build src/EA.Maximo/EA.Maximo.csproj --no-restore --configuration Release
+    - name: Test
+      run: dotnet test tests/EA.Maximo.Tests/EA.Maximo.Tests.csproj --no-restore --verbosity normal

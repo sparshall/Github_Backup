@@ -1,0 +1,1071 @@
+﻿{
+    "meta": {
+        "TotalRecords": 5764,
+        "TotalPages": 385,
+        "RecordsPerPage": 15,
+        "PageNumber": 1,
+        "ActualRecordsThisRequest": 15
+    },
+   
+    "appointees": [
+        {
+            "AcademicAppointeeReference": [
+                {
+                    "IDType": "Employee_ID",
+                    "Value": "014542"
+                }
+            ],
+            "Name": {
+                "Prefix": "Dr.",
+                "FirstName": "Timmy",
+                "MiddleName": "J",
+                "LastName": "Turner",
+                "Suffix": null,
+                "PreferredFirstName": "Tim-Tim"
+            },
+            "PersonalInformation": {
+                "Gender": "Male",
+                "DateOfBirth": "1901-07-01",
+                "MaritalStatusDate": null,
+                "Ethnicity": "White_United_States_of_America",
+                "CitizenshipCode": "Citizen_United_States_of_America"
+            },
+            "IdentificationInformation": {
+                "National": null,
+                "Visas": null
+            },
+            "Appointment": [
+                {
+                    "AppointmentID": "ACADEMIC_APPOINTMENT_TRACK-6-501",
+                    "PositionID": null,
+                    "TrackTypeReference": "NA",
+                    "AppointmentIdentifierReference": "Administrative",
+                    "AcademicUnitReference": "AU100062",
+                    "AppointmentStartDate": "2002-07-01",
+                    "AppointmentEndDate": null,
+                    "TenureAwardDate": null,
+                    "TenureHomeReference": null,
+                    "TenureStatusReference": null,
+                    "RosterPercent": "0",
+                    "RankReference": "Professor",
+                    "ConstructedTitle": "Professor",
+                    "AppointmentTitle": "Head of the Department of Surgery"
+                },
+                {
+                    "AppointmentID": "ACADEMIC_APPOINTMENT_TRACK-6-502",
+                    "PositionID": null,
+                    "TrackTypeReference": "NA",
+                    "AppointmentIdentifierReference": "Named_Professorship",
+                    "AcademicUnitReference": "AU100041",
+                    "AppointmentStartDate": "1999-07-01",
+                    "AppointmentEndDate": null,
+                    "TenureAwardDate": null,
+                    "TenureHomeReference": null,
+                    "TenureStatusReference": null,
+                    "RosterPercent": "0",
+                    "RankReference": "Professor",
+                    "ConstructedTitle": "Professor",
+                    "AppointmentTitle": "Spencer T. and Ann W. Olin Distinguished Professor"
+                },
+                {
+                    "AppointmentID": "ACADEMIC_APPOINTMENT_TRACK-6-503",
+                    "PositionID": "P100000524",
+                    "TrackTypeReference": "Investigator",
+                    "AppointmentIdentifierReference": "Primary",
+                    "AcademicUnitReference": "AU100062",
+                    "AppointmentStartDate": "2010-07-01",
+                    "AppointmentEndDate": null,
+                    "TenureAwardDate": "1998-03-06",
+                    "TenureHomeReference": "AU100062",
+                    "TenureStatusReference": "Tenured",
+                    "RosterPercent": "0.5",
+                    "RankReference": "Professor",
+                    "ConstructedTitle": "Professor",
+                    "AppointmentTitle": "Bixby Professor of Surgery (General Surgery)"
+                },
+                {
+                    "AppointmentID": "ACADEMIC_APPOINTMENT_TRACK-6-504",
+                    "PositionID": null,
+                    "TrackTypeReference": "NA",
+                    "AppointmentIdentifierReference": "Title_of_Standing",
+                    "AcademicUnitReference": "AU100057",
+                    "AppointmentStartDate": "2002-07-01",
+                    "AppointmentEndDate": null,
+                    "TenureAwardDate": null,
+                    "TenureHomeReference": null,
+                    "TenureStatusReference": null,
+                    "RosterPercent": "0",
+                    "RankReference": "Professor",
+                    "ConstructedTitle": "Professor",
+                    "AppointmentTitle": "Professor of Pathology and Immunology"
+                },
+                {
+                    "AppointmentID": "ACADEMIC_APPOINTMENT_TRACK-6-7122",
+                    "PositionID": null,
+                    "TrackTypeReference": "Teaching",
+                    "AppointmentIdentifierReference": null,
+                    "AcademicUnitReference": null,
+                    "AppointmentStartDate": "2020-01-02",
+                    "AppointmentEndDate": null,
+                    "TenureAwardDate": null,
+                    "TenureHomeReference": null,
+                    "TenureStatusReference": null,
+                    "RosterPercent": "0",
+                    "RankReference": null,
+                    "ConstructedTitle": null,
+                    "AppointmentTitle": null
+                }
+            ]
+        },
+        {
+            "AcademicAppointeeReference": [
+                {
+                    "IDType": "Employee_ID",
+                    "Value": "400013"
+                }
+            ],
+            "Name": {
+                "Prefix": null,
+                "FirstName": "Jackie",
+                "MiddleName": null,
+                "LastName": "Chan",
+                "Suffix": null,
+                "PreferredFirstName": "Jackie"
+            },
+            "PersonalInformation": {
+                "Gender": null,
+                "DateOfBirth": null,
+                "MaritalStatusDate": null,
+                "Ethnicity": null,
+                "CitizenshipCode": null
+            },
+            "IdentificationInformation": {
+                "National": null,
+                "Visas": null
+            },
+            "Appointment": [
+                {
+                    "AppointmentID": "ACADEMIC_APPOINTMENT_TRACK-6-2",
+                    "PositionID": "P100051010",
+                    "TrackTypeReference": "Tenure",
+                    "AppointmentIdentifierReference": "Pending",
+                    "AcademicUnitReference": "AU100062",
+                    "AppointmentStartDate": "2019-07-01",
+                    "AppointmentEndDate": null,
+                    "TenureAwardDate": null,
+                    "TenureHomeReference": "AU100062",
+                    "TenureStatusReference": "Tenure_Track",
+                    "RosterPercent": "1",
+                    "RankReference": "Professor",
+                    "ConstructedTitle": null,
+                    "AppointmentTitle": "Professor of Surgery"
+                },
+                {
+                    "AppointmentID": "ACADEMIC_APPOINTMENT_TRACK-6-7069",
+                    "PositionID": null,
+                    "TrackTypeReference": "Tenure",
+                    "AppointmentIdentifierReference": "Title_of_Standing",
+                    "AcademicUnitReference": "AU100062",
+                    "AppointmentStartDate": "2019-11-01",
+                    "AppointmentEndDate": null,
+                    "TenureAwardDate": null,
+                    "TenureHomeReference": "AU100062",
+                    "TenureStatusReference": "Tenure_Track",
+                    "RosterPercent": "0",
+                    "RankReference": null,
+                    "ConstructedTitle": null,
+                    "AppointmentTitle": "XXX Test"
+                }
+            ]
+        },
+        {
+            "AcademicAppointeeReference": [
+                {
+                    "IDType": "Academic_Affiliate_ID",
+                    "Value": "400008"
+                }
+            ],
+            "Name": {
+                "Prefix": null,
+                "FirstName": "Mark",
+                "MiddleName": "H",
+                "LastName": "Wahlberg",
+                "Suffix": null,
+                "PreferredFirstName": "Marky Mark"
+            },
+            "PersonalInformation": {
+                "Gender": "Male",
+                "DateOfBirth": "1908-11-02",
+                "MaritalStatusDate": null,
+                "Ethnicity": "White_United_States_of_America",
+                "CitizenshipCode": null
+            },
+            "IdentificationInformation": {
+                "National": null,
+                "Visas": null
+            },
+            "Appointment": [
+                {
+                    "AppointmentID": "ACADEMIC_APPOINTMENT_TRACK-6-7162",
+                    "PositionID": null,
+                    "TrackTypeReference": "NA",
+                    "AppointmentIdentifierReference": "Voluntary",
+                    "AcademicUnitReference": "AU100075",
+                    "AppointmentStartDate": "2019-09-16",
+                    "AppointmentEndDate": null,
+                    "TenureAwardDate": null,
+                    "TenureHomeReference": null,
+                    "TenureStatusReference": null,
+                    "RosterPercent": "1",
+                    "RankReference": null,
+                    "ConstructedTitle": null,
+                    "AppointmentTitle": "Professor in Medicine"
+                },
+                {
+                    "AppointmentID": "ACADEMIC_APPOINTMENT_TRACK-6-12",
+                    "PositionID": null,
+                    "TrackTypeReference": "NA",
+                    "AppointmentIdentifierReference": "Visiting",
+                    "AcademicUnitReference": "AU100037",
+                    "AppointmentStartDate": "2019-10-01",
+                    "AppointmentEndDate": "2020-06-30",
+                    "TenureAwardDate": null,
+                    "TenureHomeReference": null,
+                    "TenureStatusReference": null,
+                    "RosterPercent": "0",
+                    "RankReference": null,
+                    "ConstructedTitle": null,
+                    "AppointmentTitle": "Visiting Professor"
+                }
+            ]
+        },
+        {
+            "AcademicAppointeeReference": [
+                {
+                    "IDType": "Academic_Affiliate_ID",
+                    "Value": "400050"
+                }
+            ],
+            "Name": {
+                "Prefix": null,
+                "FirstName": "Ada",
+                "MiddleName": "L",
+                "LastName": "Mae",
+                "Suffix": null,
+                "PreferredFirstName": "Ada-Mae"
+            },
+            "PersonalInformation": {
+                "Gender": null,
+                "DateOfBirth": null,
+                "MaritalStatusDate": null,
+                "Ethnicity": null,
+                "CitizenshipCode": null
+            },
+            "IdentificationInformation": {
+                "National": null,
+                "Visas": null
+            },
+            "Appointment": [
+                {
+                    "AppointmentID": "ACADEMIC_APPOINTMENT_TRACK-6-13",
+                    "PositionID": null,
+                    "TrackTypeReference": "NA",
+                    "AppointmentIdentifierReference": "Visiting",
+                    "AcademicUnitReference": "AU100038",
+                    "AppointmentStartDate": "2019-10-01",
+                    "AppointmentEndDate": null,
+                    "TenureAwardDate": null,
+                    "TenureHomeReference": null,
+                    "TenureStatusReference": null,
+                    "RosterPercent": "0",
+                    "RankReference": null,
+                    "ConstructedTitle": null,
+                    "AppointmentTitle": "Professor"
+                }
+            ]
+        },
+        {
+            "AcademicAppointeeReference": [
+                {
+                    "IDType": "Employee_ID",
+                    "Value": "400069"
+                }
+            ],
+            "Name": {
+                "Prefix": null,
+                "FirstName": "Ben",
+                "MiddleName": null,
+                "LastName": "Affleck",
+                "Suffix": null,
+                "PreferredFirstName": "Big Ben"
+            },
+            "PersonalInformation": {
+                "Gender": "Male",
+                "DateOfBirth": "1900-11-02",
+                "MaritalStatusDate": null,
+                "Ethnicity": "Not_Specified_United_States_of_America",
+                "CitizenshipCode": "Citizen_United_States_of_America"
+            },
+            "IdentificationInformation": {
+                "National": null,
+                "Visas": null
+            },
+            "Appointment": [
+                {
+                    "AppointmentID": "ACADEMIC_APPOINTMENT_TRACK-6-14",
+                    "PositionID": null,
+                    "TrackTypeReference": "Tenure",
+                    "AppointmentIdentifierReference": "Primary",
+                    "AcademicUnitReference": "AU100027",
+                    "AppointmentStartDate": "2019-07-01",
+                    "AppointmentEndDate": null,
+                    "TenureAwardDate": null,
+                    "TenureHomeReference": "AU100027",
+                    "TenureStatusReference": "Tenure_Track",
+                    "RosterPercent": "0",
+                    "RankReference": "Professor",
+                    "ConstructedTitle": null,
+                    "AppointmentTitle": "Das Family Distinguished Professor of Electrical Engineering (Das Family Distinguished Career Development Professor)"
+                }
+            ]
+        },
+        {
+            "AcademicAppointeeReference": [
+                {
+                    "IDType": "Employee_ID",
+                    "Value": "314932"
+                }
+            ],
+            "Name": {
+                "Prefix": "Dr.",
+                "FirstName": "Air",
+                "MiddleName": null,
+                "LastName": "Wind&Fire",
+                "Suffix": null,
+                "PreferredFirstName": "Air"
+            },
+            "PersonalInformation": {
+                "Gender": "Male",
+                "DateOfBirth": "1901-09-10",
+                "MaritalStatusDate": "2005-11-01",
+                "Ethnicity": "White_United_States_of_America",
+                "CitizenshipCode": "Citizen_United_States_of_America"
+            },
+            "IdentificationInformation": {
+                "National": null,
+                "Visas": null
+            },
+            "Appointment": [
+                {
+                    "AppointmentID": "ACADEMIC_APPOINTMENT_TRACK-6-15",
+                    "PositionID": "P100009184",
+                    "TrackTypeReference": "Tenure",
+                    "AppointmentIdentifierReference": "Primary",
+                    "AcademicUnitReference": "AU100023",
+                    "AppointmentStartDate": "2010-01-01",
+                    "AppointmentEndDate": null,
+                    "TenureAwardDate": "2010-01-01",
+                    "TenureHomeReference": "AU100023",
+                    "TenureStatusReference": "Tenured",
+                    "RosterPercent": "1",
+                    "RankReference": "Professor",
+                    "ConstructedTitle": null,
+                    "AppointmentTitle": "Eugene and Martha Lohman Professor of Electrical Engineering"
+                },
+                {
+                    "AppointmentID": "ACADEMIC_APPOINTMENT_TRACK-6-3245",
+                    "PositionID": "P100009184",
+                    "TrackTypeReference": "Tenure",
+                    "AppointmentIdentifierReference": "Primary",
+                    "AcademicUnitReference": "AU100023",
+                    "AppointmentStartDate": "2006-01-01",
+                    "AppointmentEndDate": null,
+                    "TenureAwardDate": "2006-01-01",
+                    "TenureHomeReference": "AU100023",
+                    "TenureStatusReference": "Tenured",
+                    "RosterPercent": "1",
+                    "RankReference": "Professor",
+                    "ConstructedTitle": "Professor",
+                    "AppointmentTitle": "The Eugene and Martha Lohman Professor of Electrical Engineering"
+                },
+                {
+                    "AppointmentID": "ACADEMIC_APPOINTMENT_TRACK-6-3246",
+                    "PositionID": null,
+                    "TrackTypeReference": "NA",
+                    "AppointmentIdentifierReference": "Title_of_Standing",
+                    "AcademicUnitReference": "AU100018",
+                    "AppointmentStartDate": "2017-03-20",
+                    "AppointmentEndDate": null,
+                    "TenureAwardDate": null,
+                    "TenureHomeReference": null,
+                    "TenureStatusReference": null,
+                    "RosterPercent": "0",
+                    "RankReference": "Professor",
+                    "ConstructedTitle": "Professor",
+                    "AppointmentTitle": "Professor of Computer Science and Engineering"
+                },
+                {
+                    "AppointmentID": "ACADEMIC_APPOINTMENT_TRACK-6-3247",
+                    "PositionID": null,
+                    "TrackTypeReference": "NA",
+                    "AppointmentIdentifierReference": "Title_of_Standing",
+                    "AcademicUnitReference": "AU100041",
+                    "AppointmentStartDate": "2017-07-01",
+                    "AppointmentEndDate": null,
+                    "TenureAwardDate": null,
+                    "TenureHomeReference": null,
+                    "TenureStatusReference": null,
+                    "RosterPercent": "0",
+                    "RankReference": "Professor",
+                    "ConstructedTitle": "Professor",
+                    "AppointmentTitle": "Professor of Biostatistics"
+                }
+            ]
+        },
+        {
+            "AcademicAppointeeReference": [
+                {
+                    "IDType": "Employee_ID",
+                    "Value": "400023"
+                }
+            ],
+            "Name": {
+                "Prefix": null,
+                "FirstName": "Pumba",
+                "MiddleName": null,
+                "LastName": "Pig",
+                "Suffix": null,
+                "PreferredFirstName": "Pumba"
+            },
+            "PersonalInformation": {
+                "Gender": "Female",
+                "DateOfBirth": "2000-10-10",
+                "MaritalStatusDate": null,
+                "Ethnicity": "Not_Specified_United_States_of_America",
+                "CitizenshipCode": "Citizen_United_States_of_America"
+            },
+            "IdentificationInformation": {
+                "National": null,
+                "Visas": null
+            },
+            "Appointment": [
+                {
+                    "AppointmentID": "ACADEMIC_APPOINTMENT_TRACK-6-16",
+                    "PositionID": null,
+                    "TrackTypeReference": "Tenure",
+                    "AppointmentIdentifierReference": "Primary",
+                    "AcademicUnitReference": "AU100031",
+                    "AppointmentStartDate": "2019-10-25",
+                    "AppointmentEndDate": null,
+                    "TenureAwardDate": null,
+                    "TenureHomeReference": "AU100031",
+                    "TenureStatusReference": "Tenure_Track",
+                    "RosterPercent": "0",
+                    "RankReference": "Assistant_Professor",
+                    "ConstructedTitle": null,
+                    "AppointmentTitle": "Assistant Professor"
+                }
+            ]
+        },
+        {
+            "AcademicAppointeeReference": [
+                {
+                    "IDType": "Employee_ID",
+                    "Value": "074160"
+                }
+            ],
+            "Name": {
+                "Prefix": "Dr.",
+                "FirstName": "Charles",
+                "MiddleName": "L",
+                "LastName": "Xavier",
+                "Suffix": null,
+                "PreferredFirstName": "Professor"
+            },
+            "PersonalInformation": {
+                "Gender": "Male",
+                "DateOfBirth": "1902-06-22",
+                "MaritalStatusDate": null,
+                "Ethnicity": "White_United_States_of_America",
+                "CitizenshipCode": "Citizen_United_States_of_America"
+            },
+            "IdentificationInformation": {
+                "National": null,
+                "Visas": null
+            },
+            "Appointment": [
+                {
+                    "AppointmentID": "ACADEMIC_APPOINTMENT_TRACK-6-17",
+                    "PositionID": "P100004733",
+                    "TrackTypeReference": "Tenure",
+                    "AppointmentIdentifierReference": "Primary",
+                    "AcademicUnitReference": "AU100059",
+                    "AppointmentStartDate": "2019-09-01",
+                    "AppointmentEndDate": null,
+                    "TenureAwardDate": "2019-11-03",
+                    "TenureHomeReference": "AU100059",
+                    "TenureStatusReference": "Tenured",
+                    "RosterPercent": "1",
+                    "RankReference": "Professor",
+                    "ConstructedTitle": null,
+                    "AppointmentTitle": "Professor"
+                },
+                {
+                    "AppointmentID": "ACADEMIC_APPOINTMENT_TRACK-6-19",
+                    "PositionID": null,
+                    "TrackTypeReference": "NA",
+                    "AppointmentIdentifierReference": "Title_of_Standing",
+                    "AcademicUnitReference": "AU100059",
+                    "AppointmentStartDate": "2020-01-01",
+                    "AppointmentEndDate": null,
+                    "TenureAwardDate": null,
+                    "TenureHomeReference": null,
+                    "TenureStatusReference": null,
+                    "RosterPercent": "0",
+                    "RankReference": null,
+                    "ConstructedTitle": null,
+                    "AppointmentTitle": "TEst"
+                },
+                {
+                    "AppointmentID": "ACADEMIC_APPOINTMENT_TRACK-6-21",
+                    "PositionID": null,
+                    "TrackTypeReference": "NA",
+                    "AppointmentIdentifierReference": "Honorary",
+                    "AcademicUnitReference": "AU100059",
+                    "AppointmentStartDate": "2019-12-01",
+                    "AppointmentEndDate": null,
+                    "TenureAwardDate": null,
+                    "TenureHomeReference": null,
+                    "TenureStatusReference": null,
+                    "RosterPercent": "0",
+                    "RankReference": null,
+                    "ConstructedTitle": null,
+                    "AppointmentTitle": "Test Xyz"
+                },
+                {
+                    "AppointmentID": "ACADEMIC_APPOINTMENT_TRACK-6-18",
+                    "PositionID": null,
+                    "TrackTypeReference": "NA",
+                    "AppointmentIdentifierReference": null,
+                    "AcademicUnitReference": null,
+                    "AppointmentStartDate": "2020-01-01",
+                    "AppointmentEndDate": null,
+                    "TenureAwardDate": null,
+                    "TenureHomeReference": null,
+                    "TenureStatusReference": null,
+                    "RosterPercent": "0",
+                    "RankReference": null,
+                    "ConstructedTitle": null,
+                    "AppointmentTitle": null
+                },
+                {
+                    "AppointmentID": "ACADEMIC_APPOINTMENT_TRACK-6-1911",
+                    "PositionID": null,
+                    "TrackTypeReference": "NA",
+                    "AppointmentIdentifierReference": "Administrative",
+                    "AcademicUnitReference": "AU100059",
+                    "AppointmentStartDate": "2003-07-01",
+                    "AppointmentEndDate": null,
+                    "TenureAwardDate": null,
+                    "TenureHomeReference": null,
+                    "TenureStatusReference": null,
+                    "RosterPercent": "0",
+                    "RankReference": "Professor",
+                    "ConstructedTitle": "Professor",
+                    "AppointmentTitle": "Head of the Department of Psychiatry"
+                },
+                {
+                    "AppointmentID": "ACADEMIC_APPOINTMENT_TRACK-6-1912",
+                    "PositionID": "P100004733",
+                    "TrackTypeReference": "Investigator",
+                    "AppointmentIdentifierReference": "Primary",
+                    "AcademicUnitReference": "AU100059",
+                    "AppointmentStartDate": "2002-07-01",
+                    "AppointmentEndDate": null,
+                    "TenureAwardDate": "1990-07-01",
+                    "TenureHomeReference": "AU100059",
+                    "TenureStatusReference": "Tenured",
+                    "RosterPercent": "1",
+                    "RankReference": "Professor",
+                    "ConstructedTitle": "Professor",
+                    "AppointmentTitle": "Samuel B. Guze Professor of Psychiatry"
+                },
+                {
+                    "AppointmentID": "ACADEMIC_APPOINTMENT_TRACK-6-1913",
+                    "PositionID": null,
+                    "TrackTypeReference": "NA",
+                    "AppointmentIdentifierReference": "Title_of_Standing",
+                    "AcademicUnitReference": "AU100051",
+                    "AppointmentStartDate": "2020-02-01",
+                    "AppointmentEndDate": null,
+                    "TenureAwardDate": null,
+                    "TenureHomeReference": null,
+                    "TenureStatusReference": null,
+                    "RosterPercent": "0",
+                    "RankReference": "Professor",
+                    "ConstructedTitle": "Professor",
+                    "AppointmentTitle": "Professor of Neuroscience"
+                }
+            ]
+        },
+        {
+            "AcademicAppointeeReference": [
+                {
+                    "IDType": "Employee_ID",
+                    "Value": "374094"
+                }
+            ],
+            "Name": {
+                "Prefix": "Dr.",
+                "FirstName": "Eve",
+                "MiddleName": "Marie",
+                "LastName": "Adams",
+                "Suffix": null,
+                "PreferredFirstName": "Eve"
+            },
+            "PersonalInformation": {
+                "Gender": "Female",
+                "DateOfBirth": "0009-12-06",
+                "MaritalStatusDate": "2017-07-19",
+                "Ethnicity": "White_United_States_of_America",
+                "CitizenshipCode": "Citizen_United_States_of_America"
+            },
+            "IdentificationInformation": {
+                "National": null,
+                "Visas": null
+            },
+            "Appointment": [
+                {
+                    "AppointmentID": "ACADEMIC_APPOINTMENT_TRACK-6-22",
+                    "PositionID": null,
+                    "TrackTypeReference": "Clinician",
+                    "AppointmentIdentifierReference": "Primary",
+                    "AcademicUnitReference": "AU100041",
+                    "AppointmentStartDate": "2019-10-01",
+                    "AppointmentEndDate": null,
+                    "TenureAwardDate": null,
+                    "TenureHomeReference": null,
+                    "TenureStatusReference": null,
+                    "RosterPercent": "0",
+                    "RankReference": "Professor",
+                    "ConstructedTitle": null,
+                    "AppointmentTitle": "Professor"
+                },
+                {
+                    "AppointmentID": "ACADEMIC_APPOINTMENT_TRACK-6-4771",
+                    "PositionID": "P100038684",
+                    "TrackTypeReference": "NA",
+                    "AppointmentIdentifierReference": "Administrative",
+                    "AcademicUnitReference": "AU100041",
+                    "AppointmentStartDate": "2017-09-01",
+                    "AppointmentEndDate": null,
+                    "TenureAwardDate": null,
+                    "TenureHomeReference": null,
+                    "TenureStatusReference": null,
+                    "RosterPercent": "0.8",
+                    "RankReference": "Professor",
+                    "ConstructedTitle": "Professor",
+                    "AppointmentTitle": "Sr Associate Dean for Education"
+                },
+                {
+                    "AppointmentID": "ACADEMIC_APPOINTMENT_TRACK-6-4772",
+                    "PositionID": "P100024004",
+                    "TrackTypeReference": "Clinician",
+                    "AppointmentIdentifierReference": "Primary",
+                    "AcademicUnitReference": "AU100048",
+                    "AppointmentStartDate": "2018-06-13",
+                    "AppointmentEndDate": null,
+                    "TenureAwardDate": null,
+                    "TenureHomeReference": null,
+                    "TenureStatusReference": null,
+                    "RosterPercent": "0.2",
+                    "RankReference": "Professor",
+                    "ConstructedTitle": "Professor",
+                    "AppointmentTitle": "Carol B and Jerome T Loeb Professor of Medical Education"
+                }
+            ]
+        },
+        {
+            "AcademicAppointeeReference": [
+                {
+                    "IDType": "Employee_ID",
+                    "Value": "360124"
+                }
+            ],
+            "Name": {
+                "Prefix": null,
+                "FirstName": "Lori",
+                "MiddleName": "Ann",
+                "LastName": "Harvey",
+                "Suffix": null,
+                "PreferredFirstName": "Lori"
+            },
+            "PersonalInformation": {
+                "Gender": "Female",
+                "DateOfBirth": "1902-12-01",
+                "MaritalStatusDate": "2015-05-05",
+                "Ethnicity": "White_United_States_of_America",
+                "CitizenshipCode": "Citizen_United_States_of_America"
+            },
+            "IdentificationInformation": {
+                "National": null,
+                "Visas": null
+            },
+            "Appointment": [
+                {
+                    "AppointmentID": "ACADEMIC_APPOINTMENT_TRACK-6-23",
+                    "PositionID": "P100017153",
+                    "TrackTypeReference": "Tenure",
+                    "AppointmentIdentifierReference": "Primary",
+                    "AcademicUnitReference": "AU100021",
+                    "AppointmentStartDate": "2015-09-01",
+                    "AppointmentEndDate": null,
+                    "TenureAwardDate": "2015-09-01",
+                    "TenureHomeReference": "AU100021",
+                    "TenureStatusReference": "Tenured",
+                    "RosterPercent": "1",
+                    "RankReference": "Professor",
+                    "ConstructedTitle": null,
+                    "AppointmentTitle": "Professor of Biomedical Engineering"
+                },
+                {
+                    "AppointmentID": "ACADEMIC_APPOINTMENT_TRACK-6-7160",
+                    "PositionID": "P100036929",
+                    "TrackTypeReference": "NA",
+                    "AppointmentIdentifierReference": "Administrative",
+                    "AcademicUnitReference": "AU100021",
+                    "AppointmentStartDate": "2017-07-01",
+                    "AppointmentEndDate": null,
+                    "TenureAwardDate": null,
+                    "TenureHomeReference": null,
+                    "TenureStatusReference": null,
+                    "RosterPercent": "0",
+                    "RankReference": "Chair",
+                    "ConstructedTitle": null,
+                    "AppointmentTitle": "Chair of Biomedical Engineering"
+                },
+                {
+                    "AppointmentID": "ACADEMIC_APPOINTMENT_TRACK-6-24",
+                    "PositionID": null,
+                    "TrackTypeReference": "Tenure",
+                    "AppointmentIdentifierReference": "Named_Professorship",
+                    "AcademicUnitReference": "AU100021",
+                    "AppointmentStartDate": "2018-07-01",
+                    "AppointmentEndDate": null,
+                    "TenureAwardDate": "2015-09-01",
+                    "TenureHomeReference": "AU100021",
+                    "TenureStatusReference": "Tenured",
+                    "RosterPercent": "0",
+                    "RankReference": "Professor",
+                    "ConstructedTitle": null,
+                    "AppointmentTitle": "Lucy and Stanley Lopata Distinguished Professor of Biomedical Engineering"
+                }
+            ]
+        },
+        {
+            "AcademicAppointeeReference": [
+                {
+                    "IDType": "Employee_ID",
+                    "Value": "037641"
+                }
+            ],
+            "Name": {
+                "Prefix": "Dr.",
+                "FirstName": "Paul",
+                "MiddleName": "H",
+                "LastName": "Blart",
+                "Suffix": null,
+                "PreferredFirstName": "Security"
+            },
+            "PersonalInformation": {
+                "Gender": "Male",
+                "DateOfBirth": "1903-01-13",
+                "MaritalStatusDate": null,
+                "Ethnicity": "White_United_States_of_America",
+                "CitizenshipCode": "Naturalized_Citizen_United_States_of_America"
+            },
+            "IdentificationInformation": {
+                "National": null,
+                "Visas": null
+            },
+            "Appointment": [
+                {
+                    "AppointmentID": "ACADEMIC_APPOINTMENT_TRACK-6-25",
+                    "PositionID": null,
+                    "TrackTypeReference": "Investigator",
+                    "AppointmentIdentifierReference": "Primary",
+                    "AcademicUnitReference": "AU100051",
+                    "AppointmentStartDate": "2020-01-01",
+                    "AppointmentEndDate": null,
+                    "TenureAwardDate": null,
+                    "TenureHomeReference": "AU100051",
+                    "TenureStatusReference": "Tenure_Track",
+                    "RosterPercent": "0",
+                    "RankReference": "Professor",
+                    "ConstructedTitle": null,
+                    "AppointmentTitle": "Alumni Endowed Professor of Neuroscience"
+                },
+                {
+                    "AppointmentID": "ACADEMIC_APPOINTMENT_TRACK-6-1182",
+                    "PositionID": null,
+                    "TrackTypeReference": "NA",
+                    "AppointmentIdentifierReference": "Administrative",
+                    "AcademicUnitReference": "AU100051",
+                    "AppointmentStartDate": "2002-07-01",
+                    "AppointmentEndDate": null,
+                    "TenureAwardDate": null,
+                    "TenureHomeReference": null,
+                    "TenureStatusReference": null,
+                    "RosterPercent": "0",
+                    "RankReference": "Professor",
+                    "ConstructedTitle": "Professor",
+                    "AppointmentTitle": "Interim Head of the Department of Neuroscience"
+                },
+                {
+                    "AppointmentID": "ACADEMIC_APPOINTMENT_TRACK-6-1183",
+                    "PositionID": "P100002021",
+                    "TrackTypeReference": "Investigator",
+                    "AppointmentIdentifierReference": "Primary",
+                    "AcademicUnitReference": "AU100051",
+                    "AppointmentStartDate": "2019-05-01",
+                    "AppointmentEndDate": null,
+                    "TenureAwardDate": "1990-10-05",
+                    "TenureHomeReference": "AU100051",
+                    "TenureStatusReference": "Tenured",
+                    "RosterPercent": "1",
+                    "RankReference": "Professor",
+                    "ConstructedTitle": "Professor",
+                    "AppointmentTitle": "Professor of Neuroscience"
+                }
+            ]
+        },
+        {
+            "AcademicAppointeeReference": [
+                {
+                    "IDType": "Employee_ID",
+                    "Value": "323788"
+                }
+            ],
+            "Name": {
+                "Prefix": "Dr.",
+                "FirstName": "Ra",
+                "MiddleName": "",
+                "LastName": "Sun",
+                "Suffix": null,
+                "PreferredFirstName": "Ra"
+            },
+            "PersonalInformation": {
+                "Gender": "Female",
+                "DateOfBirth": "1904-10-06",
+                "MaritalStatusDate": "2007-07-01",
+                "Ethnicity": "White_United_States_of_America",
+                "CitizenshipCode": "Citizen_United_States_of_America"
+            },
+            "IdentificationInformation": {
+                "National": null,
+                "Visas": null
+            },
+            "Appointment": [
+                {
+                    "AppointmentID": "ACADEMIC_APPOINTMENT_TRACK-6-26",
+                    "PositionID": null,
+                    "TrackTypeReference": "Clinician",
+                    "AppointmentIdentifierReference": "Secondary",
+                    "AcademicUnitReference": "AU100050",
+                    "AppointmentStartDate": "2019-09-01",
+                    "AppointmentEndDate": null,
+                    "TenureAwardDate": null,
+                    "TenureHomeReference": null,
+                    "TenureStatusReference": null,
+                    "RosterPercent": "0",
+                    "RankReference": "Assistant_Professor",
+                    "ConstructedTitle": null,
+                    "AppointmentTitle": "Assistant Professor"
+                },
+                {
+                    "AppointmentID": "ACADEMIC_APPOINTMENT_TRACK-6-27",
+                    "PositionID": null,
+                    "TrackTypeReference": "Clinician",
+                    "AppointmentIdentifierReference": "Administrative",
+                    "AcademicUnitReference": "AU100058",
+                    "AppointmentStartDate": "2019-11-01",
+                    "AppointmentEndDate": null,
+                    "TenureAwardDate": null,
+                    "TenureHomeReference": null,
+                    "TenureStatusReference": null,
+                    "RosterPercent": "0",
+                    "RankReference": "Assistant_Professor",
+                    "ConstructedTitle": null,
+                    "AppointmentTitle": "Centennial Professor of Pediatrics"
+                },
+                {
+                    "AppointmentID": "ACADEMIC_APPOINTMENT_TRACK-6-3494",
+                    "PositionID": "P100010228",
+                    "TrackTypeReference": "Clinician",
+                    "AppointmentIdentifierReference": "Primary",
+                    "AcademicUnitReference": "AU100050",
+                    "AppointmentStartDate": "2010-07-01",
+                    "AppointmentEndDate": null,
+                    "TenureAwardDate": null,
+                    "TenureHomeReference": null,
+                    "TenureStatusReference": null,
+                    "RosterPercent": "1",
+                    "RankReference": "Associate_Professor",
+                    "ConstructedTitle": "Associate Professor",
+                    "AppointmentTitle": "Associate Professor of Neurology"
+                }
+            ]
+        },
+        {
+            "AcademicAppointeeReference": [
+                {
+                    "IDType": "Employee_ID",
+                    "Value": "002716"
+                }
+            ],
+            "Name": {
+                "Prefix": "Mr.",
+                "FirstName": "George",
+                "MiddleName": "O.",
+                "LastName": "Jungle",
+                "Suffix": null,
+                "PreferredFirstName": "George"
+            },
+            "PersonalInformation": {
+                "Gender": "Male",
+                "DateOfBirth": "1907-02-03",
+                "MaritalStatusDate": null,
+                "Ethnicity": "White_United_States_of_America",
+                "CitizenshipCode": "Citizen_United_States_of_America"
+            },
+            "IdentificationInformation": {
+                "National": null,
+                "Visas": null
+            },
+            "Appointment": [
+                {
+                    "AppointmentID": "ACADEMIC_APPOINTMENT_TRACK-6-36",
+                    "PositionID": "P100000002",
+                    "TrackTypeReference": "Teaching",
+                    "AppointmentIdentifierReference": "Primary",
+                    "AcademicUnitReference": "AU100009",
+                    "AppointmentStartDate": "2002-07-01",
+                    "AppointmentEndDate": null,
+                    "TenureAwardDate": null,
+                    "TenureHomeReference": null,
+                    "TenureStatusReference": null,
+                    "RosterPercent": "1",
+                    "RankReference": "Associate_Professor",
+                    "ConstructedTitle": "Associate Professor",
+                    "AppointmentTitle": "Associate Professor of History"
+                }
+            ]
+        },
+        {
+            "AcademicAppointeeReference": [
+                {
+                    "IDType": "Employee_ID",
+                    "Value": "002749"
+                }
+            ],
+            "Name": {
+                "Prefix": "Dr.",
+                "FirstName": "Pusha",
+                "MiddleName": "P",
+                "LastName": "Hard",
+                "Suffix": null,
+                "PreferredFirstName": "Pusha"
+            },
+            "PersonalInformation": {
+                "Gender": "Female",
+                "DateOfBirth": "1901-09-01",
+                "MaritalStatusDate": "2019-09-28",
+                "Ethnicity": "Asian_United_States_of_America",
+                "CitizenshipCode": "Naturalized_Citizen_United_States_of_America"
+            },
+            "IdentificationInformation": {
+                "National": null,
+                "Visas": null
+            },
+            "Appointment": [
+                {
+                    "AppointmentID": "ACADEMIC_APPOINTMENT_TRACK-6-38",
+                    "PositionID": null,
+                    "TrackTypeReference": "NA",
+                    "AppointmentIdentifierReference": "Title_of_Standing",
+                    "AcademicUnitReference": "AU100043",
+                    "AppointmentStartDate": "2002-07-01",
+                    "AppointmentEndDate": null,
+                    "TenureAwardDate": null,
+                    "TenureHomeReference": null,
+                    "TenureStatusReference": null,
+                    "RosterPercent": "0",
+                    "RankReference": "Professor",
+                    "ConstructedTitle": "Professor",
+                    "AppointmentTitle": "Assistant Professor of Biochemistry and Molecular Biophysics"
+                },
+                {
+                    "AppointmentID": "ACADEMIC_APPOINTMENT_TRACK-6-37",
+                    "PositionID": null,
+                    "TrackTypeReference": "Investigator",
+                    "AppointmentIdentifierReference": null,
+                    "AcademicUnitReference": null,
+                    "AppointmentStartDate": "2020-04-01",
+                    "AppointmentEndDate": null,
+                    "TenureAwardDate": null,
+                    "TenureHomeReference": null,
+                    "TenureStatusReference": null,
+                    "RosterPercent": "0",
+                    "RankReference": null,
+                    "ConstructedTitle": null,
+                    "AppointmentTitle": null
+                }
+            ]
+        },
+        {
+            "AcademicAppointeeReference": [
+                {
+                    "IDType": "Employee_ID",
+                    "Value": "002776"
+                }
+            ],
+            "Name": {
+                "Prefix": "Mr.",
+                "FirstName": "Carl",
+                "MiddleName": "P.",
+                "LastName": "WellStan",
+                "Suffix": null,
+                "PreferredFirstName": "Carl"
+            },
+            "PersonalInformation": {
+                "Gender": "Male",
+                "DateOfBirth": "1906-04-01",
+                "MaritalStatusDate": null,
+                "Ethnicity": "White_United_States_of_America",
+                "CitizenshipCode": "Citizen_United_States_of_America"
+            },
+            "IdentificationInformation": {
+                "National": null,
+                "Visas": null
+            },
+            "Appointment": [
+                {
+                    "AppointmentID": "ACADEMIC_APPOINTMENT_TRACK-6-39",
+                    "PositionID": "P100000004",
+                    "TrackTypeReference": "NA",
+                    "AppointmentIdentifierReference": "Emeritus",
+                    "AcademicUnitReference": "AU100069",
+                    "AppointmentStartDate": "1999-07-01",
+                    "AppointmentEndDate": null,
+                    "TenureAwardDate": null,
+                    "TenureHomeReference": null,
+                    "TenureStatusReference": null,
+                    "RosterPercent": "0",
+                    "RankReference": "Professor",
+                    "ConstructedTitle": "Professor",
+                    "AppointmentTitle": "Hortense and Tobias Lewin Professor Emeritus in Humanitites"
+                }
+            ]
+        }
+    ]
+}

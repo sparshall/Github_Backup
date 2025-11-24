@@ -1,0 +1,63 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.3.32922.545
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "wdhrstutoarchpersl", "wdhrstutoarchpersl\wdhrstutoarchpersl.csproj", "{5210CC77-92AB-4795-B4DD-F14FA81F6EBA}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "wdhrstutoarchpersl.IntegrationTests", "tests\wdhrstutoarchpersl.IntegrationTests\wdhrstutoarchpersl.IntegrationTests.csproj", "{E97F761B-C150-4BB6-8923-732C3AB05E29}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{C5B5ADB5-5008-4102-84C8-358F7FFBC12C}"
+	ProjectSection(SolutionItems) = preProject
+		README.md = README.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "DRA Framework v3.1.1", "DRA Framework v3.1.1", "{689E36B3-6C01-4A06-AD5B-F7815830667B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "scripts", "scripts", "{4DD8C5A0-DD30-48FD-ACBB-DC588213641E}"
+	ProjectSection(SolutionItems) = preProject
+		scripts\705_sql_scripts\alter dev_wu_data_update_control.sql = scripts\705_sql_scripts\alter dev_wu_data_update_control.sql
+		scripts\705_sql_scripts\alter test_wu_data_update_control.sql = scripts\705_sql_scripts\alter test_wu_data_update_control.sql
+		scripts\705_sql_scripts\alter_pre_705_dev_wu_data_em_student_load.sql = scripts\705_sql_scripts\alter_pre_705_dev_wu_data_em_student_load.sql
+		scripts\705_sql_scripts\alter_pre_705_dev_wu_data_update_control.sql = scripts\705_sql_scripts\alter_pre_705_dev_wu_data_update_control.sql
+		scripts\705_sql_scripts\alter_pre_705_Test_wu_data_em_student_load.sql = scripts\705_sql_scripts\alter_pre_705_Test_wu_data_em_student_load.sql
+		scripts\705_sql_scripts\alter_pre_705_test_wu_data_update_control.sql = scripts\705_sql_scripts\alter_pre_705_test_wu_data_update_control.sql
+		scripts\705_sql_scripts\alter_wu_data_em_student_load_dev.sql = scripts\705_sql_scripts\alter_wu_data_em_student_load_dev.sql
+		scripts\705_sql_scripts\alter_wu_data_em_student_load_prod.sql = scripts\705_sql_scripts\alter_wu_data_em_student_load_prod.sql
+		scripts\705_sql_scripts\alter_wu_data_em_student_load_test.sql = scripts\705_sql_scripts\alter_wu_data_em_student_load_test.sql
+		scripts\705_sql_scripts\create_full_backup_survey_tables_dev.sql = scripts\705_sql_scripts\create_full_backup_survey_tables_dev.sql
+		scripts\705_sql_scripts\create_full_backup_survey_tables_test.sql = scripts\705_sql_scripts\create_full_backup_survey_tables_test.sql
+		scripts\705_sql_scripts\create_procedure_wu_wd_student_load_test.sql = scripts\705_sql_scripts\create_procedure_wu_wd_student_load_test.sql
+		scripts\705_sql_scripts\create_prodedure_wu_wd_student_load_dev.sql = scripts\705_sql_scripts\create_prodedure_wu_wd_student_load_dev.sql
+		scripts\705_sql_scripts\create_prodedure_wu_wd_student_load_prod.sql = scripts\705_sql_scripts\create_prodedure_wu_wd_student_load_prod.sql
+		scripts\705_sql_scripts\create_synomys_studentV2_dev.sql = scripts\705_sql_scripts\create_synomys_studentV2_dev.sql
+		scripts\705_sql_scripts\create_synomys_studentV2_prod.sql = scripts\705_sql_scripts\create_synomys_studentV2_prod.sql
+		scripts\705_sql_scripts\create_synomys_studentV2_test.sql = scripts\705_sql_scripts\create_synomys_studentV2_test.sql
+		scripts\705_sql_scripts\create_table_wu_wd_student_dev.sql = scripts\705_sql_scripts\create_table_wu_wd_student_dev.sql
+		scripts\705_sql_scripts\create_table_wu_wd_student_prod.sql = scripts\705_sql_scripts\create_table_wu_wd_student_prod.sql
+		scripts\705_sql_scripts\create_table_wu_wd_student_test.sql = scripts\705_sql_scripts\create_table_wu_wd_student_test.sql
+		scripts\705_sql_scripts\insert_into_test_ptasks_department_change.sql = scripts\705_sql_scripts\insert_into_test_ptasks_department_change.sql
+		scripts\705_sql_scripts\QuarterlyArchibusBackup (1).txt = scripts\705_sql_scripts\QuarterlyArchibusBackup (1).txt
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5210CC77-92AB-4795-B4DD-F14FA81F6EBA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5210CC77-92AB-4795-B4DD-F14FA81F6EBA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5210CC77-92AB-4795-B4DD-F14FA81F6EBA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5210CC77-92AB-4795-B4DD-F14FA81F6EBA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E97F761B-C150-4BB6-8923-732C3AB05E29}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E97F761B-C150-4BB6-8923-732C3AB05E29}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E97F761B-C150-4BB6-8923-732C3AB05E29}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E97F761B-C150-4BB6-8923-732C3AB05E29}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {41359F47-50E2-4197-9F44-1E8C214B17E4}
+	EndGlobalSection
+EndGlobal

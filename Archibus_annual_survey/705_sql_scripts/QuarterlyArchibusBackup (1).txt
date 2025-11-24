@@ -1,0 +1,204 @@
+Param(
+    [String]$SourceServer = "managespacedb.wustl.edu",
+    [String]$DestinationServer = "managespacedb-test.wustl.edu",
+    [String]$Database = "WUSMArchibus",
+    [Switch]$Overwrite = $true,
+    [String]$SharedPath = "\\wuit-s-14162.accounts.ad.wustl.edu\Transfer",
+    [String]$SourceShortName = "wuit-s-14173",
+    [string]$DestShortName = "wuit-s-14162"
+)
+
+#Exit codes
+# 2 - DBATools module load issue
+# 3 - Connection to Source server failed
+# 4 - Connection to destination server failed
+# 5 - Source Database doesn't exist
+# 6 - New database exists on destination server and cannot be removed (Overwrite switch enabled)
+# 7 - New database exists on destination server (Overwrite switch disabled)
+# 8 - Backup of the database failed
+# 9 - Shared Path not found
+# 10 - Restore failed
+
+Clear-Host
+$error.Clear()
+$ErrorActionPreference = 'Stop'
+Write-host "Checking pre-requisites" -ForegroundColor Blue
+if (test-path $SharedPath) {
+    Write-host "Connection to $Sharedpath succeeded" -ForegroundColor Green
+}
+else {
+    Write-host "Could not connect to $Sharedpath" -ForegroundColor Red
+    Exit(9)
+}
+##############################################
+# Checking to see if the SqlServer and dbatools are already installed, if not installing it
+##############################################
+$DBAModuleCheck = Get-Module -ListAvailable dbatools
+if ($DBAModuleCheck -eq $null) {
+    write-host "dbatools Module Not Found - Installing"
+    # Not installed, trusting PS Gallery to remove prompt on install
+    Set-PSRepository -Name PSGallery -InstallationPolicy Trusted
+    # Installing module, requires run as admin for -scope AllUsers, change to CurrentUser if not possible
+    Install-Module -Name dbatools -Scope CurrentUser -Confirm:$false
+}
+Else {
+    write-host "dbatools Module Found - making sure we have the minimum required version"
+    if ($DBAModuleCheck.version -lt "1.1.145") {
+        # Not installed, trusting PS Gallery to remove prompt on install
+        Set-PSRepository -Name PSGallery -InstallationPolicy Trusted
+        # Installing module, requires run as admin for -scope AllUsers, change to CurrentUser if not possible
+        Install-module -Name dbatools -Confirm:$false -SkipPublisherCheck -Scope CurrentUser -Force
+    }
+}
+# DBATools config settings:
+Set-DbatoolsConfig -FullName 'sql.connection.trustcert' -Value $true -Register
+Set-DbatoolsConfig -Name Import.EncryptionMessageCheck -Value $false -PassThru |
+Register-DbatoolsConfig
+# Checking of the backup path can be reached
+
+try {
+    import-module dbatools -Scope Local -MinimumVersion 1.1.145 -ErrorAction Stop
+}
+Catch {
+    Write-host "Could not import the DBATools module"
+    Exit(2)
+}
+
+#Checking SQL connectivity to source server
+write-host "Checking SQL connectivity to: $SourceServer" -ForegroundColor Blue
+$Online = Test-NetConnection -ComputerName $SourceServer -Port 1433 -InformationLevel Quiet
+if ($Online -eq $false) {
+    Write-Progress -Completed -Activity "make progress bar dissapear"
+    Write-host -Message "Cannot connect to the source server: $SourceServer on port 1433" -ForegroundColor red
+    Exit(3)
+}
+Else {
+    Write-Progress -Completed -Activity "make progress bar dissapear"
+    Write-host -Message "Successfully connected to $SourceServer on port 1433"  -ForegroundColor Green
+}
+
+
+
+#Checking SQL connectivity to Destination server
+write-host "Checking SQL connectivity to: $DestinationServer"  -ForegroundColor Blue
+$Online = Test-NetConnection -ComputerName $DestinationServer -Port 1433 -InformationLevel Quiet
+if ($Online -eq $false) {
+    Write-Progress -Completed -Activity "make progress bar dissapear"
+    Write-host -Message "Cannot connect to the source server: $DestinationServer on port 1433"  -ForegroundColor red
+    Exit(4)
+}
+Else {
+    Write-Progress -Completed -Activity "make progress bar dissapear"
+    Write-host -Message "Successfully connected to $DestinationServer on port 1433" 
+}
+
+$Date = get-date
+$Month = $date.Month
+$Year = $date.Year
+
+$DatabaseNewName = $Database + "_" + $Year + "_" + $Month
+
+Write-host "Checking if the database $Database exists on $SourceServer" -ForegroundColor Blue
+$DB = Get-DbaDatabase -SqlInstance $SourceServer -Database $Database
+if ($null -eq $DB) {
+    Write-host "Could not find the database $Database on $SourceServer" -ForegroundColor red
+    Exit(5)
+}
+
+#Check if the database exists on the destination server
+Write-host "Checking if the database $DatabaseNewName exists on $DestinationServer" -ForegroundColor Blue
+$DB = Get-DbaDatabase -SqlInstance $DestinationServer -Database $DatabaseNewName
+if ($null -ne $DB) {
+    Write-host "The database $DatabaseNewName exists"
+    if ($Overwrite) {
+        Write-host "Removing existing database $DatabaseNewName from $DestinationServer" -ForegroundColor Blue
+        $result = Remove-DbaDatabase -SqlInstance  $DestinationServer -Database $DatabaseNewName -Confirm:$false
+        if ($result.status -ne "Dropped" ) {
+            Write-host "Could not remove the database $DatabaseNewName from $DestinationServer" -ForegroundColor Red
+            exit(6)
+        }
+        else {
+            Write-host "Existing database $DatabaseNewName removed from $DestinationServer" -ForegroundColor Green
+        }
+    }
+    else {
+        Write-host "$DatabaseNewName already exists on $DestinationServer and will not be replaced" -ForegroundColor Red
+        exit(7)
+    }
+    
+}
+Write-host "Starting the backup of the database $database from $sourceserver to $SharedPath" -BackgroundColor Blue
+$Backup = backup-DbaDatabase -SqlInstance $SourceServer -Database $Database -Path $SharedPath -CopyOnly -CompressBackup -Confirm:$False -FileCount 3
+if ($null -ne $backup) {
+    write-host "Restoring $DatabaseNewName on $DestinationServer" -ForegroundColor Blue
+    $Restore = Restore-DbaDatabase -SqlInstance $DestinationServer -DatabaseName $DatabaseNewName -UseDestinationDefaultDirectories -ReplaceDbNameInFile -Confirm:$false -WithReplace -Path $backup.path
+    if ($restore.restorecomplete -ne $true) {
+        write-host "restore of $DatabaseNewName on $DestinationServer failed." -ForegroundColor Red
+        Exit(10)
+    }
+}
+Else {
+    Write-host "Backup of the database $database Failed"
+    Exit(8)
+}
+Write-host "repairing Orphaned users in the database $databasenewname"
+Repair-DbaDbOrphanUser -SqlInstance $DestinationServer -Database $databasenewname | Out-Null
+$message = "Changing connection string in the database to point to the local server from:" + $SourceShortName + " to: " + $DestShortName
+Write-host -Message $Message -foregroundcolor blue
+$query = "update afm.afm_connector set conn_string=replace(conn_string,'" + $SourceShortName + "'" + ",'" + $DestShortName + "')"
+invoke-DbaQuery -SqlInstance $DestinationServer -query $query -database $DatabaseNewName -Verbose
+$Message = "Updated connection strings in table: afm.afm_connector from " + $SourceShortName + " to: " + $DestShortName 
+Write-host $message
+Write-host "Changing WU Control values from Prod to Test"
+$query = "update afm.wu_ctrl set ctrl_value=replace(ctrl_value,'Prod','Test')"
+Invoke-DbaQuery -SqlInstance $DestinationServer -Query $query -Database $DatabaseNewName
+Write-Host "Setting recovery model of $DatabaseNewName on $DestinationServer to Simple"
+$Recovery = Get-DbaDbRecoveryModel -SqlInstance $DestinationServer -Database $DatabaseNewName
+if($recovery.RecoveryModel -ne "Simple"){
+    $RecResult = Set-DbaDbRecoveryModel -SqlInstance $DestinationServer -Database $DatabaseNewName -RecoveryModel Simple -confirm:$False
+}
+Write-Host "Setting $DatabaseNewName to ReadOnly" -ForegroundColor Blue
+Write-Host "Closing existing Connections"
+Set-DbaDbState -SqlInstance $DestinationServer -Database $DatabaseNewName -SingleUser -Force | Out-Null
+Set-DbaDbState -SqlInstance $DestinationServer -Database $DatabaseNewName -MultiUser | Out-Null
+$Result = Set-DbaDbState -SqlInstance $DestinationServer -Database $DatabaseNewName -readonly
+if($result.RW -ne "READ_ONLY"){
+    Write-host "Could not set the database $DatabaseNewName to Read_Only" -ForegroundColor Yellow
+}
+Write-Host "Setting parameters to ignore the maintenance and the backup of the database $DatabaseNewName"
+$result = $null
+$Query = "Select * from tools_parameters where param_target_object = 'sql_backup' and param_name = 'Ignore' and param_value = '" + $DatabaseNewName + "'"
+#write-host $Query
+$result = Invoke-DbaQuery -SqlInstance $DestinationServer -Database "ATG_Tools" -Query $Query
+#$result
+if($null -eq $result){
+    $query = "INSERT INTO [tools_parameters] ([param_target_object],[param_name],[param_value],[param_value2],[notes]) VALUES ('sql_backup','ignore','" + $DatabaseNewName + "',Null,'This is an archive database and does not need to be backed up.')"
+    Invoke-DbaQuery -SqlInstance $DestinationServer -Database "ATG_Tools" -Query $query
+    Write-host "Backup of $DatabaseNewName Set to ignored" -ForegroundColor Green
+}
+Else{
+    Write-host "Backup of $DatabaseNewName was already ignored" -ForegroundColor DarkGreen
+}
+$result = $null
+$Query = "Select * from tools_parameters where param_target_object = 'sql_maintenance' and param_name = 'Ignore' and param_value = '" + $databasenewname + "'"
+$result = Invoke-DbaQuery -SqlInstance $DestinationServer -Database "ATG_Tools" -Query $Query
+if($null -eq $result){
+    $query = "INSERT INTO [tools_parameters] ([param_target_object],[param_name],[param_value],[param_value2],[notes]) VALUES ('sql_maintenance','ignore','" + $DatabaseNewName + "',Null,'This is an archive database and does not need to be backed up.')"
+    Invoke-DbaQuery -SqlInstance $DestinationServer -Database "ATG_Tools" -Query $query
+    Write-host "Maintenance of $DatabaseNewName Set to ignored" -ForegroundColor Green
+}
+Else{
+    Write-host "Maintenance of $DatabaseNewName was already ignored" -ForegroundColor DarkGreen
+}
+Write-host "Cleaning up backup files" -ForegroundColor Blue
+foreach ($File in $backup.path) {
+    try {
+        Remove-Item $file -Force
+        $Message = $file + " removed" 
+        Write-Host $Message -ForegroundColor green
+    }
+    catch {
+        $Message = "Could not remove " + $File
+        Write-Host $Message -ForegroundColor DarkYellow
+    }
+}

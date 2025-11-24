@@ -1,0 +1,245 @@
+﻿cleanup_id,cleanup_section,cleanup_descr,cleanup_sql,cleanup_rept_seq,cleanup_active,cleanup_display,cleanup_select
+1,1-Informational,All rooms for Removed Buildings set to Room Type Removed,"SELECT 'Bldg: ' + LEFT(bl_id+'       ',10) 
+from afm.bl where bl.status = 'Removed' and exists (select 1 from afm.rm where rm.bl_Id = bl.bl_id and rm.rm_cat <> 'REM')",1,Y,Y,Y
+2,1-Informational,All rooms for Removed Buildings set to Room Type Removed (update for fix_id 1),"Update rm set rm_cat = 'REM', rm_type = 'REM' from afm.rm join afm.bl on bl.bl_id = rm.bl_id where bl.status = 'REMOVED' and rm.rm_type <> 'REM'",2,Y,N,N
+3,1-Informational,Buildings with null Space Office,"SELECT 'Bldg: ' + LEFT(bl_id+'       ',10) 
+from afm.bl where bl.status = 'ACTIVE' and space_office is null",3,Y,Y,Y
+4,1-Informational,Set all REMoved rooms to not reservable,"Update afm.rm set reservable = 0 where rm_type = 'REM' and isnull(reservable,9) <> 0",4,N,N,N
+5,2-Room Correction Needed,Unassignable Assignee only for non-numeric Rm Types,"SELECT 'Bldg: ' + LEFT(bl_id+'       ',8) + 'Floor:'+ LEFT(fl_id+'       ',4)+ 'Room:'+ LEFT(rm_id+'       ',8)
+ + 'Room Type:'+ LEFT(rm_type+'       ',6) + 'Assignee:'+LEFT(dp_id+'         ',8)  
+ from afm.rm join afm.rmcat on rm.rm_cat = rmcat.rm_cat 
+ left join afm.wu_ctrl c on c.ctrl_name ='UnassignableDp'  and c.ctrl_value = rm.dp_id
+ where rm.rm_type <> 'REM' and dp_id is not null  
+ and (c.ctrl_value is not null or isnumeric(substring(rmcat.rm_cat,1,1)) = 0)  and not (c.ctrl_value is not null and isnumeric(substring(rmcat.rm_cat,1,1)) = 0)
+ and rm_id not like '%CONS'",31,Y,Y,Y
+6,1-Informational,Other Owner not WUSM for Medical Owned Building,"SELECT 'Bldg: ' + LEFT(bl_id+'       ',8) 
+from afm.bl where status <> 'REMOVED' and site_id = 'MEDICAL' and Ownership = 'Owned' and Owner_Other <> 'WUSM'",6,Y,Y,Y
+7,5-Floorplan or Area Correction Needed,Update area manual from area where ehandle is null,"update rm set area_manual = area from afm.rm where ehandle is null and isnull(area_manual,0) = 0 and isnull(area,0) > 0",51,Y,N,N
+8,5-Floorplan or Area Correction Needed,"Set area and area manual to 1 where ehandle is null, room is not removed, and area manual is still 0 after cleanup 51 runs","update rm set area_manual = 1, area = 1 from afm.rm where ehandle is null and isnull(area_manual,0) = 0 and rm_type <> 'REM'",52,Y,N,N
+14,5-Floorplan or Area Correction Needed,When ehandle and area is populated make sure area_manual = 0,update afm.rm set area_manual = 0 where ehandle is not null and area > 0 and area_manual <> 0,54,Y,N,N
+15,2-Room Correction Needed,Rm_Type ZZZ and Room ID CONS must go together.,"select 'Bldg: ' + LEFT(bl_id+'       ',8) + 'Floor:'+ LEFT(fl_id+'       ',4)+ 'Room:'+ LEFT(rm_id+'       ',8) 
++ 'Room Type:'+ LEFT(rm_type+'       ',6) 
+from afm.rm
+where rm_type <> 'REM'
+and (rm_id like '%CONS' or rm_type = 'ZZZ' )
+  and not (rm_id like '%CONS' and rm_type = 'ZZZ' )
+  order by 1",32,Y,Y,Y
+16,2-Room Correction Needed,Rm Type '070' should have Not Billable = 'Y'.  Rm Types '050' and '060' should have Not Billable = 'N' if assigned to a Dept,"select 'Bldg: ' + LEFT(rm.bl_id+'       ',8) + 'Floor:'+ LEFT(fl_id+'       ',4)+ 'Room:'+ LEFT(rm_id+'       ',8)   + 'Room Type:'+ LEFT(rm_type+'       ',6) 
+ + 'Assignee:'+ LEFT(dp_id+'       ',8)  + 'Not Billable: ' +case when isnull(not_billable_sw,0) = 1 then 'Y' else 'N' end   
+ from afm.rm   join afm.bl on bl.bl_id = rm.bl_id  
+ left join afm.wu_ctrl c on c.ctrl_name in ('HoldingDp','UnassignableDp')  and c.ctrl_value = rm.dp_id
+where rm_type <> 'REM'  
+ and ((rm_type = '070' and isnull(not_billable_sw,0) = 0) or 
+	(rm_type in ('050','060') and c.ctrl_value is not null and isnull(not_billable_sw,0) = 0) or    
+	(rm_type in ('050','060') and c.ctrl_value is null and isnull(not_billable_sw,0) = 1))",39,N,Y,Y
+17,2-Room Correction Needed,Rm Cat and Rm Type mismatch.,"select 'Bldg: ' + LEFT(bl_id+'       ',8) + 'Floor:'+ LEFT(fl_id+'       ',4)+ 'Room:'+ LEFT(rm_id+'       ',8) 
++ 'Room Type:'+ LEFT(isnull(rm_type,'')+'       ',6) + 'Room Cat:'+LEFT(isnull(rm.rm_cat,'   ')+'      ',6)
+from afm.rm
+left outer join afm.rmcat on rmcat.rm_cat = rm.rm_cat
+where isnull(rm_type,'') <> 'REM'
+ and (isnull(rm.rm_cat,'') = '' or rm.rm_cat <> isnull(rmcat.rm_cat,''))
+order by 1",36,Y,Y,Y
+18,2-Room Correction Needed,CONS rooms must be in the format of floor id + CONS,"select 'Bldg: ' + LEFT(bl_id+'       ',8) + 'Floor:'+ LEFT(fl_id+'       ',4)+ 'Room:'+ LEFT(rm_id+'       ',8) 
++ 'Room Type:'+ LEFT(rm_type+'       ',6) 
+from afm.rm
+where rm_type <> 'REM'
+  and rm_id like '%CONS'
+  and rm_id <> rtrim(fl_id)+'CONS'
+  order by 1",33,Y,Y,Y
+9,99-Other,Set room date created to the current datetime if it is null,update rm set date_created = getdate() from afm.rm where date_created is null,81,Y,N,N
+10,99-Other,Set room date last updated ot the date created if it is null,update rm set date_last_updated = date_created from afm.rm where date_last_updated is null,82,Y,N,N
+11,99-Other,Set building date created to the current datetime if it is null,update bl set date_created = getdate() from afm.bl where date_created is null,83,Y,N,N
+12,99-Other,Set building date last updated ot the date created if it is null,update bl set date_last_updated = date_created from afm.bl where date_last_updated is null,84,Y,N,N
+13,5-Floorplan or Area Correction Needed,Rooms with missing ehandles on connected floors.  First 100 rows only.,"select top 100 'Bldg: ' + LEFT(bl_id+'       ',8) + 'Floor:'+ LEFT(fl_id+'       ',4)+ 'Room:'+ LEFT(rm_id+'       ',8) 
+from afm.rm
+where rm.rm_type <> 'REM' and rm_id not like '%CONS'
+ and rm.ehandle is null
+ and exists (select 1 from afm.rm rm2 
+				where rm2.bl_id = rm.bl_id and rm2.fl_id = rm.fl_id 
+				and rm2.rm_type <> 'REM' and rm2.rm_id not like '%CONS'
+				and rm2.ehandle is not null)
+order by 1",59,Y,Y,Y
+19,4-Room Reservation Correction Needed,Future reservations exist on rooms that are Removed or not set to Reservable.,"select Distinct 'Bldg: ' + LEFT(rm.bl_id+'       ',8) + LEFT(bl.bl_name+'                              ',30)
++'   Floor:'+ LEFT(rm.fl_id+'       ',4)+ 'Room:'+ LEFT(rm.rm_id+'       ',8) + 'Room Type:'
+ + LEFT(rm.rm_type+'      ',6) + 'Reservable:'+Case when isnull(rm.reservable,0) = 1 then 'Y' else 'N' end
+from afm.reserve_rm rs 
+join afm.rm on rm.bl_id = rs.bl_id and rm.fl_id = rs.fl_id and rm.rm_id = rs.rm_id
+join afm.bl on bl.bl_id = rm.bl_id
+where (rm.rm_type = 'REM' or rm.reservable = 0)
+  and date_start >getdate() and rs.status not in ('Cancelled','Rejected')",41,Y,Y,Y
+20,5-Floorplan or Area Correction Needed,Update area and area manual to 1 if either of them are less than 1,"update rm set area_manual = 1, area = 1 from afm.rm where isnull(area_manual,0) between .01 and .99 or isnull(area,0) between .01 and .99",57,Y,N,N
+21,5-Floorplan or Area Correction Needed,Area is less than 1.  Please correct to have at least 1 sq ft.,"Select 'Bldg: ' + LEFT(bl_id+'       ',8) + 'Floor:'+ LEFT(fl_id+'       ',4)+ 'Room:'+ LEFT(rm_id+'       ',8) 
++ 'Room Type:'+ LEFT(rm_type+'       ',6) 
+ from afm.rm where isnull(area_manual,0) between .01 and .99 or isnull(area,0) between .01 and .99",56,Y,Y,Y
+22,5-Floorplan or Area Correction Needed,Set area and area manual to 0 where ehandle is null and room is removed.,"update afm.rm set area_manual = 0, area = 0 where ehandle is null and rm_type = 'REM' and area <> 0",50,Y,N,N
+23,5-Floorplan or Area Correction Needed,Removed rooms with ehandles.  Please update drawing to remove connection.,"Select top 100 'Bldg: ' + LEFT(bl_id+'       ',8) + 'Floor:'+ LEFT(fl_id+'       ',4)+ 'Room:'+ LEFT(rm_id+'       ',8)+ 'Room Type:'+ LEFT(rm_type+'       ',6) from afm.rm where rm.rm_type = 'REM' and rm.ehandle is not null order by 1",58,N,Y,Y
+49,7-Recharge Correction Needed,The following Recharge Centers are not assigned to any splits.,"select 'Bldg:  Recharge Center:  '+rc.wu_recharge_center
+ from afm.wu_recharge_ctr rc
+left outer join afm.survey_pct sp on sp.recharge_center = rc.wu_recharge_center
+where sp.bl_id is null",71,N,Y,Y
+54,2-Room Correction Needed,"Rm Type '070' is Not Billable.  Rm Types '050' and '060' should have Not Billable = N if Assignable, and Y if not.","Update rm set not_billable_sw = case when rm_type = '070' or c.ctrl_value is not null then 1 else 0 end  
+  from afm.rm
+ left join afm.wu_ctrl c on c.ctrl_name in ('HoldingDp','UnassignableDp')  and c.ctrl_value = rm.dp_id
+ where rm_type in ('050','060','070')  and isnull(not_billable_sw,0) <> case when c.ctrl_value is not null then 1 else 0 end",38,Y,N,N
+55,6-Planning Correction Needed,Current planning rows do not add up to 100% for room,"select 'Bldg: ' + LEFT(rm.bl_id+'       ',8) + 'Floor: '
++ LEFT(rm.fl_id+'       ',4)+ 'Room: '+ LEFT(rm.rm_id+'         ',8) 
++ 'Sum Pct Space: '+Cast(pct.sum_pct_space as varchar(10))
+from afm.rm
+join
+ (
+ select bl_id, fl_id, rm_id, sum(pct_space) as sum_pct_space
+ from afm.rmpct 
+ where date_end is null
+ group by bl_id, fl_id, rm_id
+ having sum(pct_space) <> 100.00
+ ) pct on pct.bl_id = rm.bl_id and pct.fl_id = rm.fl_id and pct.rm_id = rm.rm_id",65,Y,Y,Y
+61,2-Room Correction Needed,Rooms assigned to inactive or invalid CCHR/Dept values.  Select active values from the Assignee dropdown,"select 'Bldg: ' + LEFT(bl_id+'       ',8) + 'Floor:'+ LEFT(fl_id+'       ',4)+ 'Room:'+ LEFT(rm_id+'       ',8)   + 'Room Type:'+ LEFT(rm_type+'       ',6)  
+ + 'Assignee:'+ LEFT(isnull(rm.dp_id,'')+'       ',8)
+  from afm.rm  left join afm.dp on dp.dp_id = rm.dp_id where rm_type <> 'REM' and LEFT(rm.dp_id, 3) <> 'BJH' and (dp.dp_id is null or dp.active = 0) order by 1",34,Y,Y,Y
+62,99-Other,Set rm.rm_use = '93' if any of the current planning rows have any '93'.,"update rm2 set rm_use = case when p93.pct_93 > 0 then '93' else null end 
+from afm.rm rm2
+join (
+select rm.bl_id, rm.fl_id, rm.rm_id, sum(isnull(ru.pct_space,0)) as pct_93
+from afm.rm
+join afm.rmpct rp on rp.bl_id = rm.bl_id and rp.fl_id = rm.fl_id and rm.rm_id = rp.rm_id
+left join afm.rmusepct ru on ru.link_pct_id = rp.pct_id and ru.rm_use = '93'
+where (rp.date_end is null or rp.date_end > getdate())
+ and rm.rm_type <> 'REM' and rp.pct_space > 0
+ group by rm.bl_id, rm.fl_id, rm.rm_id
+ ) p93 on p93.bl_id = rm2.bl_id and p93.fl_id = rm2.fl_id and p93.rm_id = rm2.rm_id
+ where isnull(rm2.rm_use,'') <> isnull(case when p93.pct_93 > 0 then '93' else null end, '')",101,Y,N,N
+64,3-Survey Correction Needed,The following rooms are partly coded as '93'.,"select distinct 'Bldg: ' + LEFT(sp.bl_id+'       ',8) + 'Floor: '+ LEFT(sp.fl_id+'       ',4)+ 'Room: '+ LEFT(sp.rm_id+'       ',8)  
++'SplitPct: '+ Cast(sp.pct_space as varchar(10)) + '  Pct93: '+cast(sru.pct_space as varchar(10))
++ '  Dept: '+left(sp.dp_id + '          ',8)+ 'PI: ' + left(em.name_display+'                                  ',30)
+from afm.survey_pct sp
+join afm.dp on dp.dp_id = sp.dp_id
+left join afm.em on em.em_id = sp.em_id
+left join (select sr.* from afm.survey_serv_rm sr
+            join afm.survey_benefit_pct bp on bp.serv_rm_id = sr.serv_rm_id) 
+			serv on serv.survey_bl = sp.bl_id and serv.survey_fl = sp.fl_id and serv.survey_rm = sp.rm_id
+join afm.survey_rmuse sru on sru.survey_pct_id = sp.survey_pct_id
+where sp.rm_type <> 'REM' 
+and sp.pct_space > 0
+and sru.rm_use = '93' 
+and (sru.pct_space <> 100 and sru.pct_space <> 0
+or exists ( select 1 from afm.survey_pct sp2 
+			left join afm.survey_rmuse sru2 on sru2.survey_pct_id = sp2.survey_pct_id
+			where sp2.bl_id = sp.bl_id and sp2.fl_id = sp.fl_id and sp2.rm_id = sp.rm_id 
+			and sp.survey_pct_id <> sp2.survey_pct_id and sp2.rm_type <> 'REM'	and sp2.pct_space > 0		
+			and sru2.rm_use <> '93'))
+and survey_bl is null and recharge_center is null
+order by 1",102,Y,Y,Y
+42,6-Planning Correction Needed,Correct the Start and End dates in rmpct to not extend past the current survey fiscal year,"select 'Bldg: ' + LEFT(rp.bl_id+'       ',8) + 'Floor: '
++ LEFT(rp.fl_id+'       ',4)+ 'Room: '+ LEFT(rp.rm_id+'         ',8) 
++ 'Dept: '+ LEFT(rp.dp_id+'       ',8) 
++ 'PI: '+ LEFT(isnull(em.name_full,'None')+'                       ',20)
++ 'RC: ' +Left(isnull(rp.recharge_center,'')+'              ',14)
+from afm.rmpct rp
+join afm.survey_proj pj on 1=1
+left join afm.em on em.em_id = rp.pi_em_id
+where (pj.survey_type = 1 and month(getdate()) <=7 and day(getdate()) < 16 
+and (isnull(rp.date_start,datefromparts(2999,1,1)) > DATEFROMPARTS(pj.year,6,30)
+or isnull(rp.date_end,datefromparts(1999,1,1)) > DATEFROMPARTS(pj.year,6,30)))
+or case when month(rp.date_start) >= 7 then year(rp.date_start) + 1 else year(rp.date_start) end >  
+    case when month(getdate()) >= 7 then year(getdate()) + 1 else year(getdate()) end 
+or case when month(rp.date_end) >= 7 then year(rp.date_end) + 1 else year(rp.date_end) end >  
+    case when month(getdate()) >= 7 then year(getdate()) + 1 else year(getdate()) end",61,Y,Y,Y
+50,7-Recharge Correction Needed,Mismatch between Recharge Centers and Recharge Center Accounts.,"select 'Bldg:  Recharge Center:  '+coalesce(rca.wu_recharge_center, rc.wu_recharge_center) 
++ case when rca.wu_recharge_center is null then ' Has no Accounts' else ' Only has Accounts.  It is missing in wu_recharge_ctr.' end
+from afm.wu_recharge_ctr_accts rca
+join afm.survey_proj pj on 1=1 
+full outer join afm.wu_recharge_ctr rc on rc.wu_recharge_center = rca.wu_recharge_center
+where rca.wu_recharge_center is null or rc.wu_recharge_center is null",72,N,Y,Y
+46,7-Recharge Correction Needed,The following Recharge Accounts do not have billing.,"select 'Bldg:  Recharge Center: '+left(rca.wu_recharge_center+'                   ',20)
++ ' Billing Dept: '+wu_billing_dept
++ ' Billing Fund: '+wu_billing_fund
+from afm.wu_recharge_ctr_accts rca
+join afm.survey_proj pj on 1=1 and pj.survey_type = 1
+where  1 < (select count(1) from spdm.ArchibusLoadAnnualRecharge)
+ and not exists (select 1 from afm.wu_recharge_rmuse rr
+  where rr.wu_recharge_center = rca.wu_recharge_center  and rr.wu_rm_use <> '85')",73,N,Y,Y
+47,7-Recharge Correction Needed,The following DCM Recharge PIs have over $5000 in billing but are not assigned a DCM split.,"select 'Bldg:  Recharge Center: '+left(rr.wu_recharge_center+'                   ',14)
+ +' PI: '+ rtrim(pi_emplid) + '  Name: '+left(rtrim(em_name)+'                    ',30) 
+  + '  Total Billing: '+ cast(round(sum(wu_rm_use_amount),0) as varchar(20))
+  from afm.wu_recharge_rmuse rr
+ join afm.survey_proj pj on 1=1 and pj.survey_type = 1
+ left join afm.survey_pct sp on sp.recharge_center = rr.wu_recharge_center
+   and sp.em_id = rr.em_id
+  where  rr.wu_recharge_center like 'DCM%' 
+  and 1 < (select count(1) from spdm.ArchibusLoadAnnualRecharge)
+  and sp.em_id is null
+  and rr.em_name is not null
+  group by rr.wu_recharge_center, em_name, pi_emplid
+  having sum(wu_rm_use_amount) > 5000",74,N,Y,Y
+53,2-Room Correction Needed,Rm Type '070' should have Not Billable = Y,"Update afm.rm set not_billable_sw = 1 where rm_type = '070' and isnull(not_billable_sw,0) <> 1",37,Y,N,N
+56,99-Other,Delete surveyor security for inactive people,delete ed from afm.em_dp ed join afm.em on em.em_id = ed.em_id where em.status <> 'Active',89,Y,N,N
+57,2-Room Correction Needed,Delete rmpct rows that do not have a rm row,delete rp from afm.rmpct rp left outer join afm.rm on rm.bl_id = rp.bl_id and rm.fl_id = rp.fl_id and rm.rm_id = rp.rm_id where  rm.rm_id is null,30,Y,N,N
+48,7-Recharge Correction Needed,The following DCM Recharge splits are assigned to PIs that do not have billing.,"select 'Bldg: ' + LEFT(sp.bl_id+'       ',8) 
++ 'Floor: '+ LEFT(sp.fl_id+'       ',4)
++ 'Room: '+ LEFT(sp.rm_id+'         ',8) 
++'Dept: '+ LEFT(sp.dp_id+'       ',8) 
++ 'PI: '+ rtrim(isnull(em.em_number,'None')) + ' Name:  '+LEFT(isnull(em.name_full,'None')+'                       ',30)
++ 'Recharge: ' +Left(isnull(sp.recharge_center,'')+'              ',14)
+ from afm.wu_recharge_rmuse rr
+ right join afm.survey_pct sp on sp.recharge_center = rr.wu_recharge_center
+   and sp.em_id = rr.em_id
+   join afm.em on em.em_id = sp.em_id
+   join afm.survey_proj pj on 1=1 and pj.survey_type = 1
+  where  sp.recharge_center like 'DCM%' 
+  and 1 < (select count(1) from spdm.ArchibusLoadAnnualRecharge)
+  and rr.em_id is null",75,N,Y,Y
+43,6-Planning Correction Needed,Correct the date gap between this End Date and the Start Date of the next row,"select 'Bldg: ' + LEFT(rp.bl_id+'       ',8) + 'Floor: '
++ LEFT(rp.fl_id+'       ',4)+ 'Room: '+ LEFT(rp.rm_id+'         ',8) 
++ 'Dept: '+ LEFT(rp.dp_id+'       ',8) 
++ 'PI: '+ LEFT(isnull(em.name_full,'None')+'                       ',20)
++ 'RC: ' +Left(isnull(rp.recharge_center,'')+'              ',14)
++ 'Date Start: '+ cast(rp.date_start as varchar(12))
++ 'Date End: '+ cast(rp.date_end as varchar(12))
+from afm.rmpct rp
+left join afm.em on em.em_id = rp.pi_em_id
+where date_end is not null and date_start is not null
+ and rp.rm_type <> 'REM' and rp.pct_space > 0
+ and exists (select 1 from afm.rmpct rpn
+                 where rpn.bl_id = rp.bl_id and rpn.fl_id = rp.fl_id and rpn.rm_id = rp.rm_id 
+				   and rpn.date_end is null)
+  and not exists (select 1 from afm.rmpct rpn
+                 where rpn.bl_id = rp.bl_id and rpn.fl_id = rp.fl_id and rpn.rm_id = rp.rm_id 
+				   and datediff(day,rp.date_end , rpn.date_start) = 1)",62,Y,Y,Y
+51,6-Planning Correction Needed,'REM' in the rm table but missing 'REM' rmpct rows with null end dates.  Add rmpct rows.,"select 'Bldg: ' + LEFT(rp.bl_id+'       ',8) + 'Floor: '
++ LEFT(rp.fl_id+'       ',4)+ 'Room: '+ LEFT(rp.rm_id+'         ',8) 
++ 'Dept: '+ LEFT(rp.dp_id+'       ',8) 
++ 'PI: '+ LEFT(isnull(em.name_full,'None')+'                       ',20)
++ 'RC: ' +Left(isnull(rp.recharge_center,'')+'              ',14)
+from afm.rm 
+join afm.rmpct rp on rp.bl_id = rm.bl_id and rp.fl_id = rm.fl_id 
+					and rp.rm_id = rm.rm_id
+left join afm.em on em.em_id = rp.pi_em_id
+where rm.rm_type = 'REM'
+ and rp.date_start = (select max(date_start) from afm.rmpct rp2
+                    where rp2.bl_id = rp.bl_id and rp2.fl_id = rp.fl_id 
+					and rp2.rm_id = rp.rm_id )				   
+ and rp.pct_space > 0
+ and rp.rm_type <> 'REM'",63,Y,Y,Y
+52,6-Planning Correction Needed,Current Rmpct rows with end dates that are not 'REM'.,"select 'Bldg: ' + LEFT(rp.bl_id+'       ',8) + 'Floor: '
++ LEFT(rp.fl_id+'       ',4)+ 'Room: '+ LEFT(rp.rm_id+'         ',8) 
++ 'Dept: '+ LEFT(rp.dp_id+'       ',8) 
++ 'PI: '+ LEFT(isnull(em.name_full,'None')+'                       ',20)
++ 'RC: ' +Left(isnull(rp.recharge_center,'')+'              ',14)
+from afm.rm 
+join afm.rmpct rp on rp.bl_id = rm.bl_id and rp.fl_id = rm.fl_id 
+					and rp.rm_id = rm.rm_id
+left join afm.em on em.em_id = rp.pi_em_id
+where rp.date_end is not null
+ and rp.date_start = (select max(date_start) from afm.rmpct rp2
+                    where rp2.bl_id = rp.bl_id and rp2.fl_id = rp.fl_id 
+					and rp2.rm_id = rp.rm_id )				   
+ and rp.pct_space > 0
+ and rm.rm_type <> 'REM'",64,Y,Y,Y
+58,99-Other,Update any blank PIs to null,update afm.survey_pct set em_id = null where em_id = '',85,Y,N,N
+65,99-Other,IDC 99 Rooms with Assignable Space,"SELECT 'Bldg: ' + LEFT(sp.bl_id + ' ',8) + ' Floor:' + LEFT(sp.fl_id + ' ',4) + 'Room:' + LEFT(sp.rm_id+' ',8) + 'Room Type:' + LEFT(rm.rm_type+ ' ',6)
+	   + 'Dept:' + LEFT(sp.dp_id +' ',16) + 'Pct Space:' + LEFT(cast(sp.pct_space as varchar) + ' ',8) + 'Descrip:' + Left(rt.description + ' ',96)
+	   from afm.survey_rmuse ru 
+	   join afm.survey_pct sp on sp.survey_pct_id = ru.survey_pct_id 
+	   join afm.rm on rm.bl_id = sp.bl_id and rm.fl_id = sp.fl_id and rm.rm_id = sp.rm_id 
+	   join afm.rmtype rt on rt.rm_type = rm.rm_type 
+	   join afm.rmcat rc on rc.rm_cat = rm.rm_cat where ru.rm_use = '99' and rc.occupiable = 1 order by sp.bl_id, sp.fl_id, sp.rm_id, sp.dp_id",10,Y,Y,Y

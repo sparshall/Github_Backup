@@ -1,0 +1,131 @@
+name: Build and Deploy Prod
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: [self-hosted, windows, x64]
+    name: Build
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v3
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v3
+        with:
+          source-url: https://nuget.pkg.github.com/wuit-ea-dras/index.json
+        env:
+          NUGET_AUTH_TOKEN: ${{secrets.READ_PACKAGES_TOKEN}}
+      - name: Clean Working Directory
+        run: dotnet clean --configuration Release
+      - name: Restore dependencies
+        run: dotnet restore
+      - name: Build the project
+        run: dotnet build --no-restore --configuration Release
+
+
+  publish:
+    runs-on: [self-hosted, windows, x64]
+    environment: Prod
+    name: Publish
+    needs: Build
+
+    steps:
+      - name: Publish the project
+        run: dotnet publish --no-build --no-restore --configuration Release --output 'published'
+
+
+  deploy:
+    runs-on: [self-hosted, windows, x64]
+    environment: Prod
+    name: Deploy
+    needs: [Build, Publish]
+
+    steps:
+      - name: Login to Azure
+        shell: pwsh
+        env:
+          TENANT_ID: ${{ secrets.WUIT_AZURE_TENANT_ID }}
+          CLIENT_ID: ${{ secrets.WUIT_EA_DRA_PROD_CLIENT_ID }}
+          CLIENT_SECRET: ${{ secrets.WUIT_EA_DRA_PROD_SECRET }}
+          SUBSCRIPTION_ID: ${{ secrets.WUIT_AZURE_PROD_SUBSCRIPTION_ID }}
+        run: |
+          az login --service-principal --username $Env:CLIENT_ID --password=$Env:CLIENT_SECRET --tenant $Env:TENANT_ID
+          az account set --subscription $Env:SUBSCRIPTION_ID
+      - name: Check out deployment scripts 
+        uses: actions/checkout@main
+        with:
+          repository: wuit-ea-dras/dra-deployment-scripts
+          token: ${{ secrets.READ_PACKAGES_TOKEN }}
+          path: 'deployment-scripts'
+      - name: Appsettings Token Replacement
+        shell: pwsh
+        working-directory: 'published'
+        env:
+          DeploymentSiteName: ${{ GITHUB.EVENT.REPOSITORY.NAME }}
+          DeploymentKeyVault: ${{ vars.PROD_DRA_KV }}
+        run: ..\deployment-scripts\appsettings-token-replacement.ps1
+      - name: Provision IIS
+        shell: pwsh
+        working-directory: 'deployment-scripts'
+        env:
+          DeploymentUsername: ${{ secrets.DEPLOYMENT_USERNAME }}
+          DeploymentPassword: ${{ secrets.DEPLOYMENT_PASSWORD }}
+          DeploymentSiteName: ${{ GITHUB.EVENT.REPOSITORY.NAME }}
+          DeploymentFrameworkVersion: ${{ vars.FRAMEWORK_VERSION }}
+          DeploymentTargetHostname: ${{ vars.PROD_TARGET_HOST }}
+          DeploymentCertificateThumbprint: ${{ secrets.DEPLOYMENT_CERTIFICATE_THUMBPRINT }}
+          DeploymentSitePhysicalPath: ${{ vars.SITE_PHYSICAL_PATH }}
+          DeploymentEnvironmentName: ${{ vars.PROD_ENV_NAME }}
+          DeploymentAppPoolCredentialUsername: ${{ secrets.PROD_APP_POOL_USERNAME }}
+          DeploymentAppPoolCredentialPassword: ${{ secrets.PROD_APP_POOL_PASSWORD }}
+        run: .\invoke-dsc_provision-IIS-web-host.ps1
+      - name: Bring app offline
+        shell: pwsh
+        working-directory: 'deployment-scripts'
+        env:
+          DeploymentShareName: ${{ vars.SHARE_NAME }}
+          DeploymentUsername: ${{ secrets.DEPLOYMENT_USERNAME }}
+          DeploymentPassword: ${{ secrets.DEPLOYMENT_PASSWORD }}
+          DeploymentSiteName: ${{ GITHUB.EVENT.REPOSITORY.NAME }}
+          DeploymentFrameworkVersion: ${{ vars.FRAMEWORK_VERSION }}
+          DeploymentTargetHostname: ${{ vars.PROD_TARGET_HOST }}
+          DeploymentSitePhysicalPath: ${{ vars.SITE_PHYSICAL_PATH }}
+          DeploymentEnvironmentName: ${{ vars.PROD_ENV_NAME }}
+        run: .\bring-app-offline.ps1
+      - name: Deploy the project
+        shell: pwsh
+        working-directory: 'deployment-scripts'
+        env:
+          SourcePath: '..\published'
+          DeploymentShareName: ${{ vars.SHARE_NAME }}
+          DeploymentUsername: ${{ secrets.DEPLOYMENT_USERNAME }}
+          DeploymentPassword: ${{ secrets.DEPLOYMENT_PASSWORD }}
+          DeploymentSiteName: ${{ GITHUB.EVENT.REPOSITORY.NAME }}
+          DeploymentFrameworkVersion: ${{ vars.FRAMEWORK_VERSION }}
+          DeploymentTargetHostname: ${{ vars.PROD_TARGET_HOST }}
+          DeploymentEnvironmentName: ${{ vars.PROD_ENV_NAME }}
+        run: .\deploy.ps1
+      - name: Bring app online
+        shell: pwsh
+        working-directory: 'deployment-scripts'
+        env:
+          DeploymentShareName: ${{ vars.SHARE_NAME }}
+          DeploymentUsername: ${{ secrets.DEPLOYMENT_USERNAME }}
+          DeploymentPassword: ${{ secrets.DEPLOYMENT_PASSWORD }}
+          DeploymentSiteName: ${{ GITHUB.EVENT.REPOSITORY.NAME }}
+          DeploymentFrameworkVersion: ${{ vars.FRAMEWORK_VERSION }}
+          DeploymentTargetHostname: ${{ vars.PROD_TARGET_HOST }}
+          DeploymentSitePhysicalPath: ${{ vars.SITE_PHYSICAL_PATH }}
+          DeploymentEnvironmentName: ${{ vars.PROD_ENV_NAME }}
+        run: .\bring-app-online.ps1
+      - name: Ping app
+        shell: pwsh
+        working-directory: 'deployment-scripts'
+        env:
+          FullSiteAddress: 'https://${{ GITHUB.EVENT.REPOSITORY.NAME }}-${{ vars.FRAMEWORK_VERSION }}-${{ vars.PROD_ENV_NAME }}.eaint.wustl.edu' 
+        run: .\invoke-webrequest.ps1

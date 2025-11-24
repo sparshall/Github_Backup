@@ -1,0 +1,199 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <RootNamespace>EA.Mulesoft</RootNamespace>
+    <PackageId>EA.Mulesoft</PackageId>
+    <Version>5.8.0</Version>
+    <Title>EA Mulesoft</Title>
+    <Authors>Brian Werner, Brian Railey, Steve Sparks, Dan Redell</Authors>
+    <Description>Mulesoft API endpoint wrapper library. This package is the official middleware for the implementation of DRAs requiring access to Workday services using a canonical data model with the flexibility to stream API responses to DRA-specific data sources.</Description>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    <RepositoryUrl>https://github.com/wuit-ea-dras/EA.Mulesoft</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageTags>mulesoft,api,middleware,ea</PackageTags>
+	<IsPackable>true</IsPackable>
+    <Copyright>Copyright © Washington University Saint Louis - Enterprise Applications. All rights Reserved</Copyright>
+    <Company>Washington University St. Louis</Company>
+    <PackageReleaseNotes>
+		v5.8.0: Official release
+		v5.8.0: RC3 StudentProfile Applicant fields and Org querystring fix
+		v5.8.0: RC2 Add GetStudentImigrationAsync
+		v5.8.0: RC1 Add POS_AU to StudentRequestOptionsV2
+		v5.7.0: Official release
+		v5.7.0: RC2 UniversalId type safety
+		v5.7.0: RC1 Add UniversalId List to PersonIdRequestOptions
+		v5.6.0: Add field to EmploymentProfile (SuppressEmailinPublicDir)
+		v5.5.0: Official release
+		v5.5.0: RC3 Timeout retry logic tweak
+		v5.5.0: RC2 Timeout retries
+		v5.5.0: RC1 Visibility flag added to StudentV2 email, phone, and address
+		v5.4.0: Official release
+		v5.4.0: RC2 Worker.PrimaryAffiliation and StudentV2.Pronouns
+		v5.4.0: RC1 PersonIdRequestOptions Email
+		v5.3.0: Official release
+		v5.3.0: RC1 Update Keyvault to 2.0.2
+		v5.2.0: Official release
+		v5.2.0: RC3 Add StudentV2 RequestOptions
+		v5.2.0: RC2 BadgeMaster fields and endpoint
+		v5.2.0: RC1 StudentProfile Frozen Cohort fields
+		v5.1.0: Official release
+		v5.1.0: RC3 Http retry logic
+		v5.1.0: RC2 Financial Projects decimal data types
+		v5.1.0: RC1 Financial Grant and Projects
+		v5.0.0: Official release
+		v5.0.0: RC2 Readded HRBuilding
+		v5.0.0: RC1 Merged preview branch
+		v4.1.0: Preview.33 Add Locations endpoint
+		v4.1.0: Preview.32 Add StudentMilitaryService
+		v4.1.0: Preview.31 AcademicUnit fix
+		v4.1.0: Preview.30 Add AcademicPeriodDetail fields
+		v4.1.0: Preview.29 Add LocationId, LastUpdated to BuildingRooms
+		v4.1.0: Preview.28 Add AcademicPeriodDetail, StudentProfile.AcademicStanding, AcademicSections.AcademicPeriodId, Fix AcademicProgram validation
+		v4.1.0: Preview.27 Adding Affiliation fields to Worker.EmploymentPosition
+		v4.1.0: Preview.26 Add StudentV2 resetSchema flag
+		v4.1.0: Preview.25 PrimaryAffiliation and StudentProfile.IsEmployee
+		v4.1.0: Preview.24 SlateIds added to StudentProfile
+		v4.1.0: Preview.23 StudentProfile fields
+		v4.1.0: Preview.22 IgnoreDuplicates flag for StudentV2
+		v4.1.0: Preview.21 Add IsHealthSvcEligible flag
+		v4.1.0: Preview.20 Add AcademicPrograms fields
+		v4.1.0: Preview.19 StudentFriendsandFamilyData updates
+		v4.1.0: Preview.18 AcademicPrograms and AcademicProgramDetails
+		v4.1.0: Preview.17 Athletic Team Membership in AthleticTeamProvider
+		v4.1.0: Preview.16 StudentV2 Ethnic Category Fix
+		v4.1.0: Preview.15 StudentV2 Missing fields
+		v4.1.0: Preview.14 StudentV2 PrimaryProgramofStudy
+		v4.1.0: Preview.13 StudentV2 Address usage
+		v4.1.0: Preview.12 StudentV2 Missing and unnecessary fields
+		v4.1.0: Preview.11 Student Housing
+		v4.1.0: Preview.10 Student Profile add fields
+		v4.1.0: Preview.9 Athletic Teams
+		v4.1.0: Preview.8 StudentV2 Registration and Courses.
+		v4.1.0: Preview.7 Fix for null IsInActive on V2 StudentProfile.
+		v4.1.0: Preview.6 Fix for null IsCurrent, IsActive on V2 StudentProfile.
+		v4.1.0: Preview.5 Adding new ids to person worker.
+		v4.1.0: Preview.4 Adding student profile to V2.
+		v4.1.0: Preview.3 Refactors building, floor and room. Removes location
+		v4.1.0: Preview.2 LocationTypeId fix
+		v4.1.0: Preview.1 Location,building,floor and room update
+		v4.0.11: RC.1 Adding Affiliation fields to Worker.EmploymentPosition
+		v4.0.10: RC.1 Adding field for Emma (hrbuilding to person)
+		v4.0.9: RC.4 Adding data to worker id (person).
+		v4.0.9: RC.3 Refactors building, floor and room. Removes location
+		v4.0.9: RC.2 Location,building,floor and room update
+		v4.0.9: RC.1 Removes StudentV2, Academic Courses, Academic Sections, Academic Periods - Install 4.1.0-Preview.x to use
+		v4.0.8: RC.9 Academic Courses Attribute update
+		v4.0.8: RC.3 Academic Courses
+		v4.0.8: RC.8 Person Additional Fields Emma Integration
+		v4.0.8: RC.7 Academic Sections
+		v4.0.8: RC.2 StudentV2
+		v4.0.8: Student V2
+		v4.0.6: Academic Unit ID to Room
+		v4.0.2: Upgrade to .net 6 LTS
+		v4.0.2: Updated sources in nuget.config file
+		v4.0.0: Upgrade to .net 6 LTS
+		v3.4.2: Added delay for token request.
+		v3.4.1: Added missing members (GovernmentIds and ExternalJobHistory) .Includes to linq statement to support cascading deletes  in GetFutureWorkersAsync.
+		v3.4.0: Added members to six worker child tables,allowing .Include refs in linq and cascading deletes  in GetFutureWorkersAsync.
+		v3.3.0: Added ISPs under Financial for Maximo Project
+		v3.1.3: Refactored GetFutureWorkersAsync to always return the last fetched of duplicate IDs
+		v3.1.2: Added logic/logging for 429 retry
+		v3.0.3: Addition of new worker compensation field.
+		v3.0.2: Addition of QueryString to workers endpoint and the "PaidByGrant" field.
+		v3.0.1: Changes to workers endpoint to accept list of IDs and two new parameters for terminations.
+		v3.0.0: BREAKING: Supplier classification data structure modified.
+		v2.4.5: Full implementation of Person/Ids endpoints.
+		v2.4.4: BREAKING: Correlation ID is required on all endpoints (ArgumentNullException thrown).</PackageReleaseNotes>
+    <PackageProjectUrl>https://washu.atlassian.net/wiki/spaces/EnterpriseApplications/pages/61882041/Mulesoft+-+DRA+Access+Pattern+EA.Mulesoft+.net+6</PackageProjectUrl>
+    <PackageIcon>appicon.png</PackageIcon>
+    <UserSecretsId>517892d1-5c5e-4713-b02c-9a10e2b15854</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Scripts\eamacadcourse.sql" />
+    <None Remove="Scripts\eamacadperiod.sql" />
+    <None Remove="Scripts\eamacadprddetail.sql" />
+    <None Remove="Scripts\eamacadsection.sql" />
+    <None Remove="Scripts\eamaffiliate.sql" />
+    <None Remove="Scripts\eamappointee.sql" />
+    <None Remove="Scripts\eamathletic.sql" />
+    <None Remove="Scripts\eamathmember.sql" />
+    <None Remove="Scripts\eambadge.sql" />
+    <None Remove="Scripts\eamcostctr.sql" />
+    <None Remove="Scripts\eamfingrant.sql" />
+    <None Remove="Scripts\eamfinproj.sql" />
+    <None Remove="Scripts\eamgift.sql" />
+    <None Remove="Scripts\eamisdout.sql" />
+    <None Remove="Scripts\eamisp.sql" />
+    <None Remove="Scripts\eamjournal.sql" />
+    <None Remove="Scripts\eamlocation.sql" />
+    <None Remove="Scripts\eammsloc.sql" />
+    <None Remove="Scripts\eamorg.sql" />
+    <None Remove="Scripts\eamperson.sql" />
+    <None Remove="Scripts\eamprgrmdetail.sql" />
+    <None Remove="Scripts\eamprogram.sql" />
+    <None Remove="Scripts\eamstudent.sql" />
+    <None Remove="Scripts\eamstudenthousing.sql" />
+    <None Remove="Scripts\eamstudentV2.sql" />
+    <None Remove="Scripts\eamsupplier.sql" />
+    <None Remove="Scripts\eamsupplierpayment.sql" />
+    <None Remove="Scripts\eamunit.sql" />
+    <None Remove="Scripts\eamworker.sql" />
+    <None Remove="Scripts\eamworktag.sql" />
+	<!--<None Remove="Scripts\*.sql"   />-->
+    <None Include="..\appicon.png">
+      <Pack>True</Pack>
+      <PackagePath></PackagePath>
+    </None>
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Scripts\eambadge.sql" />
+    <EmbeddedResource Include="Scripts\eammsloc.sql" />
+    <EmbeddedResource Include="Scripts\eamacadprddetail.sql" />
+    <EmbeddedResource Include="Scripts\eamprgrmdetail.sql" />
+    <EmbeddedResource Include="Scripts\eamprogram.sql" />
+    <EmbeddedResource Include="Scripts\eamathmember.sql" />
+    <EmbeddedResource Include="Scripts\eamstudenthousing.sql" />
+    <EmbeddedResource Include="Scripts\eamathletic.sql" />
+    <EmbeddedResource Include="Scripts\eamacadperiod.sql" />
+    <EmbeddedResource Include="Scripts\eamacadsection.sql" />
+    <EmbeddedResource Include="Scripts\eamaffiliate.sql" />
+    <EmbeddedResource Include="Scripts\eamappointee.sql" />
+    <EmbeddedResource Include="Scripts\eamcostctr.sql" />
+    <EmbeddedResource Include="Scripts\eamgift.sql" />
+    <EmbeddedResource Include="Scripts\eamisdout.sql" />
+	<EmbeddedResource Include="Scripts\eamisp.sql" />
+    <EmbeddedResource Include="Scripts\eamjournal.sql" />
+    <EmbeddedResource Include="Scripts\eamlocation.sql" />
+    <EmbeddedResource Include="Scripts\eamorg.sql" />
+    <EmbeddedResource Include="Scripts\eamperson.sql" />
+    <EmbeddedResource Include="Scripts\eamacadcourse.sql" />
+    <EmbeddedResource Include="Scripts\eamfingrant.sql" />
+    <EmbeddedResource Include="Scripts\eamstudentV2.sql" />
+    <EmbeddedResource Include="Scripts\eamstudent.sql" />
+    <EmbeddedResource Include="Scripts\eamsupplier.sql" />
+    <EmbeddedResource Include="Scripts\eamsupplierpayment.sql" />
+    <EmbeddedResource Include="Scripts\eamfinproj.sql" />
+    <EmbeddedResource Include="Scripts\eamstuimmg.sql" />
+    <EmbeddedResource Include="Scripts\eamunit.sql" />
+    <EmbeddedResource Include="Scripts\eamworker.sql" />
+    <EmbeddedResource Include="Scripts\eamworktag.sql" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="EA.KeyVault" Version="2.0.2" />
+    <PackageReference Include="IdentityModel" Version="6.0.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="6.0.11" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Relational" Version="6.0.11" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="6.0.11" />
+    <PackageReference Include="Microsoft.Extensions.Caching.Abstractions" Version="6.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Caching.Memory" Version="6.0.1" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Binder" Version="6.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Http" Version="6.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Logging" Version="6.0.0" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.2" />
+  </ItemGroup>
+
+</Project>

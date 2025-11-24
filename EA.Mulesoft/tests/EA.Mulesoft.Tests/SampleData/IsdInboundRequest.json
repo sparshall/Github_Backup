@@ -1,0 +1,123 @@
+﻿{
+    "BusinessProcessComment": {
+        "Comment": "",
+        "Worker_id": ""
+    },
+    "Autocomplete": false,
+    "IsdSubmit": false,
+    "InternalServiceDeliveryID": "",
+    "Company_id": "CP00001",
+    "InternalServiceProvider_id": "ISP0000073",
+    "CurrencyType": "USD",
+    "DocumentDate": "",
+    "DeliveryDate": "",
+    "Memo": "",
+    "Worktags": [
+        {
+            "WorktagType": "Cost_Center_Reference_ID",
+            "Worktag_id": "CC0000123"
+        },
+        {
+            "WorktagType": "Program_ID",
+            "Worktag_id": "PG00232"
+        },
+        {
+            "WorktagType": "Gift_Reference_ID",
+            "Worktag_id": "GF0000003"
+        },
+        {
+            "WorktagType": "Project_ID",
+            "Worktag_id": "PJ10003"
+        },
+        {
+            "WorktagType": "Fund_ID",
+            "Worktag_id": "FD001"
+        },
+        {
+            "WorktagType": "Organization_Reference_ID",
+            "Worktag_id": "FN000123"
+        },
+        {
+            "WorktagType": "Organization_Reference_ID",
+            "Worktag_id": "CP00001"
+        },
+        {
+            "WorktagType": "Business_Unit_ID",
+            "Worktag_id": "BU00097"
+        },
+        {
+            "WorktagType": "Region_Reference_ID",
+            "Worktag_id": "RG00050"
+        }
+    ],
+    "InternalServiceDeliveryLines": [
+        {
+            "Line_id": "",
+            "LineNumber": 0,
+            "IntercompanyAffiliate": "",
+            "InternalCatalog_id": "",
+            "ItemDescription": "",
+            "SpendCategory_id": "SC177",
+            "RevenueCategory_id": "RC00098",
+            "Quantity": "",
+            "UnitOfMeasure_id": "EA",
+            "UnitCost": "",
+            "ExtendedAmount": "",
+            "Requester_id": "",
+            "DeliveryDate": "",
+            "Memo": "",
+            "Worktags": [
+                {
+                    "WorktagType": "Cost_Center_Reference_ID",
+                    "Worktag_id": "CC0000123"
+                },
+                {
+                    "WorktagType": "Program_ID",
+                    "Worktag_id": "PG00232"
+                },
+                {
+                    "WorktagType": "Gift_Reference_ID",
+                    "Worktag_id": "GF0000003"
+                },
+                {
+                    "WorktagType": "Project_ID",
+                    "Worktag_id": "PJ10003"
+                },
+                {
+                    "WorktagType": "Fund_ID",
+                    "Worktag_id": "FD001"
+                },
+                {
+                    "WorktagType": "Organization_Reference_ID",
+                    "Worktag_id": "FN000123"
+                },
+                {
+                    "WorktagType": "Organization_Reference_ID",
+                    "Worktag_id": "CP00001"
+                },
+                {
+                    "WorktagType": "Business_Unit_ID",
+                    "Worktag_id": "BU00097"
+                },
+                {
+                    "WorktagType": "Region_Reference_ID",
+                    "Worktag_id": "RG00050"
+                }
+            ],
+            "LineSplit": [
+                {
+                    "LineSplit_id": "",
+                    "Quantity": 0,
+                    "ExtendedAmount": 0,
+                    "Memo": "",
+                    "Worktags": [
+                        {
+                            "WorktagType": "Academic_Level_ID",
+                            "Worktag_id": "AL123456"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

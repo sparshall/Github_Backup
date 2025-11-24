@@ -1,0 +1,21 @@
+namespace cardprodqueuetosisbmtable.Services
+{
+    public interface IProcessData
+    {
+        /// <summary>
+        /// Retrieve and save the extracted data to the IntDB Database
+        /// </summary>
+        /// <param name="CorrelationID"></param>
+        /// <returns>Number of records persisted to DB</returns>
+        Task<int> ExtractAsync(string CorrelationID); 
+        
+        
+        /// <summary>
+        /// Method that sends the Error Records List to the Email in settings.
+        /// </summary>
+        /// <param name="CorrelationID"></param>
+        /// <returns>Whether or not the email was able to send.</returns>
+        Task<bool> SendWarningEmailAsync(string CorrelationID); 
+        
+    }
+}

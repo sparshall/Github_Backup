@@ -1,0 +1,276 @@
+{
+  "meta": {
+    "TotalRecords": 105,
+    "TotalPages": 3,
+    "RecordsPerPage": 50,
+    "PageNumber": 1,
+    "ActualRecordsThisRequest": 50
+  },
+  "links": {
+    "prev": null,
+    "next": "https://dev.wuapi.wustl.edu/v1/organization/academicunits?page=2&Count=50&Include_Reference=true&Key=Value"
+  },
+  "organizations": [
+    {
+      "Organization_id": "AU100067",
+      "OrganizationName": "Washington University",
+      "OrganizationStatus": "Active",
+      "EffectiveDate": "1900-01-01",
+      "Hierarchy": {
+        "SuperiorOrganization_id": null
+      }
+    },
+    {
+      "Organization_id": "External_Committee_Member",
+      "OrganizationName": "External Committee Member",
+      "OrganizationStatus": "Active",
+      "EffectiveDate": "1900-01-01",
+      "Hierarchy": {
+        "SuperiorOrganization_id": null
+      }
+    },
+    {
+      "Organization_id": "AU100076",
+      "OrganizationName": "Olin Business School",
+      "OrganizationStatus": "Active",
+      "EffectiveDate": "1900-01-01",
+      "Hierarchy": {
+        "SuperiorOrganization_id": "AU100067"
+      }
+    },
+    {
+      "Organization_id": "AU100041",
+      "OrganizationName": "School of Medicine",
+      "OrganizationStatus": "Active",
+      "EffectiveDate": "1900-01-01",
+      "Hierarchy": {
+        "SuperiorOrganization_id": "AU100067"
+      }
+    },
+    {
+      "Organization_id": "AU100033",
+      "OrganizationName": "Brown School",
+      "OrganizationStatus": "Active",
+      "EffectiveDate": "1900-01-01",
+      "Hierarchy": {
+        "SuperiorOrganization_id": "AU100067"
+      }
+    },
+    {
+      "Organization_id": "AU100092",
+      "OrganizationName": "Central Fiscal Unit",
+      "OrganizationStatus": "Active",
+      "EffectiveDate": "1900-01-01",
+      "Hierarchy": {
+        "SuperiorOrganization_id": "AU100067"
+      }
+    },
+    {
+      "Organization_id": "AU100068",
+      "OrganizationName": "Sam Fox School of Design & Visual Arts",
+      "OrganizationStatus": "Active",
+      "EffectiveDate": "1900-01-01",
+      "Hierarchy": {
+        "SuperiorOrganization_id": "AU100067"
+      }
+    },
+    {
+      "Organization_id": "AU100069",
+      "OrganizationName": "Arts & Sciences",
+      "OrganizationStatus": "Active",
+      "EffectiveDate": "1900-01-01",
+      "Hierarchy": {
+        "SuperiorOrganization_id": "AU100067"
+      }
+    },
+    {
+      "Organization_id": "AU100040",
+      "OrganizationName": "School of Law",
+      "OrganizationStatus": "Active",
+      "EffectiveDate": "1900-01-01",
+      "Hierarchy": {
+        "SuperiorOrganization_id": "AU100067"
+      }
+    },
+    {
+      "Organization_id": "AU100018",
+      "OrganizationName": "McKelvey School of Engineering",
+      "OrganizationStatus": "Active",
+      "EffectiveDate": "1900-01-01",
+      "Hierarchy": {
+        "SuperiorOrganization_id": "AU100067"
+      }
+    },
+    {
+      "Organization_id": "AU100093",
+      "OrganizationName": "Interdisciplinary Studies",
+      "OrganizationStatus": "Active",
+      "EffectiveDate": "1900-01-01",
+      "Hierarchy": {
+        "SuperiorOrganization_id": "AU100067"
+      }
+    },
+    {
+      "Organization_id": "AU100066",
+      "OrganizationName": "John C. Danforth Center on Religion and Politics",
+      "OrganizationStatus": "Active",
+      "EffectiveDate": "1900-01-01",
+      "Hierarchy": {
+        "SuperiorOrganization_id": "AU100092"
+      }
+    },
+    {
+      "Organization_id": "AU100086",
+      "OrganizationName": "Management",
+      "OrganizationStatus": "Active",
+      "EffectiveDate": "1900-01-01",
+      "Hierarchy": {
+        "SuperiorOrganization_id": "AU100076"
+      }
+    },
+    {
+      "Organization_id": "AU100085",
+      "OrganizationName": "Comparative Literature",
+      "OrganizationStatus": "Active",
+      "EffectiveDate": "1900-01-01",
+      "Hierarchy": {
+        "SuperiorOrganization_id": "AU100069"
+      }
+    },
+    {
+      "Organization_id": "AU100081",
+      "OrganizationName": "Finance",
+      "OrganizationStatus": "Active",
+      "EffectiveDate": "1900-01-01",
+      "Hierarchy": {
+        "SuperiorOrganization_id": "AU100076"
+      }
+    },
+    {
+      "Organization_id": "AU100020",
+      "OrganizationName": "Philosophy-Neuroscience-Psychology",
+      "OrganizationStatus": "Active",
+      "EffectiveDate": "1900-01-01",
+      "Hierarchy": {
+        "SuperiorOrganization_id": "AU100069"
+      }
+    },
+    {
+      "Organization_id": "AU100016",
+      "OrganizationName": "Music",
+      "OrganizationStatus": "Active",
+      "EffectiveDate": "1900-01-01",
+      "Hierarchy": {
+        "SuperiorOrganization_id": "AU100069"
+      }
+    },
+    {
+      "Organization_id": "AU100019",
+      "OrganizationName": "Philosophy",
+      "OrganizationStatus": "Active",
+      "EffectiveDate": "1900-01-01",
+      "Hierarchy": {
+        "SuperiorOrganization_id": "AU100069"
+      }
+    },
+    {
+      "Organization_id": "AU100090",
+      "OrganizationName": "East Asian Languages and Cultures",
+      "OrganizationStatus": "Active",
+      "EffectiveDate": "1900-01-01",
+      "Hierarchy": {
+        "SuperiorOrganization_id": "AU100069"
+      }
+    },
+    {
+      "Organization_id": "AU100008",
+      "OrganizationName": "Germanic Languages and Literatures",
+      "OrganizationStatus": "Active",
+      "EffectiveDate": "1900-01-01",
+      "Hierarchy": {
+        "SuperiorOrganization_id": "AU100069"
+      }
+    },
+    {
+      "Organization_id": "AU100075",
+      "OrganizationName": "Biology & Biomedical Sciences",
+      "OrganizationStatus": "Active",
+      "EffectiveDate": "1900-01-01",
+      "Hierarchy": {
+        "SuperiorOrganization_id": "AU100041"
+      }
+    },
+    {
+      "Organization_id": "AU100050",
+      "OrganizationName": "Neurology",
+      "OrganizationStatus": "Active",
+      "EffectiveDate": "1900-01-01",
+      "Hierarchy": {
+        "SuperiorOrganization_id": "AU100041"
+      }
+    },
+    {
+      "Organization_id": "AU100060",
+      "OrganizationName": "Radiation Oncology",
+      "OrganizationStatus": "Active",
+      "EffectiveDate": "1900-01-01",
+      "Hierarchy": {
+        "SuperiorOrganization_id": "AU100041"
+      }
+    },
+    {
+      "Organization_id": "AU100028",
+      "OrganizationName": "Psychological & Brain Sciences",
+      "OrganizationStatus": "Active",
+      "EffectiveDate": "1900-01-01",
+      "Hierarchy": {
+        "SuperiorOrganization_id": "AU100069"
+      }
+    },
+    {
+      "Organization_id": "AU100015",
+      "OrganizationName": "Mathematics and Statistics",
+      "OrganizationStatus": "Active",
+      "EffectiveDate": "1900-01-01",
+      "Hierarchy": {
+        "SuperiorOrganization_id": "AU100069"
+      }
+    },
+    {
+      "Organization_id": "AU100047",
+      "OrganizationName": "Department of Genetics",
+      "OrganizationStatus": "Active",
+      "EffectiveDate": "1900-01-01",
+      "Hierarchy": {
+        "SuperiorOrganization_id": "AU100041"
+      }
+    },
+    {
+      "Organization_id": "AU100003",
+      "OrganizationName": "Organizational Behavior",
+      "OrganizationStatus": "Active",
+      "EffectiveDate": "1900-01-01",
+      "Hierarchy": {
+        "SuperiorOrganization_id": "AU100076"
+      }
+    },
+    {
+      "Organization_id": "AU100072",
+      "OrganizationName": "Anthropology",
+      "OrganizationStatus": "Active",
+      "EffectiveDate": "1900-01-01",
+      "Hierarchy": {
+        "SuperiorOrganization_id": "AU100069"
+      }
+    },
+    {
+      "Organization_id": "AU100001",
+      "OrganizationName": "Economics",
+      "OrganizationStatus": "Active",
+      "EffectiveDate": "1900-01-01",
+      "Hierarchy": {
+        "SuperiorOrganization_id": "AU100069"
+      }
+    }
+  ]
+}

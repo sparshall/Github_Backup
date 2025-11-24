@@ -1,0 +1,69 @@
+USE [WusmArchibus]
+GO
+
+INSERT INTO [afm].[afm_ptasks]
+           ([comments]
+           ,[display_order]
+           ,[help_link]
+           ,[hot_user_name]
+           ,[icon_large]
+           ,[icon_small]
+           ,[iframe_height]
+           ,[iframe_width]
+           ,[internal_use1]
+           ,[is_hotlist]
+           ,[security_group]
+           ,[task_01]
+           ,[task_02]
+           ,[task_03]
+           ,[task_action]
+           ,[task_ch]
+           ,[task_de]
+           ,[task_es]
+           ,[task_file]
+           ,[task_fr]
+           ,[task_it]
+           ,[task_jp]
+           ,[task_ko]
+           ,[task_nl]
+           ,[task_no]
+           ,[task_type]
+           ,[task_zh]
+           ,[transfer_status]
+           ,[view_type_override]
+           ,[activity_id]
+           ,[process_id]
+           ,[task_id])
+     VALUES
+           (NULL
+           ,250
+           ,NULL
+           ,NULL
+           ,NULL
+           ,'ab-icon-task.gif'
+           ,0
+           ,0
+           ,NULL
+           ,0
+           ,NULL
+           ,NULL
+           ,NULL
+           ,NULL
+           ,NULL
+           ,NULL
+           ,NULL
+           ,NULL
+           ,'jll-department-change.axvw'
+           ,NULL
+           ,NULL
+           ,NULL
+           ,NULL
+           ,NULL
+           ,NULL
+           ,'WEB URL'
+           ,NULL
+           ,'NO CHANGE'
+           ,'N/A'
+           ,'AbSpaceRoomInventoryBAR'
+           ,'HexSurvey-Gatekeeper'
+           ,'Department Change Report')

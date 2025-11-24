@@ -1,0 +1,9 @@
+﻿namespace wdcchtoarch.Options
+{
+    public class DRATaskOptions
+    {
+        public string TaskDescription { get; set; }
+        public string TaskID { get; set; }
+        public int RunTaskStatusDelay { get; set; }
+    }
+}

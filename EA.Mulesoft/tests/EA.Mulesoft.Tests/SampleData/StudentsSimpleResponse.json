@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "TotalRecords": 2
+  },
+  "students": [
+    {
+      "Student_id": "1",
+      "ActivityDate": "2020-02-06T12:47:44.203",
+      "Universal_id": "10000001",
+      "LastName": "Boop",
+      "FirstName": "Betty",
+      "MiddleName": "E",
+      "Suffix": "",
+      "Prefix": "",
+      "PreferredLastName": "Boop",
+      "PreferredFirstName": "Betty",
+      "PreferredMiddleName": "E",
+      "PreferredSuffix": "",
+      "PreferredPrefix": "",
+      "AcademicUnit": "University College",
+      "PrimeDivCode": "UC",
+      "PrimeDivName": "UNIVERSITY COLLEGE",
+      "StudentTypeCode": "U",
+      "StudentTypeName": "Undergraduate",
+      "EnrollmentStatus": "Full-Time",
+      "EmailAddr": "test1@wustl.edu",
+      "DoNotReleaseToDirectory": "N",
+      "AcademicLevel": "5"
+    },
+    {
+      "Student_id": "2",
+      "ActivityDate": "2020-02-14T10:46:36.163",
+      "Universal_id": "10000002",
+      "LastName": "Jazz",
+      "FirstName": "Jimmy",
+      "MiddleName": "P",
+      "Suffix": "",
+      "Prefix": "",
+      "PreferredLastName": "Jazz",
+      "PreferredFirstName": "Jim",
+      "PreferredMiddleName": "P",
+      "PreferredSuffix": "",
+      "PreferredPrefix": "",
+      "AcademicUnit": "George Warren Brown School",
+      "PrimeDivCode": "SW",
+      "PrimeDivName": "SCHOOL OF SOCIAL WORK",
+      "StudentTypeCode": "G",
+      "StudentTypeName": "Graduate",
+      "EnrollmentStatus": "Less than Half-Time",
+      "EmailAddr": "test2@wustl.edu",
+      "DoNotReleaseToDirectory": "Y",
+      "AcademicLevel": "8"
+    }
+  ]
+}

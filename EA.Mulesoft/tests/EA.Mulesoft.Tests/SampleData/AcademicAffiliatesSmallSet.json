@@ -1,0 +1,101 @@
+{
+  "meta": {
+    "PageNumber": 1,
+    "TotalPages": 1,
+    "TotalRecords": 1,
+    "RecordsPerPage": 800,
+    "ActualRecordsThisRequest": 1
+  },
+  "academicaffiliates": [
+    {
+      "Worker_id": "400100",
+      "Universal_id": null,
+      "AppointmentStatus": false,
+      "IsStudent": null,
+      "Name": {
+        "FirstName": "George",
+        "MiddleName": null,
+        "LastName": "Washington",
+        "PreferredFirstName": "George",
+        "PreferredLastName": "Washington"
+      },
+      "Appointment": [
+        
+      ],
+      "Contact": {
+        "Addresses": [
+          {
+            "Addresstype": null,
+            "PrimaryIndicator": null,
+            "AddressLine1": null,
+            "AddressLine2": null,
+            "City": null,
+            "StateProvince": null,
+            "StateProvinceCode": null,
+            "PostalCode": null,
+            "Country": null,
+            "CountryCode": null
+          }
+        ],
+        "PhoneNumbers": [
+          {
+            "CountryAccessCode": null,
+            "AreaCityCode": null,
+            "PhoneNumber": null,
+            "PhoneNumberFormatted": null,
+            "Extension": null,
+            "PhoneType": null,
+            "DeviceType": null,
+            "PrimaryIndicator": null
+          }
+        ],
+        "EmailAddresses": [
+          {
+            "EmailAddress": null,
+            "EmailType": "Home"
+          },
+          {
+            "EmailAddress": null,
+            "EmailType": "Work"
+          }
+        ]
+      },
+      "Demographic": {
+        "EthnicCategory": {
+          "EthnicCategory": null
+        },
+        "Ethnicities": [
+          {
+            "Ethnicities": null
+          }
+        ],
+        "Nationality": {
+          "NationalityCountry": null
+        },
+        "USCitizenship": {
+          "USCitizen": null
+        },
+        "Citizenships": [
+          {
+            "CitizenshipStatusCode": null,
+            "CitizenshipStatus": null,
+            "CitizenshipCountry": null,
+            "CitizenshipCountryCode": null
+          }
+        ]
+      },
+      "Biographic": {
+        "LifeEvents": {
+          "BirthDate": null
+        },
+        "Genders": [
+          {
+            "GenderType": null,
+            "GenderCategory": null
+          }
+        ]
+      }
+    }
+  ]
+}
+

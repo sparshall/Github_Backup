@@ -1,0 +1,16 @@
+SELECT TOP (1000) [UniversalId]
+      ,[WorkerId]
+      ,[LegacyEmployeeId]
+      ,[BenefitEnrollmentId]
+      ,[PhotosId]
+      ,[EmploymentProfileId]
+      ,[CertificationId]
+      ,[CompensationId]
+      ,[MembershipsId]
+      ,[BiographicId]
+      ,[ContactId]
+      ,[DemographicId]
+      ,[NameId]
+	  ,eamworker.Name.FirstName + ' ' + eamworker.Name.LastName as 'Full_Name'
+  FROM [wdhrsistoarchperslDestination_Prod].[eamworker].[Workers]
+  join [eamworker].[Name] on eamworker.Name.Id = eamworker.Workers.NameId

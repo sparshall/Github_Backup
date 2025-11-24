@@ -1,0 +1,272 @@
+{
+    "meta": {
+        "TotalRecords": 2
+    },
+    "students": [
+        {
+            "Student_id": "9060",
+            "ActivityDate": "2020-08-21T08:02:28.250",
+            "Universal_id": "1448031",
+            "Name": {
+                "Prefix": null,
+                "FirstName": "Batman",
+                "MiddleName": "Ann",
+                "LastName": "Robin",
+                "Suffix": null,
+                "PreferredPrefix": null,
+                "PreferredFirstName": "Batman",
+                "PreferredMiddleName": "Ann",
+                "PreferredLastName": "Robin",
+                "PreferredSuffix": null
+            },
+            "Demographic": {
+                "MaritalStatus": {
+                    "MaritalStatus": null
+                }
+            },
+            "Biographic": {
+                "LifeEvents": {
+                    "BirthDate": "1900-09-06T00:00:00",
+                    "DeathDate": null
+                },
+                "Genders": {
+                    "GenderType": "Female"
+                }
+            },
+            "Contact": {
+                "Addresses": [
+                    {
+                        "AddressType": "Business",
+                        "CampusMailStop": null,
+                        "AddressLine1": "One Brookings Drive",
+                        "AddressLine2": "Campus Box 1089",
+                        "AddressLine3": null,
+                        "AddressLine4": null,
+                        "AddressLine5": null,
+                        "City": "St. Louis",
+                        "StateProvinceCode": "MO",
+                        "PostalCode": "63130",
+                        "Country": null,
+                        "CountryCode": null,
+                        "Salutation": null
+                    },
+                    {
+                        "AddressType": "HRMS Campus Address",
+                        "CampusMailStop": null,
+                        "AddressLine1": "O Bookings Rd",
+                        "AddressLine2": null,
+                        "AddressLine3": null,
+                        "AddressLine4": null,
+                        "AddressLine5": null,
+                        "City": "St. Louis",
+                        "StateProvinceCode": "MO",
+                        "PostalCode": "63130",
+                        "Country": null,
+                        "CountryCode": null,
+                        "Salutation": null
+                    },
+                    {
+                        "AddressType": "Home",
+                        "CampusMailStop": null,
+                        "AddressLine1": "75 Corndawg Ave.",
+                        "AddressLine2": null,
+                        "AddressLine3": null,
+                        "AddressLine4": null,
+                        "AddressLine5": null,
+                        "City": "St. Louis",
+                        "StateProvinceCode": "MO",
+                        "PostalCode": "63330",
+                        "Country": null,
+                        "CountryCode": null,
+                        "Salutation": null
+                    },
+                    {
+                        "AddressType": "Local",
+                        "CampusMailStop": null,
+                        "AddressLine1": "75 Corndawg Ave.",
+                        "AddressLine2": null,
+                        "AddressLine3": null,
+                        "AddressLine4": null,
+                        "AddressLine5": null,
+                        "City": "Saint Louis",
+                        "StateProvinceCode": "MO",
+                        "PostalCode": "63330",
+                        "Country": "USA",
+                        "CountryCode": "US",
+                        "Salutation": null
+                    },
+                    {
+                        "AddressType": "Parent 1",
+                        "CampusMailStop": null,
+                        "AddressLine1": "111 Forest Trail",
+                        "AddressLine2": null,
+                        "AddressLine3": null,
+                        "AddressLine4": null,
+                        "AddressLine5": null,
+                        "City": "St. Louis",
+                        "StateProvinceCode": "MO",
+                        "PostalCode": "63239",
+                        "Country": null,
+                        "CountryCode": null,
+                        "Salutation": null
+                    }
+                ],
+                "PhoneNumbers": [
+                    {
+                        "PhoneNumber": "3145556041",
+                        "PhoneType": "Business",
+                        "DeviceType": null
+                    },
+                    {
+                        "PhoneNumber": "3145557248",
+                        "PhoneType": null,
+                        "DeviceType": "Mobile"
+                    },
+                    {
+                        "PhoneNumber": "3145551653",
+                        "PhoneType": "HRMS Campus Address",
+                        "DeviceType": null
+                    },
+                    {
+                        "PhoneNumber": "3145557248",
+                        "PhoneType": "Home",
+                        "DeviceType": null
+                    },
+                    {
+                        "PhoneNumber": "3145550078",
+                        "PhoneType": "Parent 1",
+                        "DeviceType": null
+                    }
+                ],
+                "EmailAddresses": {
+                    "EmailAddress": "BannR@WUSTL.EDU"
+                }
+            },
+            "AcademicUnit": "University College",
+            "AcademicEntity": "GENERAL STUDIES",
+            "PrimeDivCode": "UC",
+            "PrimeDivName": "UNIVERSITY COLLEGE",
+            "StudentTypeCode": "U",
+            "StudentTypeName": "Undergraduate",
+            "EnrollmentStatus": "Less than Half-Time",
+            "EmailAddr": "BannR@WUSTL.EDU",
+            "DoNotReleaseToDirectory": "N",
+            "AcademicLevel": "0"
+        },
+        {
+            "Student_id": "20662",
+            "ActivityDate": "2020-09-30T10:43:53.090",
+            "Universal_id": "1308404",
+            "Name": {
+                "Prefix": null,
+                "FirstName": "League",
+                "MiddleName": "Of",
+                "LastName": "Justice",
+                "Suffix": null,
+                "PreferredPrefix": null,
+                "PreferredFirstName": "League",
+                "PreferredMiddleName": "Of",
+                "PreferredLastName": "Justice",
+                "PreferredSuffix": null
+            },
+            "Demographic": {
+                "MaritalStatus": {
+                    "MaritalStatus": null
+                }
+            },
+            "Biographic": {
+                "LifeEvents": {
+                    "BirthDate": "106-03-02T00:00:00",
+                    "DeathDate": null
+                },
+                "Genders": {
+                    "GenderType": "Female"
+                }
+            },
+            "Contact": {
+                "Addresses": [
+                    {
+                        "AddressType": "Business",
+                        "CampusMailStop": null,
+                        "AddressLine1": null,
+                        "AddressLine2": null,
+                        "AddressLine3": null,
+                        "AddressLine4": null,
+                        "AddressLine5": null,
+                        "City": "Granite City",
+                        "StateProvinceCode": "IL",
+                        "PostalCode": "02040",
+                        "Country": null,
+                        "CountryCode": null,
+                        "Salutation": null
+                    },
+                    {
+                        "AddressType": "Home",
+                        "CampusMailStop": null,
+                        "AddressLine1": "3339 Garvey Drive",
+                        "AddressLine2": null,
+                        "AddressLine3": null,
+                        "AddressLine4": null,
+                        "AddressLine5": null,
+                        "City": "Edwardsville",
+                        "StateProvinceCode": "IL",
+                        "PostalCode": "02025",
+                        "Country": null,
+                        "CountryCode": null,
+                        "Salutation": null
+                    },
+                    {
+                        "AddressType": "Local",
+                        "CampusMailStop": null,
+                        "AddressLine1": "2002 Grand Blvd",
+                        "AddressLine2": null,
+                        "AddressLine3": null,
+                        "AddressLine4": null,
+                        "AddressLine5": null,
+                        "City": "Granite City",
+                        "StateProvinceCode": "IL",
+                        "PostalCode": "02040",
+                        "Country": null,
+                        "CountryCode": null,
+                        "Salutation": null
+                    }
+                ],
+                "PhoneNumbers": [
+                    {
+                        "PhoneNumber": "6185553200",
+                        "PhoneType": "Business",
+                        "DeviceType": null
+                    },
+                    {
+                        "PhoneNumber": "6185559216",
+                        "PhoneType": null,
+                        "DeviceType": "Mobile"
+                    },
+                    {
+                        "PhoneNumber": "6185559216",
+                        "PhoneType": "Home",
+                        "DeviceType": null
+                    },
+                    {
+                        "PhoneNumber": "6184555775",
+                        "PhoneType": "Local",
+                        "DeviceType": null
+                    }
+                ],
+                "EmailAddresses": {
+                    "EmailAddress": "LgOjustice@wustl.edu"
+                }
+            },
+            "AcademicUnit": "Henry Edwin Sever Institute",
+            "AcademicEntity": "HEALTH CARE OPERATIONS",
+            "PrimeDivCode": "TG",
+            "PrimeDivName": "ENGINEERING - SEVER INSTITUTE",
+            "StudentTypeCode": "G",
+            "StudentTypeName": "Graduate",
+            "EnrollmentStatus": "Less than Half-Time",
+            "EmailAddr": "LgOjustice@wustl.edu",
+            "DoNotReleaseToDirectory": "N",
+            "AcademicLevel": "6"
+        }
+    ]
+}

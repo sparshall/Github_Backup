@@ -1,0 +1,49 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netcoreapp2.1</TargetFramework>
+    <RootNamespace>EA.PMWeb</RootNamespace>
+    <PackageId>EA.PMWeb</PackageId>
+    <Version>1.2.0</Version>
+    <Title>EA.PMWeb</Title>
+    <Authors>Nick Kondis (kondisn@wustl.edu), Naresh Gundu, Jon Willis</Authors>
+    <Description>Nuget package for talking to PMWeb.</Description>
+    <Company>Washington University St. Louis</Company>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    <PackageIcon>appicon.png</PackageIcon>
+    <RepositoryUrl>https://bitbucket.wustl.edu/projects/EAARC/repos/ea.pmweb/browse</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageTags>DRA,EA,PMWeb</PackageTags>
+    <Copyright>Copyright © Washington University Saint Louis - Enterprise Applications. All rights Reserved</Copyright>
+    <PackageProjectUrl>https://confluence.wustl.edu/display/EnterpriseApplications/PMWeb</PackageProjectUrl>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="ViewModels\Companies.svc\**" />
+    <EmbeddedResource Remove="ViewModels\Companies.svc\**" />
+    <None Remove="ViewModels\Companies.svc\**" />
+    <None Include="..\..\appicon.png">
+      <Pack>True</Pack>
+      <PackagePath></PackagePath>
+    </None>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="9.0.0" />
+    <PackageReference Include="AutoMapper.Extensions.Microsoft.DependencyInjection" Version="7.0.0" />
+    <PackageReference Include="EA.KeyVault" Version="1.0.2" />
+    <PackageReference Include="FluentValidation" Version="8.5.1" />
+    <PackageReference Include="Microsoft.Extensions.Configuration" Version="2.1.1" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" Version="2.1.1" />
+    <PackageReference Include="Microsoft.Extensions.Http" Version="2.1.1" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="2.1.1" />
+    <PackageReference Include="Newtonsoft.Json" Version="12.0.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>..\..\..\Program Files\dotnet\sdk\NuGetFallbackFolder\newtonsoft.json\9.0.1\lib\netstandard1.0\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,1 @@
+  update [afm].[wu_cleanup_ctrl] set cleanup_active = 'Y' where cleanup_section = '6-Planning Correction Needed'

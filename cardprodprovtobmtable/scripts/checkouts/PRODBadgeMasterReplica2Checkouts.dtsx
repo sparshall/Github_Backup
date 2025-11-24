@@ -1,0 +1,2756 @@
+<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="3/25/2024 10:20:20 AM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="1V000WL-91313M3"
+  DTS:CreatorName="ACCOUNTS\fstephen"
+  DTS:Description="PRODBadgeMasterSource2Checkouts"
+  DTS:DTSID="{A1BDC295-18E4-4E10-85B5-E1CC01AF8928}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="15.0.2000.229"
+  DTS:LocaleID="1033"
+  DTS:MaxErrorCount="0"
+  DTS:ObjectName="PRODBadgeMasterSource2Checkouts"
+  DTS:VersionGUID="{3C9DD59A-665B-4525-ABB3-3321BAA385EE}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:ConnectionManagers>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[DestinationConnectionOLEDB]"
+      DTS:CreationName="OLEDB"
+      DTS:DTSID="{294776A7-DC93-42A5-9209-E6DB208338EF}"
+      DTS:ObjectName="DestinationConnectionOLEDB">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectRetryCount="1"
+          DTS:ConnectRetryInterval="5"
+          DTS:ConnectionString="Data Source=bmdbhub-dev.wustl.edu;Initial Catalog=CheckoutsDB;Provider=SQLNCLI11;Integrated Security=SSPI;Auto Translate=false;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[SourceConnectionOLEDB]"
+      DTS:CreationName="OLEDB"
+      DTS:DTSID="{D777C007-CEFE-48EF-9B1F-FEF33BBF6389}"
+      DTS:ObjectName="SourceConnectionOLEDB">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectRetryCount="1"
+          DTS:ConnectRetryInterval="5"
+          DTS:ConnectionString="Data Source=sisdb.wustl.edu;Initial Catalog=Student_Info;Provider=SQLNCLI11;Integrated Security=SSPI;Auto Translate=false;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+  </DTS:ConnectionManagers>
+  <DTS:Variables />
+  <DTS:Executables>
+    <DTS:Executable
+      DTS:refId="Package\Data Flow Task 1"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:DTSID="{75FAFFBE-31E6-4C8C-9C0C-574059E762B6}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:FailPackageOnFailure="True"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Data Flow Task 1"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          defaultBufferSize="3145728"
+          version="1">
+          <components>
+            <component
+              refId="Package\Data Flow Task 1\Destination - BadgeMaster"
+              componentClassID="Microsoft.OLEDBDestination"
+              contactInfo="OLE DB Destination;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;4"
+              description="OLE DB Destination"
+              name="Destination - BadgeMaster"
+              usesDispositions="true"
+              version="4">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of the database object used to open a rowset."
+                  name="OpenRowset">[dbo].[BadgeMasterReplica]</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the variable that contains the name of the database object used to open a rowset."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="The SQL command to be executed."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the column code page to use when code page information is unavailable from the data source."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Forces the use of the DefaultCodePage property value when describing character data."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the mode used to access the database."
+                  name="AccessMode"
+                  typeConverter="AccessMode">3</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the values supplied for identity columns will be copied to the destination. If false, values for identity columns will be auto-generated at the destination. Applies only if fast load is turned on."
+                  name="FastLoadKeepIdentity">false</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the columns containing null will have null inserted in the destination. If false, columns containing null will have their default values inserted at the destination. Applies only if fast load is turned on."
+                  name="FastLoadKeepNulls">false</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies options to be used with fast load.  Applies only if fast load is turned on."
+                  name="FastLoadOptions">TABLOCK,CHECK_CONSTRAINTS</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies when commits are issued during data insertion.  A value of 0 specifies that one commit will be issued at the end of data insertion.  Applies only if fast load is turned on."
+                  name="FastLoadMaxInsertCommitSize">2147483647</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Data Flow Task 1\Destination - BadgeMaster.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[DestinationConnectionOLEDB]"
+                  connectionManagerRefId="Package.ConnectionManagers[DestinationConnectionOLEDB]"
+                  description="The OLE DB runtime connection used to access the database."
+                  name="OleDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input]"
+                  errorOrTruncationOperation="Insert"
+                  errorRowDisposition="FailComponent"
+                  hasSideEffects="true"
+                  name="Destination Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[IdentNo]"
+                      cachedDataType="i4"
+                      cachedName="IdentNo"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[IdentNo]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[IdentNo]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[CardId]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="9"
+                      cachedName="CardId"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[CardId]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[CardId]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[LastName]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="25"
+                      cachedName="LastName"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[LastName]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[LastName]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[FirstName]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="25"
+                      cachedName="FirstName"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[FirstName]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[FirstName]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[Title]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="5"
+                      cachedName="Title"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[Title]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[Title]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[CardType]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="3"
+                      cachedName="CardType"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[CardType]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[CardType]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[CardStatus]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="1"
+                      cachedName="CardStatus"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[CardStatus]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[CardStatus]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[LostCardCode]"
+                      cachedDataType="i4"
+                      cachedName="LostCardCode"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[LostCardCode]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[LostCardCode]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[LCCChangeDate]"
+                      cachedDataType="dbTimeStamp"
+                      cachedName="LCCChangeDate"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[LCCChangeDate]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[LCCChangeDate]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[RecordCreateDate]"
+                      cachedDataType="dbTimeStamp"
+                      cachedName="RecordCreateDate"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[RecordCreateDate]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[RecordCreateDate]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[BatchMaintDate]"
+                      cachedDataType="dbTimeStamp"
+                      cachedName="BatchMaintDate"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[BatchMaintDate]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[BatchMaintDate]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[OnLineMaintDate]"
+                      cachedDataType="dbTimeStamp"
+                      cachedName="OnLineMaintDate"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[OnLineMaintDate]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[OnLineMaintDate]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[ChangedBy]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="10"
+                      cachedName="ChangedBy"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[ChangedBy]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[ChangedBy]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[CardCreateDate]"
+                      cachedDataType="dbTimeStamp"
+                      cachedName="CardCreateDate"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[CardCreateDate]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[CardCreateDate]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[ExpirationDate]"
+                      cachedDataType="dbTimeStamp"
+                      cachedName="ExpirationDate"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[ExpirationDate]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[ExpirationDate]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[OriginalStudentId]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="9"
+                      cachedName="OriginalStudentId"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[OriginalStudentId]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[OriginalStudentId]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[TypeStudent]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="1"
+                      cachedName="TypeStudent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[TypeStudent]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[TypeStudent]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[StudentId]"
+                      cachedDataType="i4"
+                      cachedName="StudentId"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[StudentId]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[StudentId]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[StudentStatus]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="1"
+                      cachedName="StudentStatus"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[StudentStatus]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[StudentStatus]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[StudentPrimeDiv]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="2"
+                      cachedName="StudentPrimeDiv"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[StudentPrimeDiv]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[StudentPrimeDiv]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[TypeEmployee]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="1"
+                      cachedName="TypeEmployee"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[TypeEmployee]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[TypeEmployee]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[EmployeeStatus]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="1"
+                      cachedName="EmployeeStatus"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[EmployeeStatus]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[EmployeeStatus]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[FacultyStaffDept]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="4"
+                      cachedName="FacultyStaffDept"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[FacultyStaffDept]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[FacultyStaffDept]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[Affiliation]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="20"
+                      cachedName="Affiliation"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[Affiliation]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[Affiliation]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[PictureFileName]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="80"
+                      cachedName="PictureFileName"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[PictureFileName]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[PictureFileName]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[Flag1]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="1"
+                      cachedName="Flag1"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[Flag1]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[Flag1]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[Flag2]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="1"
+                      cachedName="Flag2"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[Flag2]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[Flag2]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[Flag3]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="4"
+                      cachedName="Flag3"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[Flag3]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[Flag3]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[EmpID]"
+                      cachedDataType="i4"
+                      cachedName="EmpID"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[EmpID]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[EmpID]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[IDonCard]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="9"
+                      cachedName="IDonCard"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[IDonCard]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[IDonCard]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[LCConCard]"
+                      cachedDataType="i4"
+                      cachedName="LCConCard"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[LCConCard]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[LCConCard]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[PrimaryRole]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="3"
+                      cachedName="PrimaryRole"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[PrimaryRole]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[PrimaryRole]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[NationalID]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="9"
+                      cachedName="NationalID"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[NationalID]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[NationalID]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[BadgeMasterID]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="9"
+                      cachedName="BadgeMasterID"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[BadgeMasterID]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[BadgeMasterID]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[UsingBMID]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="1"
+                      cachedName="UsingBMID"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[UsingBMID]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[UsingBMID]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[CardIDChangeDt]"
+                      cachedDataType="dbTimeStamp"
+                      cachedName="CardIDChangeDt"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[CardIDChangeDt]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[CardIDChangeDt]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[NameChangeDt]"
+                      cachedDataType="dbTimeStamp"
+                      cachedName="NameChangeDt"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[NameChangeDt]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[NameChangeDt]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[ADISIDChangeDt]"
+                      cachedDataType="dbTimeStamp"
+                      cachedName="ADISIDChangeDt"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[ADISIDChangeDt]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[ADISIDChangeDt]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[EmpIDChangeDt]"
+                      cachedDataType="dbTimeStamp"
+                      cachedName="EmpIDChangeDt"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[EmpIDChangeDt]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[EmpIDChangeDt]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[StudentIdChangeDt]"
+                      cachedDataType="dbTimeStamp"
+                      cachedName="StudentIdChangeDt"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[StudentIdChangeDt]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[StudentIdChangeDt]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[BMSyncDate]"
+                      cachedDataType="dbTimeStamp"
+                      cachedName="BMSyncDate"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[BMSyncDate]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[BMSyncDate]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[BMSyncStatus]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="1"
+                      cachedName="BMSyncStatus"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[BMSyncStatus]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[BMSyncStatus]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[BMObsolete]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="1"
+                      cachedName="BMObsolete"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[BMObsolete]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[BMObsolete]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[BMCardSource]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="1"
+                      cachedName="BMCardSource"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[BMCardSource]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[BMCardSource]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[IDAChangeDt]"
+                      cachedDataType="dbTimeStamp"
+                      cachedName="IDAChangeDt"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[IDAChangeDt]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[IDAChangeDt]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[IDAChangeUID]"
+                      cachedDataType="i4"
+                      cachedName="IDAChangeUID"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[IDAChangeUID]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[IDAChangeUID]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[ADISID]"
+                      cachedDataType="i4"
+                      cachedName="ADISID"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[ADISID]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[ADISID]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[altFirstName]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="altFirstName"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[altFirstName]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[altFirstName]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[altMiddleName]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="altMiddleName"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[altMiddleName]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[altMiddleName]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[ADISRelation]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="1"
+                      cachedName="ADISRelation"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[ADISRelation]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[ADISRelation]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[MedRecordId]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="255"
+                      cachedName="MedRecordId"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[MedRecordId]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[MedRecordId]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[BMCardSourceOverride]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="1"
+                      cachedName="BMCardSourceOverride"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[BMCardSourceOverride]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[BMCardSourceOverride]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[BMCardSourceChangeDt]"
+                      cachedDataType="dbTimeStamp"
+                      cachedName="BMCardSourceChangeDt"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[BMCardSourceChangeDt]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[BMCardSourceChangeDt]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[EliotFormattedName]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="255"
+                      cachedName="EliotFormattedName"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[EliotFormattedName]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[EliotFormattedName]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[EliotFormattedNameChangeDt]"
+                      cachedDataType="dbTimeStamp"
+                      cachedName="EliotFormattedNameChangeDt"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[EliotFormattedNameChangeDt]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[EliotFormattedNameChangeDt]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[Organization]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="150"
+                      cachedName="Organization"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[Organization]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[Organization]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[Telephone]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="25"
+                      cachedName="Telephone"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[Telephone]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[Telephone]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[RequestorLastName]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="25"
+                      cachedName="RequestorLastName"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[RequestorLastName]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[RequestorLastName]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[RequestorFirstName]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="25"
+                      cachedName="RequestorFirstName"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[RequestorFirstName]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[RequestorFirstName]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[RequestorOrganization]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="150"
+                      cachedName="RequestorOrganization"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[RequestorOrganization]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[RequestorOrganization]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[RequestorTelephone]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="25"
+                      cachedName="RequestorTelephone"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[RequestorTelephone]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[RequestorTelephone]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[AccessRequested]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="150"
+                      cachedName="AccessRequested"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[AccessRequested]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[AccessRequested]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[ExpirationChangeDt]"
+                      cachedDataType="dbTimeStamp"
+                      cachedName="ExpirationChangeDt"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[ExpirationChangeDt]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[ExpirationChangeDt]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[OrganizationChangeDt]"
+                      cachedDataType="dbTimeStamp"
+                      cachedName="OrganizationChangeDt"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[OrganizationChangeDt]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[OrganizationChangeDt]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[FirstNamePrefSub]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="25"
+                      cachedName="FirstNamePrefSub"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[FirstNamePrefSub]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[FirstNamePrefSub]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[FullNameofRecord]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="65"
+                      cachedName="FullNameofRecord"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[FullNameofRecord]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[FullNameofRecord]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[MedicalBadgeNumber]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="MedicalBadgeNumber"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[MedicalBadgeNumber]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[MedicalBadgeNumber]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[MedicalIssueCount]"
+                      cachedDataType="i2"
+                      cachedName="MedicalIssueCount"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[MedicalIssueCount]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[MedicalIssueCount]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[MedicalBadgeEnabled]"
+                      cachedDataType="bool"
+                      cachedName="MedicalBadgeEnabled"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[MedicalBadgeEnabled]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[MedicalBadgeEnabled]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[MedicalLastChangedDate]"
+                      cachedDataType="dbTimeStamp"
+                      cachedName="MedicalLastChangedDate"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[MedicalLastChangedDate]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[MedicalLastChangedDate]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[UNCPictureFileName]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="127"
+                      cachedName="UNCPictureFileName"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[UNCPictureFileName]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[UNCPictureFileName]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].Columns[CloudCardDownloadDt]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="14"
+                      cachedName="CloudCardDownloadDt"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[CloudCardDownloadDt]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[CloudCardDownloadDt]" />
+                  </inputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[IdentNo]"
+                      dataType="i4"
+                      name="IdentNo" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[CardId]"
+                      codePage="1252"
+                      dataType="str"
+                      length="9"
+                      name="CardId" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[LastName]"
+                      codePage="1252"
+                      dataType="str"
+                      length="25"
+                      name="LastName" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[FirstName]"
+                      codePage="1252"
+                      dataType="str"
+                      length="25"
+                      name="FirstName" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[Title]"
+                      codePage="1252"
+                      dataType="str"
+                      length="5"
+                      name="Title" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[CardType]"
+                      codePage="1252"
+                      dataType="str"
+                      length="3"
+                      name="CardType" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[CardStatus]"
+                      codePage="1252"
+                      dataType="str"
+                      length="1"
+                      name="CardStatus" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[LostCardCode]"
+                      dataType="i4"
+                      name="LostCardCode" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[LCCChangeDate]"
+                      dataType="dbTimeStamp"
+                      name="LCCChangeDate" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[RecordCreateDate]"
+                      dataType="dbTimeStamp"
+                      name="RecordCreateDate" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[BatchMaintDate]"
+                      dataType="dbTimeStamp"
+                      name="BatchMaintDate" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[OnLineMaintDate]"
+                      dataType="dbTimeStamp"
+                      name="OnLineMaintDate" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[ChangedBy]"
+                      codePage="1252"
+                      dataType="str"
+                      length="10"
+                      name="ChangedBy" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[CardCreateDate]"
+                      dataType="dbTimeStamp"
+                      name="CardCreateDate" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[ExpirationDate]"
+                      dataType="dbTimeStamp"
+                      name="ExpirationDate" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[OriginalStudentId]"
+                      codePage="1252"
+                      dataType="str"
+                      length="9"
+                      name="OriginalStudentId" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[TypeStudent]"
+                      codePage="1252"
+                      dataType="str"
+                      length="1"
+                      name="TypeStudent" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[StudentId]"
+                      dataType="i4"
+                      name="StudentId" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[StudentStatus]"
+                      codePage="1252"
+                      dataType="str"
+                      length="1"
+                      name="StudentStatus" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[StudentPrimeDiv]"
+                      codePage="1252"
+                      dataType="str"
+                      length="2"
+                      name="StudentPrimeDiv" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[TypeEmployee]"
+                      codePage="1252"
+                      dataType="str"
+                      length="1"
+                      name="TypeEmployee" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[EmployeeStatus]"
+                      codePage="1252"
+                      dataType="str"
+                      length="1"
+                      name="EmployeeStatus" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[FacultyStaffDept]"
+                      codePage="1252"
+                      dataType="str"
+                      length="4"
+                      name="FacultyStaffDept" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[Affiliation]"
+                      codePage="1252"
+                      dataType="str"
+                      length="20"
+                      name="Affiliation" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[PictureFileName]"
+                      codePage="1252"
+                      dataType="str"
+                      length="80"
+                      name="PictureFileName" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[Flag1]"
+                      codePage="1252"
+                      dataType="str"
+                      length="1"
+                      name="Flag1" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[Flag2]"
+                      codePage="1252"
+                      dataType="str"
+                      length="1"
+                      name="Flag2" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[Flag3]"
+                      codePage="1252"
+                      dataType="str"
+                      length="4"
+                      name="Flag3" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[EmpID]"
+                      dataType="i4"
+                      name="EmpID" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[IDonCard]"
+                      codePage="1252"
+                      dataType="str"
+                      length="9"
+                      name="IDonCard" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[LCConCard]"
+                      dataType="i4"
+                      name="LCConCard" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[PrimaryRole]"
+                      codePage="1252"
+                      dataType="str"
+                      length="3"
+                      name="PrimaryRole" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[NationalID]"
+                      codePage="1252"
+                      dataType="str"
+                      length="9"
+                      name="NationalID" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[BadgeMasterID]"
+                      codePage="1252"
+                      dataType="str"
+                      length="9"
+                      name="BadgeMasterID" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[UsingBMID]"
+                      codePage="1252"
+                      dataType="str"
+                      length="1"
+                      name="UsingBMID" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[CardIDChangeDt]"
+                      dataType="dbTimeStamp"
+                      name="CardIDChangeDt" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[NameChangeDt]"
+                      dataType="dbTimeStamp"
+                      name="NameChangeDt" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[ADISIDChangeDt]"
+                      dataType="dbTimeStamp"
+                      name="ADISIDChangeDt" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[EmpIDChangeDt]"
+                      dataType="dbTimeStamp"
+                      name="EmpIDChangeDt" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[StudentIdChangeDt]"
+                      dataType="dbTimeStamp"
+                      name="StudentIdChangeDt" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[BMSyncDate]"
+                      dataType="dbTimeStamp"
+                      name="BMSyncDate" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[BMSyncStatus]"
+                      codePage="1252"
+                      dataType="str"
+                      length="1"
+                      name="BMSyncStatus" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[BMObsolete]"
+                      codePage="1252"
+                      dataType="str"
+                      length="1"
+                      name="BMObsolete" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[BMCardSource]"
+                      codePage="1252"
+                      dataType="str"
+                      length="1"
+                      name="BMCardSource" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[IDAChangeDt]"
+                      dataType="dbTimeStamp"
+                      name="IDAChangeDt" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[IDAChangeUID]"
+                      dataType="i4"
+                      name="IDAChangeUID" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[ADISID]"
+                      dataType="i4"
+                      name="ADISID" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[altFirstName]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="altFirstName" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[altMiddleName]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="altMiddleName" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[ADISRelation]"
+                      codePage="1252"
+                      dataType="str"
+                      length="1"
+                      name="ADISRelation" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[MedRecordId]"
+                      codePage="1252"
+                      dataType="str"
+                      length="255"
+                      name="MedRecordId" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[BMCardSourceOverride]"
+                      codePage="1252"
+                      dataType="str"
+                      length="1"
+                      name="BMCardSourceOverride" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[BMCardSourceChangeDt]"
+                      dataType="dbTimeStamp"
+                      name="BMCardSourceChangeDt" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[EliotFormattedName]"
+                      codePage="1252"
+                      dataType="str"
+                      length="255"
+                      name="EliotFormattedName" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[EliotFormattedNameChangeDt]"
+                      dataType="dbTimeStamp"
+                      name="EliotFormattedNameChangeDt" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[Organization]"
+                      codePage="1252"
+                      dataType="str"
+                      length="150"
+                      name="Organization" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[Telephone]"
+                      codePage="1252"
+                      dataType="str"
+                      length="25"
+                      name="Telephone" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[RequestorLastName]"
+                      codePage="1252"
+                      dataType="str"
+                      length="25"
+                      name="RequestorLastName" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[RequestorFirstName]"
+                      codePage="1252"
+                      dataType="str"
+                      length="25"
+                      name="RequestorFirstName" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[RequestorOrganization]"
+                      codePage="1252"
+                      dataType="str"
+                      length="150"
+                      name="RequestorOrganization" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[RequestorTelephone]"
+                      codePage="1252"
+                      dataType="str"
+                      length="25"
+                      name="RequestorTelephone" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[AccessRequested]"
+                      codePage="1252"
+                      dataType="str"
+                      length="150"
+                      name="AccessRequested" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[ExpirationChangeDt]"
+                      dataType="dbTimeStamp"
+                      name="ExpirationChangeDt" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[OrganizationChangeDt]"
+                      dataType="dbTimeStamp"
+                      name="OrganizationChangeDt" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[FirstNamePrefSub]"
+                      codePage="1252"
+                      dataType="str"
+                      length="25"
+                      name="FirstNamePrefSub" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[FullNameofRecord]"
+                      codePage="1252"
+                      dataType="str"
+                      length="65"
+                      name="FullNameofRecord" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[MedicalBadgeNumber]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="MedicalBadgeNumber" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[MedicalIssueCount]"
+                      dataType="i2"
+                      name="MedicalIssueCount" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[MedicalBadgeEnabled]"
+                      dataType="bool"
+                      name="MedicalBadgeEnabled" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[MedicalLastChangedDate]"
+                      dataType="dbTimeStamp"
+                      name="MedicalLastChangedDate" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[UNCPictureFileName]"
+                      codePage="1252"
+                      dataType="str"
+                      length="127"
+                      name="UNCPictureFileName" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input].ExternalColumns[CloudCardDownloadDt]"
+                      codePage="1252"
+                      dataType="str"
+                      length="14"
+                      name="CloudCardDownloadDt" />
+                  </externalMetadataColumns>
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Data Flow Task 1\Destination - BadgeMaster.Outputs[OLE DB Destination Error Output]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="OLE DB Destination Error Output"
+                  synchronousInputId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task 1\Destination - BadgeMaster.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Destination - BadgeMaster.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task 1\Destination - BadgeMaster.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Data Flow Task 1\Source - BadgeMaster"
+              componentClassID="Microsoft.OLEDBSource"
+              contactInfo="OLE DB Source;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;7"
+              description="OLE DB Source"
+              name="Source - BadgeMaster"
+              usesDispositions="true"
+              version="7">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of the database object used to open a rowset."
+                  name="OpenRowset">[dbo].[BadgeMaster]</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the variable that contains the name of the database object used to open a rowset."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="The SQL command to be executed."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.String"
+                  description="The variable that contains the SQL command to be executed."
+                  name="SqlCommandVariable"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the column code page to use when code page information is unavailable from the data source."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Forces the use of the DefaultCodePage property value when describing character data."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the mode used to access the database."
+                  name="AccessMode"
+                  typeConverter="AccessMode">0</property>
+                <property
+                  dataType="System.String"
+                  description="The mappings between the parameters in the SQL command and variables."
+                  name="ParameterMapping"></property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Data Flow Task 1\Source - BadgeMaster.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[SourceConnectionOLEDB]"
+                  connectionManagerRefId="Package.ConnectionManagers[SourceConnectionOLEDB]"
+                  description="The OLE DB runtime connection used to access the database."
+                  name="OleDbConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output]"
+                  name="OLE DB Source Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[IdentNo]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[IdentNo]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[IdentNo]"
+                      name="IdentNo"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[CardId]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[CardId]"
+                      length="9"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[CardId]"
+                      name="CardId"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[LastName]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[LastName]"
+                      length="25"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[LastName]"
+                      name="LastName"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[FirstName]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[FirstName]"
+                      length="25"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[FirstName]"
+                      name="FirstName"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[Title]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[Title]"
+                      length="5"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[Title]"
+                      name="Title"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[CardType]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[CardType]"
+                      length="3"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[CardType]"
+                      name="CardType"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[CardStatus]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[CardStatus]"
+                      length="1"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[CardStatus]"
+                      name="CardStatus"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[LostCardCode]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[LostCardCode]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[LostCardCode]"
+                      name="LostCardCode"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[LCCChangeDate]"
+                      dataType="dbTimeStamp"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[LCCChangeDate]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[LCCChangeDate]"
+                      name="LCCChangeDate"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[RecordCreateDate]"
+                      dataType="dbTimeStamp"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[RecordCreateDate]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[RecordCreateDate]"
+                      name="RecordCreateDate"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[BatchMaintDate]"
+                      dataType="dbTimeStamp"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[BatchMaintDate]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[BatchMaintDate]"
+                      name="BatchMaintDate"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[OnLineMaintDate]"
+                      dataType="dbTimeStamp"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[OnLineMaintDate]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[OnLineMaintDate]"
+                      name="OnLineMaintDate"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[ChangedBy]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[ChangedBy]"
+                      length="10"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[ChangedBy]"
+                      name="ChangedBy"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[CardCreateDate]"
+                      dataType="dbTimeStamp"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[CardCreateDate]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[CardCreateDate]"
+                      name="CardCreateDate"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[ExpirationDate]"
+                      dataType="dbTimeStamp"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[ExpirationDate]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[ExpirationDate]"
+                      name="ExpirationDate"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[OriginalStudentId]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[OriginalStudentId]"
+                      length="9"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[OriginalStudentId]"
+                      name="OriginalStudentId"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[TypeStudent]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[TypeStudent]"
+                      length="1"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[TypeStudent]"
+                      name="TypeStudent"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[StudentId]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[StudentId]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[StudentId]"
+                      name="StudentId"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[StudentStatus]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[StudentStatus]"
+                      length="1"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[StudentStatus]"
+                      name="StudentStatus"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[StudentPrimeDiv]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[StudentPrimeDiv]"
+                      length="2"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[StudentPrimeDiv]"
+                      name="StudentPrimeDiv"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[TypeEmployee]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[TypeEmployee]"
+                      length="1"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[TypeEmployee]"
+                      name="TypeEmployee"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[EmployeeStatus]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[EmployeeStatus]"
+                      length="1"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[EmployeeStatus]"
+                      name="EmployeeStatus"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[FacultyStaffDept]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[FacultyStaffDept]"
+                      length="4"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[FacultyStaffDept]"
+                      name="FacultyStaffDept"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[Affiliation]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[Affiliation]"
+                      length="20"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[Affiliation]"
+                      name="Affiliation"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[PictureFileName]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[PictureFileName]"
+                      length="80"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[PictureFileName]"
+                      name="PictureFileName"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[Flag1]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[Flag1]"
+                      length="1"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[Flag1]"
+                      name="Flag1"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[Flag2]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[Flag2]"
+                      length="1"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[Flag2]"
+                      name="Flag2"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[Flag3]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[Flag3]"
+                      length="4"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[Flag3]"
+                      name="Flag3"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[EmpID]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[EmpID]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[EmpID]"
+                      name="EmpID"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[IDonCard]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[IDonCard]"
+                      length="9"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[IDonCard]"
+                      name="IDonCard"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[LCConCard]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[LCConCard]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[LCConCard]"
+                      name="LCConCard"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[PrimaryRole]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[PrimaryRole]"
+                      length="3"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[PrimaryRole]"
+                      name="PrimaryRole"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[NationalID]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[NationalID]"
+                      length="9"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[NationalID]"
+                      name="NationalID"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[BadgeMasterID]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[BadgeMasterID]"
+                      length="9"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[BadgeMasterID]"
+                      name="BadgeMasterID"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[UsingBMID]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[UsingBMID]"
+                      length="1"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[UsingBMID]"
+                      name="UsingBMID"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[CardIDChangeDt]"
+                      dataType="dbTimeStamp"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[CardIDChangeDt]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[CardIDChangeDt]"
+                      name="CardIDChangeDt"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[NameChangeDt]"
+                      dataType="dbTimeStamp"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[NameChangeDt]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[NameChangeDt]"
+                      name="NameChangeDt"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[ADISIDChangeDt]"
+                      dataType="dbTimeStamp"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[ADISIDChangeDt]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[ADISIDChangeDt]"
+                      name="ADISIDChangeDt"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[EmpIDChangeDt]"
+                      dataType="dbTimeStamp"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[EmpIDChangeDt]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[EmpIDChangeDt]"
+                      name="EmpIDChangeDt"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[StudentIdChangeDt]"
+                      dataType="dbTimeStamp"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[StudentIdChangeDt]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[StudentIdChangeDt]"
+                      name="StudentIdChangeDt"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[BMSyncDate]"
+                      dataType="dbTimeStamp"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[BMSyncDate]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[BMSyncDate]"
+                      name="BMSyncDate"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[BMSyncStatus]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[BMSyncStatus]"
+                      length="1"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[BMSyncStatus]"
+                      name="BMSyncStatus"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[BMObsolete]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[BMObsolete]"
+                      length="1"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[BMObsolete]"
+                      name="BMObsolete"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[BMCardSource]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[BMCardSource]"
+                      length="1"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[BMCardSource]"
+                      name="BMCardSource"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[IDAChangeDt]"
+                      dataType="dbTimeStamp"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[IDAChangeDt]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[IDAChangeDt]"
+                      name="IDAChangeDt"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[IDAChangeUID]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[IDAChangeUID]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[IDAChangeUID]"
+                      name="IDAChangeUID"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[ADISID]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[ADISID]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[ADISID]"
+                      name="ADISID"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[altFirstName]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[altFirstName]"
+                      length="50"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[altFirstName]"
+                      name="altFirstName"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[altMiddleName]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[altMiddleName]"
+                      length="50"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[altMiddleName]"
+                      name="altMiddleName"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[ADISRelation]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[ADISRelation]"
+                      length="1"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[ADISRelation]"
+                      name="ADISRelation"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[MedRecordId]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[MedRecordId]"
+                      length="255"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[MedRecordId]"
+                      name="MedRecordId"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[BMCardSourceOverride]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[BMCardSourceOverride]"
+                      length="1"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[BMCardSourceOverride]"
+                      name="BMCardSourceOverride"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[BMCardSourceChangeDt]"
+                      dataType="dbTimeStamp"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[BMCardSourceChangeDt]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[BMCardSourceChangeDt]"
+                      name="BMCardSourceChangeDt"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[EliotFormattedName]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[EliotFormattedName]"
+                      length="255"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[EliotFormattedName]"
+                      name="EliotFormattedName"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[EliotFormattedNameChangeDt]"
+                      dataType="dbTimeStamp"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[EliotFormattedNameChangeDt]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[EliotFormattedNameChangeDt]"
+                      name="EliotFormattedNameChangeDt"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[Organization]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[Organization]"
+                      length="150"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[Organization]"
+                      name="Organization"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[Telephone]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[Telephone]"
+                      length="25"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[Telephone]"
+                      name="Telephone"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[RequestorLastName]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[RequestorLastName]"
+                      length="25"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[RequestorLastName]"
+                      name="RequestorLastName"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[RequestorFirstName]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[RequestorFirstName]"
+                      length="25"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[RequestorFirstName]"
+                      name="RequestorFirstName"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[RequestorOrganization]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[RequestorOrganization]"
+                      length="150"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[RequestorOrganization]"
+                      name="RequestorOrganization"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[RequestorTelephone]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[RequestorTelephone]"
+                      length="25"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[RequestorTelephone]"
+                      name="RequestorTelephone"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[AccessRequested]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[AccessRequested]"
+                      length="150"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[AccessRequested]"
+                      name="AccessRequested"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[ExpirationChangeDt]"
+                      dataType="dbTimeStamp"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[ExpirationChangeDt]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[ExpirationChangeDt]"
+                      name="ExpirationChangeDt"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[OrganizationChangeDt]"
+                      dataType="dbTimeStamp"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[OrganizationChangeDt]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[OrganizationChangeDt]"
+                      name="OrganizationChangeDt"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[FirstNamePrefSub]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[FirstNamePrefSub]"
+                      length="25"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[FirstNamePrefSub]"
+                      name="FirstNamePrefSub"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[FullNameofRecord]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[FullNameofRecord]"
+                      length="65"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[FullNameofRecord]"
+                      name="FullNameofRecord"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[MedicalBadgeNumber]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[MedicalBadgeNumber]"
+                      length="50"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[MedicalBadgeNumber]"
+                      name="MedicalBadgeNumber"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[MedicalIssueCount]"
+                      dataType="i2"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[MedicalIssueCount]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[MedicalIssueCount]"
+                      name="MedicalIssueCount"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[MedicalBadgeEnabled]"
+                      dataType="bool"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[MedicalBadgeEnabled]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[MedicalBadgeEnabled]"
+                      name="MedicalBadgeEnabled"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[MedicalLastChangedDate]"
+                      dataType="dbTimeStamp"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[MedicalLastChangedDate]"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[MedicalLastChangedDate]"
+                      name="MedicalLastChangedDate"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[UNCPictureFileName]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[UNCPictureFileName]"
+                      length="127"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[UNCPictureFileName]"
+                      name="UNCPictureFileName"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[CloudCardDownloadDt]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[CloudCardDownloadDt]"
+                      length="14"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].Columns[CloudCardDownloadDt]"
+                      name="CloudCardDownloadDt"
+                      truncationRowDisposition="FailComponent" />
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[IdentNo]"
+                      dataType="i4"
+                      name="IdentNo" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[CardId]"
+                      codePage="1252"
+                      dataType="str"
+                      length="9"
+                      name="CardId" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[LastName]"
+                      codePage="1252"
+                      dataType="str"
+                      length="25"
+                      name="LastName" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[FirstName]"
+                      codePage="1252"
+                      dataType="str"
+                      length="25"
+                      name="FirstName" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[Title]"
+                      codePage="1252"
+                      dataType="str"
+                      length="5"
+                      name="Title" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[CardType]"
+                      codePage="1252"
+                      dataType="str"
+                      length="3"
+                      name="CardType" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[CardStatus]"
+                      codePage="1252"
+                      dataType="str"
+                      length="1"
+                      name="CardStatus" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[LostCardCode]"
+                      dataType="i4"
+                      name="LostCardCode" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[LCCChangeDate]"
+                      dataType="dbTimeStamp"
+                      name="LCCChangeDate" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[RecordCreateDate]"
+                      dataType="dbTimeStamp"
+                      name="RecordCreateDate" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[BatchMaintDate]"
+                      dataType="dbTimeStamp"
+                      name="BatchMaintDate" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[OnLineMaintDate]"
+                      dataType="dbTimeStamp"
+                      name="OnLineMaintDate" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[ChangedBy]"
+                      codePage="1252"
+                      dataType="str"
+                      length="10"
+                      name="ChangedBy" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[CardCreateDate]"
+                      dataType="dbTimeStamp"
+                      name="CardCreateDate" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[ExpirationDate]"
+                      dataType="dbTimeStamp"
+                      name="ExpirationDate" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[OriginalStudentId]"
+                      codePage="1252"
+                      dataType="str"
+                      length="9"
+                      name="OriginalStudentId" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[TypeStudent]"
+                      codePage="1252"
+                      dataType="str"
+                      length="1"
+                      name="TypeStudent" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[StudentId]"
+                      dataType="i4"
+                      name="StudentId" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[StudentStatus]"
+                      codePage="1252"
+                      dataType="str"
+                      length="1"
+                      name="StudentStatus" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[StudentPrimeDiv]"
+                      codePage="1252"
+                      dataType="str"
+                      length="2"
+                      name="StudentPrimeDiv" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[TypeEmployee]"
+                      codePage="1252"
+                      dataType="str"
+                      length="1"
+                      name="TypeEmployee" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[EmployeeStatus]"
+                      codePage="1252"
+                      dataType="str"
+                      length="1"
+                      name="EmployeeStatus" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[FacultyStaffDept]"
+                      codePage="1252"
+                      dataType="str"
+                      length="4"
+                      name="FacultyStaffDept" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[Affiliation]"
+                      codePage="1252"
+                      dataType="str"
+                      length="20"
+                      name="Affiliation" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[PictureFileName]"
+                      codePage="1252"
+                      dataType="str"
+                      length="80"
+                      name="PictureFileName" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[Flag1]"
+                      codePage="1252"
+                      dataType="str"
+                      length="1"
+                      name="Flag1" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[Flag2]"
+                      codePage="1252"
+                      dataType="str"
+                      length="1"
+                      name="Flag2" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[Flag3]"
+                      codePage="1252"
+                      dataType="str"
+                      length="4"
+                      name="Flag3" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[EmpID]"
+                      dataType="i4"
+                      name="EmpID" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[IDonCard]"
+                      codePage="1252"
+                      dataType="str"
+                      length="9"
+                      name="IDonCard" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[LCConCard]"
+                      dataType="i4"
+                      name="LCConCard" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[PrimaryRole]"
+                      codePage="1252"
+                      dataType="str"
+                      length="3"
+                      name="PrimaryRole" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[NationalID]"
+                      codePage="1252"
+                      dataType="str"
+                      length="9"
+                      name="NationalID" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[BadgeMasterID]"
+                      codePage="1252"
+                      dataType="str"
+                      length="9"
+                      name="BadgeMasterID" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[UsingBMID]"
+                      codePage="1252"
+                      dataType="str"
+                      length="1"
+                      name="UsingBMID" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[CardIDChangeDt]"
+                      dataType="dbTimeStamp"
+                      name="CardIDChangeDt" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[NameChangeDt]"
+                      dataType="dbTimeStamp"
+                      name="NameChangeDt" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[ADISIDChangeDt]"
+                      dataType="dbTimeStamp"
+                      name="ADISIDChangeDt" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[EmpIDChangeDt]"
+                      dataType="dbTimeStamp"
+                      name="EmpIDChangeDt" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[StudentIdChangeDt]"
+                      dataType="dbTimeStamp"
+                      name="StudentIdChangeDt" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[BMSyncDate]"
+                      dataType="dbTimeStamp"
+                      name="BMSyncDate" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[BMSyncStatus]"
+                      codePage="1252"
+                      dataType="str"
+                      length="1"
+                      name="BMSyncStatus" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[BMObsolete]"
+                      codePage="1252"
+                      dataType="str"
+                      length="1"
+                      name="BMObsolete" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[BMCardSource]"
+                      codePage="1252"
+                      dataType="str"
+                      length="1"
+                      name="BMCardSource" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[IDAChangeDt]"
+                      dataType="dbTimeStamp"
+                      name="IDAChangeDt" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[IDAChangeUID]"
+                      dataType="i4"
+                      name="IDAChangeUID" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[ADISID]"
+                      dataType="i4"
+                      name="ADISID" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[altFirstName]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="altFirstName" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[altMiddleName]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="altMiddleName" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[ADISRelation]"
+                      codePage="1252"
+                      dataType="str"
+                      length="1"
+                      name="ADISRelation" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[MedRecordId]"
+                      codePage="1252"
+                      dataType="str"
+                      length="255"
+                      name="MedRecordId" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[BMCardSourceOverride]"
+                      codePage="1252"
+                      dataType="str"
+                      length="1"
+                      name="BMCardSourceOverride" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[BMCardSourceChangeDt]"
+                      dataType="dbTimeStamp"
+                      name="BMCardSourceChangeDt" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[EliotFormattedName]"
+                      codePage="1252"
+                      dataType="str"
+                      length="255"
+                      name="EliotFormattedName" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[EliotFormattedNameChangeDt]"
+                      dataType="dbTimeStamp"
+                      name="EliotFormattedNameChangeDt" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[Organization]"
+                      codePage="1252"
+                      dataType="str"
+                      length="150"
+                      name="Organization" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[Telephone]"
+                      codePage="1252"
+                      dataType="str"
+                      length="25"
+                      name="Telephone" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[RequestorLastName]"
+                      codePage="1252"
+                      dataType="str"
+                      length="25"
+                      name="RequestorLastName" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[RequestorFirstName]"
+                      codePage="1252"
+                      dataType="str"
+                      length="25"
+                      name="RequestorFirstName" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[RequestorOrganization]"
+                      codePage="1252"
+                      dataType="str"
+                      length="150"
+                      name="RequestorOrganization" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[RequestorTelephone]"
+                      codePage="1252"
+                      dataType="str"
+                      length="25"
+                      name="RequestorTelephone" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[AccessRequested]"
+                      codePage="1252"
+                      dataType="str"
+                      length="150"
+                      name="AccessRequested" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[ExpirationChangeDt]"
+                      dataType="dbTimeStamp"
+                      name="ExpirationChangeDt" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[OrganizationChangeDt]"
+                      dataType="dbTimeStamp"
+                      name="OrganizationChangeDt" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[FirstNamePrefSub]"
+                      codePage="1252"
+                      dataType="str"
+                      length="25"
+                      name="FirstNamePrefSub" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[FullNameofRecord]"
+                      codePage="1252"
+                      dataType="str"
+                      length="65"
+                      name="FullNameofRecord" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[MedicalBadgeNumber]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="MedicalBadgeNumber" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[MedicalIssueCount]"
+                      dataType="i2"
+                      name="MedicalIssueCount" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[MedicalBadgeEnabled]"
+                      dataType="bool"
+                      name="MedicalBadgeEnabled" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[MedicalLastChangedDate]"
+                      dataType="dbTimeStamp"
+                      name="MedicalLastChangedDate" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[UNCPictureFileName]"
+                      codePage="1252"
+                      dataType="str"
+                      length="127"
+                      name="UNCPictureFileName" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output].ExternalColumns[CloudCardDownloadDt]"
+                      codePage="1252"
+                      dataType="str"
+                      length="14"
+                      name="CloudCardDownloadDt" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output]"
+                  isErrorOut="true"
+                  name="OLE DB Source Error Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[IdentNo]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[IdentNo]"
+                      name="IdentNo" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[CardId]"
+                      codePage="1252"
+                      dataType="str"
+                      length="9"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[CardId]"
+                      name="CardId" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[LastName]"
+                      codePage="1252"
+                      dataType="str"
+                      length="25"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[LastName]"
+                      name="LastName" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[FirstName]"
+                      codePage="1252"
+                      dataType="str"
+                      length="25"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[FirstName]"
+                      name="FirstName" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[Title]"
+                      codePage="1252"
+                      dataType="str"
+                      length="5"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[Title]"
+                      name="Title" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[CardType]"
+                      codePage="1252"
+                      dataType="str"
+                      length="3"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[CardType]"
+                      name="CardType" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[CardStatus]"
+                      codePage="1252"
+                      dataType="str"
+                      length="1"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[CardStatus]"
+                      name="CardStatus" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[LostCardCode]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[LostCardCode]"
+                      name="LostCardCode" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[LCCChangeDate]"
+                      dataType="dbTimeStamp"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[LCCChangeDate]"
+                      name="LCCChangeDate" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[RecordCreateDate]"
+                      dataType="dbTimeStamp"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[RecordCreateDate]"
+                      name="RecordCreateDate" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[BatchMaintDate]"
+                      dataType="dbTimeStamp"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[BatchMaintDate]"
+                      name="BatchMaintDate" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[OnLineMaintDate]"
+                      dataType="dbTimeStamp"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[OnLineMaintDate]"
+                      name="OnLineMaintDate" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[ChangedBy]"
+                      codePage="1252"
+                      dataType="str"
+                      length="10"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[ChangedBy]"
+                      name="ChangedBy" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[CardCreateDate]"
+                      dataType="dbTimeStamp"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[CardCreateDate]"
+                      name="CardCreateDate" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[ExpirationDate]"
+                      dataType="dbTimeStamp"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[ExpirationDate]"
+                      name="ExpirationDate" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[OriginalStudentId]"
+                      codePage="1252"
+                      dataType="str"
+                      length="9"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[OriginalStudentId]"
+                      name="OriginalStudentId" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[TypeStudent]"
+                      codePage="1252"
+                      dataType="str"
+                      length="1"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[TypeStudent]"
+                      name="TypeStudent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[StudentId]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[StudentId]"
+                      name="StudentId" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[StudentStatus]"
+                      codePage="1252"
+                      dataType="str"
+                      length="1"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[StudentStatus]"
+                      name="StudentStatus" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[StudentPrimeDiv]"
+                      codePage="1252"
+                      dataType="str"
+                      length="2"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[StudentPrimeDiv]"
+                      name="StudentPrimeDiv" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[TypeEmployee]"
+                      codePage="1252"
+                      dataType="str"
+                      length="1"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[TypeEmployee]"
+                      name="TypeEmployee" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[EmployeeStatus]"
+                      codePage="1252"
+                      dataType="str"
+                      length="1"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[EmployeeStatus]"
+                      name="EmployeeStatus" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[FacultyStaffDept]"
+                      codePage="1252"
+                      dataType="str"
+                      length="4"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[FacultyStaffDept]"
+                      name="FacultyStaffDept" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[Affiliation]"
+                      codePage="1252"
+                      dataType="str"
+                      length="20"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[Affiliation]"
+                      name="Affiliation" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[PictureFileName]"
+                      codePage="1252"
+                      dataType="str"
+                      length="80"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[PictureFileName]"
+                      name="PictureFileName" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[Flag1]"
+                      codePage="1252"
+                      dataType="str"
+                      length="1"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[Flag1]"
+                      name="Flag1" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[Flag2]"
+                      codePage="1252"
+                      dataType="str"
+                      length="1"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[Flag2]"
+                      name="Flag2" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[Flag3]"
+                      codePage="1252"
+                      dataType="str"
+                      length="4"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[Flag3]"
+                      name="Flag3" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[EmpID]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[EmpID]"
+                      name="EmpID" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[IDonCard]"
+                      codePage="1252"
+                      dataType="str"
+                      length="9"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[IDonCard]"
+                      name="IDonCard" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[LCConCard]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[LCConCard]"
+                      name="LCConCard" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[PrimaryRole]"
+                      codePage="1252"
+                      dataType="str"
+                      length="3"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[PrimaryRole]"
+                      name="PrimaryRole" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[NationalID]"
+                      codePage="1252"
+                      dataType="str"
+                      length="9"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[NationalID]"
+                      name="NationalID" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[BadgeMasterID]"
+                      codePage="1252"
+                      dataType="str"
+                      length="9"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[BadgeMasterID]"
+                      name="BadgeMasterID" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[UsingBMID]"
+                      codePage="1252"
+                      dataType="str"
+                      length="1"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[UsingBMID]"
+                      name="UsingBMID" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[CardIDChangeDt]"
+                      dataType="dbTimeStamp"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[CardIDChangeDt]"
+                      name="CardIDChangeDt" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[NameChangeDt]"
+                      dataType="dbTimeStamp"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[NameChangeDt]"
+                      name="NameChangeDt" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[ADISIDChangeDt]"
+                      dataType="dbTimeStamp"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[ADISIDChangeDt]"
+                      name="ADISIDChangeDt" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[EmpIDChangeDt]"
+                      dataType="dbTimeStamp"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[EmpIDChangeDt]"
+                      name="EmpIDChangeDt" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[StudentIdChangeDt]"
+                      dataType="dbTimeStamp"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[StudentIdChangeDt]"
+                      name="StudentIdChangeDt" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[BMSyncDate]"
+                      dataType="dbTimeStamp"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[BMSyncDate]"
+                      name="BMSyncDate" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[BMSyncStatus]"
+                      codePage="1252"
+                      dataType="str"
+                      length="1"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[BMSyncStatus]"
+                      name="BMSyncStatus" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[BMObsolete]"
+                      codePage="1252"
+                      dataType="str"
+                      length="1"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[BMObsolete]"
+                      name="BMObsolete" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[BMCardSource]"
+                      codePage="1252"
+                      dataType="str"
+                      length="1"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[BMCardSource]"
+                      name="BMCardSource" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[IDAChangeDt]"
+                      dataType="dbTimeStamp"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[IDAChangeDt]"
+                      name="IDAChangeDt" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[IDAChangeUID]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[IDAChangeUID]"
+                      name="IDAChangeUID" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[ADISID]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[ADISID]"
+                      name="ADISID" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[altFirstName]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[altFirstName]"
+                      name="altFirstName" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[altMiddleName]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[altMiddleName]"
+                      name="altMiddleName" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[ADISRelation]"
+                      codePage="1252"
+                      dataType="str"
+                      length="1"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[ADISRelation]"
+                      name="ADISRelation" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[MedRecordId]"
+                      codePage="1252"
+                      dataType="str"
+                      length="255"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[MedRecordId]"
+                      name="MedRecordId" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[BMCardSourceOverride]"
+                      codePage="1252"
+                      dataType="str"
+                      length="1"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[BMCardSourceOverride]"
+                      name="BMCardSourceOverride" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[BMCardSourceChangeDt]"
+                      dataType="dbTimeStamp"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[BMCardSourceChangeDt]"
+                      name="BMCardSourceChangeDt" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[EliotFormattedName]"
+                      codePage="1252"
+                      dataType="str"
+                      length="255"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[EliotFormattedName]"
+                      name="EliotFormattedName" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[EliotFormattedNameChangeDt]"
+                      dataType="dbTimeStamp"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[EliotFormattedNameChangeDt]"
+                      name="EliotFormattedNameChangeDt" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[Organization]"
+                      codePage="1252"
+                      dataType="str"
+                      length="150"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[Organization]"
+                      name="Organization" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[Telephone]"
+                      codePage="1252"
+                      dataType="str"
+                      length="25"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[Telephone]"
+                      name="Telephone" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[RequestorLastName]"
+                      codePage="1252"
+                      dataType="str"
+                      length="25"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[RequestorLastName]"
+                      name="RequestorLastName" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[RequestorFirstName]"
+                      codePage="1252"
+                      dataType="str"
+                      length="25"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[RequestorFirstName]"
+                      name="RequestorFirstName" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[RequestorOrganization]"
+                      codePage="1252"
+                      dataType="str"
+                      length="150"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[RequestorOrganization]"
+                      name="RequestorOrganization" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[RequestorTelephone]"
+                      codePage="1252"
+                      dataType="str"
+                      length="25"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[RequestorTelephone]"
+                      name="RequestorTelephone" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[AccessRequested]"
+                      codePage="1252"
+                      dataType="str"
+                      length="150"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[AccessRequested]"
+                      name="AccessRequested" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[ExpirationChangeDt]"
+                      dataType="dbTimeStamp"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[ExpirationChangeDt]"
+                      name="ExpirationChangeDt" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[OrganizationChangeDt]"
+                      dataType="dbTimeStamp"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[OrganizationChangeDt]"
+                      name="OrganizationChangeDt" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[FirstNamePrefSub]"
+                      codePage="1252"
+                      dataType="str"
+                      length="25"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[FirstNamePrefSub]"
+                      name="FirstNamePrefSub" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[FullNameofRecord]"
+                      codePage="1252"
+                      dataType="str"
+                      length="65"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[FullNameofRecord]"
+                      name="FullNameofRecord" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[MedicalBadgeNumber]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[MedicalBadgeNumber]"
+                      name="MedicalBadgeNumber" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[MedicalIssueCount]"
+                      dataType="i2"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[MedicalIssueCount]"
+                      name="MedicalIssueCount" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[MedicalBadgeEnabled]"
+                      dataType="bool"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[MedicalBadgeEnabled]"
+                      name="MedicalBadgeEnabled" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[MedicalLastChangedDate]"
+                      dataType="dbTimeStamp"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[MedicalLastChangedDate]"
+                      name="MedicalLastChangedDate" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[UNCPictureFileName]"
+                      codePage="1252"
+                      dataType="str"
+                      length="127"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[UNCPictureFileName]"
+                      name="UNCPictureFileName" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[CloudCardDownloadDt]"
+                      codePage="1252"
+                      dataType="str"
+                      length="14"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[CloudCardDownloadDt]"
+                      name="CloudCardDownloadDt" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+          </components>
+          <paths>
+            <path
+              refId="Package\Data Flow Task 1.Paths[OLE DB Source Output]"
+              endId="Package\Data Flow Task 1\Destination - BadgeMaster.Inputs[Destination Input]"
+              name="OLE DB Source Output"
+              startId="Package\Data Flow Task 1\Source - BadgeMaster.Outputs[OLE DB Source Output]" />
+          </paths>
+        </pipeline>
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\Preparation SQL Task 1"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:DTSID="{1DA7E4B1-A564-4254-9FEC-C80B05802D3B}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:FailPackageOnFailure="True"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Preparation SQL Task 1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{294776A7-DC93-42A5-9209-E6DB208338EF}"
+          SQLTask:SqlStatementSource="TRUNCATE TABLE [dbo].[BadgeMasterReplica]&#xA;GO&#xA;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+  </DTS:Executables>
+  <DTS:PrecedenceConstraints>
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[{763178DF-2C15-432F-8B66-F89FAFF5C52C\}]"
+      DTS:CreationName=""
+      DTS:DTSID="{763178DF-2C15-432F-8B66-F89FAFF5C52C}"
+      DTS:From="Package\Preparation SQL Task 1"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="{763178DF-2C15-432F-8B66-F89FAFF5C52C}"
+      DTS:To="Package\Data Flow Task 1" />
+  </DTS:PrecedenceConstraints>
+</DTS:Executable>

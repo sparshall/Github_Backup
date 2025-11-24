@@ -1,0 +1,22 @@
+USE [BadgeMasterSource]
+GO
+
+/****** Object:  Table [dbo].[BadgeMaster]    Script Date: 8/7/2023 11:28:14 AM ******/
+SET ANSI_NULLS ON
+GO
+
+SET QUOTED_IDENTIFIER ON
+GO
+
+CREATE TABLE [dbo].[CredentialsCreatedMessageAudit](
+	[Id] [int] IDENTITY(1,1) NOT NULL,
+	[ReceivedDate] [datetime] NOT NULL,
+	[ReceivedMessage] VARCHAR(255) NOT NULL,
+ CONSTRAINT [PK_CredentialsCreatedMessageAudit] PRIMARY KEY NONCLUSTERED 
+(
+	[Id] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, FILLFACTOR = 90, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+) ON [PRIMARY]
+GO
+
+

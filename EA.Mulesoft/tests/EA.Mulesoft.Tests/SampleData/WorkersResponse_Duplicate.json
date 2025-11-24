@@ -1,0 +1,3405 @@
+{
+  "meta": {
+    "TotalRecords": 226,
+    "TotalPages": 1,
+    "RecordsPerPage": 1000,
+    "PageNumber": 1,
+    "ActualRecordsThisRequest": 226
+  },
+  "links": {
+    "prev": null,
+    "next": null
+  },
+  "workers": [
+    {
+      "Worker_id": "003011",
+      "Universal_id": "1445824",
+      "Legacy_Employee_ID": null,
+      "Memberships": {
+        "Affiliations": null
+      },
+      "GovernmentIDs": [],
+      "ExternalJobHistory": [],
+      "Certification": {
+        "ExamHistory": [],
+        "CertificationAchievements": []
+      },
+      "Name": {
+        "Prefix": null,
+        "FirstName": null,
+        "MiddleName": null,
+        "LastName": null,
+        "Suffix": null,
+        "PreferredPrefix": null,
+        "PreferredFirstName": null,
+        "PreferredMiddleName": null,
+        "PreferredLastName": null,
+        "PreferredSuffix": null,
+        "ReportingName": null,
+        "Pronunciation": null
+      },
+      "Contact": {
+        "Addresses": null,
+        "PhoneNumbers": null,
+        "EmailAddresses": null,
+        "SocialMedia": null,
+        "Websites": null
+      },
+      "Role": [],
+      "Photos": {
+        "SourcedPhotographs": [
+          {
+            "ImageIdentifier": null,
+            "Photo": null,
+            "PhotoType": null,
+            "PhotoUsage": null,
+            "PhotoUsageRelease": null
+          }
+        ]
+      },
+      "Demographic": {
+        "MaritalStatus": {
+          "MaritalStatus": null
+        },
+        "USCitizenship": {
+          "USCitizenship": false
+        },
+        "VeteranStatus": null,
+        "EthnicCategory": {
+          "EthnicCategory": null
+        },
+        "Ethnicities": [],
+        "MilitaryService": [],
+        "Citizenships": [],
+        "Nationality": {
+          "NationalityCountry": null
+        }
+      },
+      "Education": [],
+      "EmploymentProfile": {
+        "Status": "Active",
+        "IsActiveStudent": null,
+        "Campus": "Med School",
+        "CostCenterHierarchyRollup": null,
+        "TotalFTE": null,
+        "ContinuousServiceDate": null,
+        "OptOutWURecord": null,
+        "LocationHierarchy": "Mid Campus Center",
+        "OptOutTotalDirectoryInfo": null,
+        "EmploymentPosition": null,
+        "OrigHireDate": null,
+        "Terminationdate": null,
+        "WorkerType": "Employee",
+        "WorkerPrimaryPositionType": "EMPF",
+        "CampusMailStop": "8007-0029-11",
+        "HireDate": null,
+        "RetireeIndicator": null,
+        "IsManager": true
+      },
+      "Compensation": {
+        "BasePayData": [],
+        "TotalBasePayAnnualizedAmount": null,
+        "EffectiveDate": null
+      },
+      "Biographic": {
+        "Genders": [
+          {
+            "GenderType": null,
+            "GenderCategory": null
+          }
+        ],
+        "Disabilities": [],
+        "LifeEvents": {
+          "BirthDate": null,
+          "BirthCountry": null,
+          "BirthCountryCode": null,
+          "BirthStateProvince": null,
+          "BirthStateProvinceCode": null,
+          "BirthPlace": null,
+          "DeathDate": null
+        }
+      },
+      "Visas": [],
+      "BenefitEnrollment": {
+        "HealthCareData": []
+      }
+    },
+    {
+      "Worker_id": "003454",
+      "Universal_id": "1621946",
+      "Legacy_Employee_ID": null,
+      "Memberships": {
+        "Affiliations": null
+      },
+      "GovernmentIDs": [],
+      "ExternalJobHistory": [],
+      "Certification": {
+        "ExamHistory": [],
+        "CertificationAchievements": []
+      },
+      "Name": {
+        "Prefix": null,
+        "FirstName": null,
+        "MiddleName": null,
+        "LastName": null,
+        "Suffix": null,
+        "PreferredPrefix": null,
+        "PreferredFirstName": null,
+        "PreferredMiddleName": null,
+        "PreferredLastName": null,
+        "PreferredSuffix": null,
+        "ReportingName": null,
+        "Pronunciation": null
+      },
+      "Contact": {
+        "Addresses": null,
+        "PhoneNumbers": null,
+        "EmailAddresses": null,
+        "SocialMedia": null,
+        "Websites": null
+      },
+      "Role": [],
+      "Photos": {
+        "SourcedPhotographs": [
+          {
+            "ImageIdentifier": null,
+            "Photo": null,
+            "PhotoType": null,
+            "PhotoUsage": null,
+            "PhotoUsageRelease": null
+          }
+        ]
+      },
+      "Demographic": {
+        "MaritalStatus": {
+          "MaritalStatus": null
+        },
+        "USCitizenship": {
+          "USCitizenship": false
+        },
+        "VeteranStatus": null,
+        "EthnicCategory": {
+          "EthnicCategory": null
+        },
+        "Ethnicities": [],
+        "MilitaryService": [],
+        "Citizenships": [],
+        "Nationality": {
+          "NationalityCountry": null
+        }
+      },
+      "Education": [],
+      "EmploymentProfile": {
+        "Status": "Retired",
+        "IsActiveStudent": null,
+        "Campus": null,
+        "CostCenterHierarchyRollup": null,
+        "TotalFTE": null,
+        "ContinuousServiceDate": null,
+        "OptOutWURecord": null,
+        "LocationHierarchy": null,
+        "OptOutTotalDirectoryInfo": null,
+        "EmploymentPosition": null,
+        "OrigHireDate": null,
+        "Terminationdate": null,
+        "WorkerType": "Employee",
+        "WorkerPrimaryPositionType": null,
+        "CampusMailStop": "8111-0004-",
+        "HireDate": null,
+        "RetireeIndicator": null,
+        "IsManager": false
+      },
+      "Compensation": {
+        "BasePayData": [],
+        "TotalBasePayAnnualizedAmount": null,
+        "EffectiveDate": null
+      },
+      "Biographic": {
+        "Genders": [
+          {
+            "GenderType": null,
+            "GenderCategory": null
+          }
+        ],
+        "Disabilities": [],
+        "LifeEvents": {
+          "BirthDate": null,
+          "BirthCountry": null,
+          "BirthCountryCode": null,
+          "BirthStateProvince": null,
+          "BirthStateProvinceCode": null,
+          "BirthPlace": null,
+          "DeathDate": null
+        }
+      },
+      "Visas": [],
+      "BenefitEnrollment": {
+        "HealthCareData": []
+      }
+    },
+    {
+      "Worker_id": "003461",
+      "Universal_id": "1589254",
+      "Legacy_Employee_ID": null,
+      "Memberships": {
+        "Affiliations": null
+      },
+      "GovernmentIDs": [],
+      "ExternalJobHistory": [],
+      "Certification": {
+        "ExamHistory": [],
+        "CertificationAchievements": []
+      },
+      "Name": {
+        "Prefix": null,
+        "FirstName": null,
+        "MiddleName": null,
+        "LastName": null,
+        "Suffix": null,
+        "PreferredPrefix": null,
+        "PreferredFirstName": null,
+        "PreferredMiddleName": null,
+        "PreferredLastName": null,
+        "PreferredSuffix": null,
+        "ReportingName": null,
+        "Pronunciation": null
+      },
+      "Contact": {
+        "Addresses": null,
+        "PhoneNumbers": null,
+        "EmailAddresses": null,
+        "SocialMedia": null,
+        "Websites": null
+      },
+      "Role": [],
+      "Photos": {
+        "SourcedPhotographs": [
+          {
+            "ImageIdentifier": null,
+            "Photo": null,
+            "PhotoType": null,
+            "PhotoUsage": null,
+            "PhotoUsageRelease": null
+          }
+        ]
+      },
+      "Demographic": {
+        "MaritalStatus": {
+          "MaritalStatus": null
+        },
+        "USCitizenship": {
+          "USCitizenship": false
+        },
+        "VeteranStatus": null,
+        "EthnicCategory": {
+          "EthnicCategory": null
+        },
+        "Ethnicities": [],
+        "MilitaryService": [],
+        "Citizenships": [],
+        "Nationality": {
+          "NationalityCountry": null
+        }
+      },
+      "Education": [],
+      "EmploymentProfile": {
+        "Status": "Retired",
+        "IsActiveStudent": null,
+        "Campus": null,
+        "CostCenterHierarchyRollup": null,
+        "TotalFTE": null,
+        "ContinuousServiceDate": null,
+        "OptOutWURecord": null,
+        "LocationHierarchy": null,
+        "OptOutTotalDirectoryInfo": null,
+        "EmploymentPosition": null,
+        "OrigHireDate": null,
+        "Terminationdate": null,
+        "WorkerType": "Employee",
+        "WorkerPrimaryPositionType": null,
+        "CampusMailStop": "1156-0125-05",
+        "HireDate": null,
+        "RetireeIndicator": null,
+        "IsManager": false
+      },
+      "Compensation": {
+        "BasePayData": [],
+        "TotalBasePayAnnualizedAmount": null,
+        "EffectiveDate": null
+      },
+      "Biographic": {
+        "Genders": [
+          {
+            "GenderType": null,
+            "GenderCategory": null
+          }
+        ],
+        "Disabilities": [],
+        "LifeEvents": {
+          "BirthDate": null,
+          "BirthCountry": null,
+          "BirthCountryCode": null,
+          "BirthStateProvince": null,
+          "BirthStateProvinceCode": null,
+          "BirthPlace": null,
+          "DeathDate": null
+        }
+      },
+      "Visas": [],
+      "BenefitEnrollment": {
+        "HealthCareData": []
+      }
+    },
+    {
+      "Worker_id": "003568",
+      "Universal_id": "1619114",
+      "Legacy_Employee_ID": null,
+      "Memberships": {
+        "Affiliations": null
+      },
+      "GovernmentIDs": [],
+      "ExternalJobHistory": [],
+      "Certification": {
+        "ExamHistory": [],
+        "CertificationAchievements": []
+      },
+      "Name": {
+        "Prefix": null,
+        "FirstName": null,
+        "MiddleName": null,
+        "LastName": null,
+        "Suffix": null,
+        "PreferredPrefix": null,
+        "PreferredFirstName": null,
+        "PreferredMiddleName": null,
+        "PreferredLastName": null,
+        "PreferredSuffix": null,
+        "ReportingName": null,
+        "Pronunciation": null
+      },
+      "Contact": {
+        "Addresses": null,
+        "PhoneNumbers": null,
+        "EmailAddresses": null,
+        "SocialMedia": null,
+        "Websites": null
+      },
+      "Role": [],
+      "Photos": {
+        "SourcedPhotographs": [
+          {
+            "ImageIdentifier": null,
+            "Photo": null,
+            "PhotoType": null,
+            "PhotoUsage": null,
+            "PhotoUsageRelease": null
+          }
+        ]
+      },
+      "Demographic": {
+        "MaritalStatus": {
+          "MaritalStatus": null
+        },
+        "USCitizenship": {
+          "USCitizenship": false
+        },
+        "VeteranStatus": null,
+        "EthnicCategory": {
+          "EthnicCategory": null
+        },
+        "Ethnicities": [],
+        "MilitaryService": [],
+        "Citizenships": [],
+        "Nationality": {
+          "NationalityCountry": null
+        }
+      },
+      "Education": [],
+      "EmploymentProfile": {
+        "Status": "Retired",
+        "IsActiveStudent": null,
+        "Campus": null,
+        "CostCenterHierarchyRollup": null,
+        "TotalFTE": null,
+        "ContinuousServiceDate": null,
+        "OptOutWURecord": null,
+        "LocationHierarchy": null,
+        "OptOutTotalDirectoryInfo": null,
+        "EmploymentPosition": null,
+        "OrigHireDate": null,
+        "Terminationdate": null,
+        "WorkerType": "Employee",
+        "WorkerPrimaryPositionType": null,
+        "CampusMailStop": null,
+        "HireDate": null,
+        "RetireeIndicator": null,
+        "IsManager": false
+      },
+      "Compensation": {
+        "BasePayData": [],
+        "TotalBasePayAnnualizedAmount": null,
+        "EffectiveDate": null
+      },
+      "Biographic": {
+        "Genders": [
+          {
+            "GenderType": null,
+            "GenderCategory": null
+          }
+        ],
+        "Disabilities": [],
+        "LifeEvents": {
+          "BirthDate": null,
+          "BirthCountry": null,
+          "BirthCountryCode": null,
+          "BirthStateProvince": null,
+          "BirthStateProvinceCode": null,
+          "BirthPlace": null,
+          "DeathDate": null
+        }
+      },
+      "Visas": [],
+      "BenefitEnrollment": {
+        "HealthCareData": []
+      }
+    },
+    {
+      "Worker_id": "004199",
+      "Universal_id": "1293751",
+      "Legacy_Employee_ID": null,
+      "Memberships": {
+        "Affiliations": null
+      },
+      "GovernmentIDs": [],
+      "ExternalJobHistory": [],
+      "Certification": {
+        "ExamHistory": [],
+        "CertificationAchievements": []
+      },
+      "Name": {
+        "Prefix": null,
+        "FirstName": null,
+        "MiddleName": null,
+        "LastName": null,
+        "Suffix": null,
+        "PreferredPrefix": null,
+        "PreferredFirstName": null,
+        "PreferredMiddleName": null,
+        "PreferredLastName": null,
+        "PreferredSuffix": null,
+        "ReportingName": null,
+        "Pronunciation": null
+      },
+      "Contact": {
+        "Addresses": null,
+        "PhoneNumbers": null,
+        "EmailAddresses": null,
+        "SocialMedia": null,
+        "Websites": null
+      },
+      "Role": [],
+      "Photos": {
+        "SourcedPhotographs": [
+          {
+            "ImageIdentifier": null,
+            "Photo": null,
+            "PhotoType": null,
+            "PhotoUsage": null,
+            "PhotoUsageRelease": null
+          }
+        ]
+      },
+      "Demographic": {
+        "MaritalStatus": {
+          "MaritalStatus": null
+        },
+        "USCitizenship": {
+          "USCitizenship": false
+        },
+        "VeteranStatus": null,
+        "EthnicCategory": {
+          "EthnicCategory": null
+        },
+        "Ethnicities": [],
+        "MilitaryService": [],
+        "Citizenships": [],
+        "Nationality": {
+          "NationalityCountry": null
+        }
+      },
+      "Education": [],
+      "EmploymentProfile": {
+        "Status": "Active",
+        "IsActiveStudent": null,
+        "Campus": "Med School",
+        "CostCenterHierarchyRollup": "CH00880",
+        "TotalFTE": null,
+        "ContinuousServiceDate": null,
+        "OptOutWURecord": null,
+        "LocationHierarchy": "BJC Institute Of Health at WUSM",
+        "OptOutTotalDirectoryInfo": null,
+        "EmploymentPosition": null,
+        "OrigHireDate": null,
+        "Terminationdate": null,
+        "WorkerType": "Employee",
+        "WorkerPrimaryPositionType": "EMPF",
+        "CampusMailStop": "8086-0004-10",
+        "HireDate": null,
+        "RetireeIndicator": null,
+        "IsManager": true
+      },
+      "Compensation": {
+        "BasePayData": [],
+        "TotalBasePayAnnualizedAmount": null,
+        "EffectiveDate": null
+      },
+      "Biographic": {
+        "Genders": [
+          {
+            "GenderType": null,
+            "GenderCategory": null
+          }
+        ],
+        "Disabilities": [],
+        "LifeEvents": {
+          "BirthDate": null,
+          "BirthCountry": null,
+          "BirthCountryCode": null,
+          "BirthStateProvince": null,
+          "BirthStateProvinceCode": null,
+          "BirthPlace": null,
+          "DeathDate": null
+        }
+      },
+      "Visas": [],
+      "BenefitEnrollment": {
+        "HealthCareData": []
+      }
+    },
+    {
+      "Worker_id": "005621",
+      "Universal_id": "1475616",
+      "Legacy_Employee_ID": null,
+      "Memberships": {
+        "Affiliations": null
+      },
+      "GovernmentIDs": [],
+      "ExternalJobHistory": [],
+      "Certification": {
+        "ExamHistory": [],
+        "CertificationAchievements": []
+      },
+      "Name": {
+        "Prefix": null,
+        "FirstName": null,
+        "MiddleName": null,
+        "LastName": null,
+        "Suffix": null,
+        "PreferredPrefix": null,
+        "PreferredFirstName": null,
+        "PreferredMiddleName": null,
+        "PreferredLastName": null,
+        "PreferredSuffix": null,
+        "ReportingName": null,
+        "Pronunciation": null
+      },
+      "Contact": {
+        "Addresses": null,
+        "PhoneNumbers": null,
+        "EmailAddresses": null,
+        "SocialMedia": null,
+        "Websites": null
+      },
+      "Role": [],
+      "Photos": {
+        "SourcedPhotographs": [
+          {
+            "ImageIdentifier": null,
+            "Photo": null,
+            "PhotoType": null,
+            "PhotoUsage": null,
+            "PhotoUsageRelease": null
+          }
+        ]
+      },
+      "Demographic": {
+        "MaritalStatus": {
+          "MaritalStatus": null
+        },
+        "USCitizenship": {
+          "USCitizenship": false
+        },
+        "VeteranStatus": null,
+        "EthnicCategory": {
+          "EthnicCategory": null
+        },
+        "Ethnicities": [],
+        "MilitaryService": [],
+        "Citizenships": [],
+        "Nationality": {
+          "NationalityCountry": null
+        }
+      },
+      "Education": [],
+      "EmploymentProfile": {
+        "Status": "Active",
+        "IsActiveStudent": null,
+        "Campus": "Danforth",
+        "CostCenterHierarchyRollup": null,
+        "TotalFTE": null,
+        "ContinuousServiceDate": null,
+        "OptOutWURecord": null,
+        "LocationHierarchy": "Misc-Danforth",
+        "OptOutTotalDirectoryInfo": null,
+        "EmploymentPosition": null,
+        "OrigHireDate": null,
+        "Terminationdate": null,
+        "WorkerType": "Employee",
+        "WorkerPrimaryPositionType": "STAF",
+        "CampusMailStop": null,
+        "HireDate": null,
+        "RetireeIndicator": null,
+        "IsManager": false
+      },
+      "Compensation": {
+        "BasePayData": [],
+        "TotalBasePayAnnualizedAmount": null,
+        "EffectiveDate": null
+      },
+      "Biographic": {
+        "Genders": [
+          {
+            "GenderType": null,
+            "GenderCategory": null
+          }
+        ],
+        "Disabilities": [],
+        "LifeEvents": {
+          "BirthDate": null,
+          "BirthCountry": null,
+          "BirthCountryCode": null,
+          "BirthStateProvince": null,
+          "BirthStateProvinceCode": null,
+          "BirthPlace": null,
+          "DeathDate": null
+        }
+      },
+      "Visas": [],
+      "BenefitEnrollment": {
+        "HealthCareData": []
+      }
+    },
+    {
+      "Worker_id": "006443",
+      "Universal_id": "1561959",
+      "Legacy_Employee_ID": null,
+      "Memberships": {
+        "Affiliations": null
+      },
+      "GovernmentIDs": [],
+      "ExternalJobHistory": [],
+      "Certification": {
+        "ExamHistory": [],
+        "CertificationAchievements": []
+      },
+      "Name": {
+        "Prefix": null,
+        "FirstName": null,
+        "MiddleName": null,
+        "LastName": null,
+        "Suffix": null,
+        "PreferredPrefix": null,
+        "PreferredFirstName": null,
+        "PreferredMiddleName": null,
+        "PreferredLastName": null,
+        "PreferredSuffix": null,
+        "ReportingName": null,
+        "Pronunciation": null
+      },
+      "Contact": {
+        "Addresses": null,
+        "PhoneNumbers": null,
+        "EmailAddresses": null,
+        "SocialMedia": null,
+        "Websites": null
+      },
+      "Role": [],
+      "Photos": {
+        "SourcedPhotographs": [
+          {
+            "ImageIdentifier": null,
+            "Photo": null,
+            "PhotoType": null,
+            "PhotoUsage": null,
+            "PhotoUsageRelease": null
+          }
+        ]
+      },
+      "Demographic": {
+        "MaritalStatus": {
+          "MaritalStatus": null
+        },
+        "USCitizenship": {
+          "USCitizenship": false
+        },
+        "VeteranStatus": null,
+        "EthnicCategory": {
+          "EthnicCategory": null
+        },
+        "Ethnicities": [],
+        "MilitaryService": [],
+        "Citizenships": [],
+        "Nationality": {
+          "NationalityCountry": null
+        }
+      },
+      "Education": [],
+      "EmploymentProfile": {
+        "Status": "Active",
+        "IsActiveStudent": null,
+        "Campus": "Med School",
+        "CostCenterHierarchyRollup": "CH00568",
+        "TotalFTE": null,
+        "ContinuousServiceDate": null,
+        "OptOutWURecord": null,
+        "LocationHierarchy": "BJHN Center For Outpatient Health",
+        "OptOutTotalDirectoryInfo": null,
+        "EmploymentPosition": null,
+        "OrigHireDate": null,
+        "Terminationdate": null,
+        "WorkerType": "Employee",
+        "WorkerPrimaryPositionType": "EMPF",
+        "CampusMailStop": "8064-0085-",
+        "HireDate": null,
+        "RetireeIndicator": null,
+        "IsManager": false
+      },
+      "Compensation": {
+        "BasePayData": [],
+        "TotalBasePayAnnualizedAmount": null,
+        "EffectiveDate": null
+      },
+      "Biographic": {
+        "Genders": [
+          {
+            "GenderType": null,
+            "GenderCategory": null
+          }
+        ],
+        "Disabilities": [],
+        "LifeEvents": {
+          "BirthDate": null,
+          "BirthCountry": null,
+          "BirthCountryCode": null,
+          "BirthStateProvince": null,
+          "BirthStateProvinceCode": null,
+          "BirthPlace": null,
+          "DeathDate": null
+        }
+      },
+      "Visas": [],
+      "BenefitEnrollment": {
+        "HealthCareData": []
+      }
+    },
+    {
+      "Worker_id": "006793",
+      "Universal_id": "1410402",
+      "Legacy_Employee_ID": null,
+      "Memberships": {
+        "Affiliations": null
+      },
+      "GovernmentIDs": [],
+      "ExternalJobHistory": [],
+      "Certification": {
+        "ExamHistory": [],
+        "CertificationAchievements": []
+      },
+      "Name": {
+        "Prefix": null,
+        "FirstName": null,
+        "MiddleName": null,
+        "LastName": null,
+        "Suffix": null,
+        "PreferredPrefix": null,
+        "PreferredFirstName": null,
+        "PreferredMiddleName": null,
+        "PreferredLastName": null,
+        "PreferredSuffix": null,
+        "ReportingName": null,
+        "Pronunciation": null
+      },
+      "Contact": {
+        "Addresses": null,
+        "PhoneNumbers": null,
+        "EmailAddresses": null,
+        "SocialMedia": null,
+        "Websites": null
+      },
+      "Role": [],
+      "Photos": {
+        "SourcedPhotographs": [
+          {
+            "ImageIdentifier": null,
+            "Photo": null,
+            "PhotoType": null,
+            "PhotoUsage": null,
+            "PhotoUsageRelease": null
+          }
+        ]
+      },
+      "Demographic": {
+        "MaritalStatus": {
+          "MaritalStatus": null
+        },
+        "USCitizenship": {
+          "USCitizenship": false
+        },
+        "VeteranStatus": null,
+        "EthnicCategory": {
+          "EthnicCategory": null
+        },
+        "Ethnicities": [],
+        "MilitaryService": [],
+        "Citizenships": [],
+        "Nationality": {
+          "NationalityCountry": null
+        }
+      },
+      "Education": [],
+      "EmploymentProfile": {
+        "Status": "Active",
+        "IsActiveStudent": null,
+        "Campus": "Med School",
+        "CostCenterHierarchyRollup": null,
+        "TotalFTE": null,
+        "ContinuousServiceDate": null,
+        "OptOutWURecord": null,
+        "LocationHierarchy": "Mid Campus Center",
+        "OptOutTotalDirectoryInfo": null,
+        "EmploymentPosition": null,
+        "OrigHireDate": null,
+        "Terminationdate": null,
+        "WorkerType": "Employee",
+        "WorkerPrimaryPositionType": "STAF",
+        "CampusMailStop": null,
+        "HireDate": null,
+        "RetireeIndicator": null,
+        "IsManager": false
+      },
+      "Compensation": {
+        "BasePayData": [],
+        "TotalBasePayAnnualizedAmount": null,
+        "EffectiveDate": null
+      },
+      "Biographic": {
+        "Genders": [
+          {
+            "GenderType": null,
+            "GenderCategory": null
+          }
+        ],
+        "Disabilities": [],
+        "LifeEvents": {
+          "BirthDate": null,
+          "BirthCountry": null,
+          "BirthCountryCode": null,
+          "BirthStateProvince": null,
+          "BirthStateProvinceCode": null,
+          "BirthPlace": null,
+          "DeathDate": null
+        }
+      },
+      "Visas": [],
+      "BenefitEnrollment": {
+        "HealthCareData": []
+      }
+    },
+    {
+      "Worker_id": "006969",
+      "Universal_id": "1530148",
+      "Legacy_Employee_ID": null,
+      "Memberships": {
+        "Affiliations": null
+      },
+      "GovernmentIDs": [],
+      "ExternalJobHistory": [],
+      "Certification": {
+        "ExamHistory": [],
+        "CertificationAchievements": []
+      },
+      "Name": {
+        "Prefix": null,
+        "FirstName": null,
+        "MiddleName": null,
+        "LastName": null,
+        "Suffix": null,
+        "PreferredPrefix": null,
+        "PreferredFirstName": null,
+        "PreferredMiddleName": null,
+        "PreferredLastName": null,
+        "PreferredSuffix": null,
+        "ReportingName": null,
+        "Pronunciation": null
+      },
+      "Contact": {
+        "Addresses": null,
+        "PhoneNumbers": null,
+        "EmailAddresses": null,
+        "SocialMedia": null,
+        "Websites": null
+      },
+      "Role": [],
+      "Photos": {
+        "SourcedPhotographs": [
+          {
+            "ImageIdentifier": null,
+            "Photo": null,
+            "PhotoType": null,
+            "PhotoUsage": null,
+            "PhotoUsageRelease": null
+          }
+        ]
+      },
+      "Demographic": {
+        "MaritalStatus": {
+          "MaritalStatus": null
+        },
+        "USCitizenship": {
+          "USCitizenship": false
+        },
+        "VeteranStatus": null,
+        "EthnicCategory": {
+          "EthnicCategory": null
+        },
+        "Ethnicities": [],
+        "MilitaryService": [],
+        "Citizenships": [],
+        "Nationality": {
+          "NationalityCountry": null
+        }
+      },
+      "Education": [],
+      "EmploymentProfile": {
+        "Status": "Active",
+        "IsActiveStudent": null,
+        "Campus": "Med School",
+        "CostCenterHierarchyRollup": null,
+        "TotalFTE": null,
+        "ContinuousServiceDate": null,
+        "OptOutWURecord": null,
+        "LocationHierarchy": "1234 S. Kingshighway",
+        "OptOutTotalDirectoryInfo": null,
+        "EmploymentPosition": null,
+        "OrigHireDate": null,
+        "Terminationdate": null,
+        "WorkerType": "Employee",
+        "WorkerPrimaryPositionType": "STAF",
+        "CampusMailStop": null,
+        "HireDate": null,
+        "RetireeIndicator": null,
+        "IsManager": false
+      },
+      "Compensation": {
+        "BasePayData": [],
+        "TotalBasePayAnnualizedAmount": null,
+        "EffectiveDate": null
+      },
+      "Biographic": {
+        "Genders": [
+          {
+            "GenderType": null,
+            "GenderCategory": null
+          }
+        ],
+        "Disabilities": [],
+        "LifeEvents": {
+          "BirthDate": null,
+          "BirthCountry": null,
+          "BirthCountryCode": null,
+          "BirthStateProvince": null,
+          "BirthStateProvinceCode": null,
+          "BirthPlace": null,
+          "DeathDate": null
+        }
+      },
+      "Visas": [],
+      "BenefitEnrollment": {
+        "HealthCareData": []
+      }
+    },
+    {
+      "Worker_id": "007599",
+      "Universal_id": "1552935",
+      "Legacy_Employee_ID": null,
+      "Memberships": {
+        "Affiliations": null
+      },
+      "GovernmentIDs": [],
+      "ExternalJobHistory": [],
+      "Certification": {
+        "ExamHistory": [],
+        "CertificationAchievements": []
+      },
+      "Name": {
+        "Prefix": null,
+        "FirstName": null,
+        "MiddleName": null,
+        "LastName": null,
+        "Suffix": null,
+        "PreferredPrefix": null,
+        "PreferredFirstName": null,
+        "PreferredMiddleName": null,
+        "PreferredLastName": null,
+        "PreferredSuffix": null,
+        "ReportingName": null,
+        "Pronunciation": null
+      },
+      "Contact": {
+        "Addresses": null,
+        "PhoneNumbers": null,
+        "EmailAddresses": null,
+        "SocialMedia": null,
+        "Websites": null
+      },
+      "Role": [],
+      "Photos": {
+        "SourcedPhotographs": [
+          {
+            "ImageIdentifier": null,
+            "Photo": null,
+            "PhotoType": null,
+            "PhotoUsage": null,
+            "PhotoUsageRelease": null
+          }
+        ]
+      },
+      "Demographic": {
+        "MaritalStatus": {
+          "MaritalStatus": null
+        },
+        "USCitizenship": {
+          "USCitizenship": false
+        },
+        "VeteranStatus": null,
+        "EthnicCategory": {
+          "EthnicCategory": null
+        },
+        "Ethnicities": [],
+        "MilitaryService": [],
+        "Citizenships": [],
+        "Nationality": {
+          "NationalityCountry": null
+        }
+      },
+      "Education": [],
+      "EmploymentProfile": {
+        "Status": "Active",
+        "IsActiveStudent": null,
+        "Campus": "Med School",
+        "CostCenterHierarchyRollup": null,
+        "TotalFTE": null,
+        "ContinuousServiceDate": null,
+        "OptOutWURecord": null,
+        "LocationHierarchy": "BJHN Center For Outpatient Health",
+        "OptOutTotalDirectoryInfo": null,
+        "EmploymentPosition": null,
+        "OrigHireDate": null,
+        "Terminationdate": null,
+        "WorkerType": "Employee",
+        "WorkerPrimaryPositionType": "-",
+        "CampusMailStop": "8134-0037-04",
+        "HireDate": null,
+        "RetireeIndicator": null,
+        "IsManager": true
+      },
+      "Compensation": {
+        "BasePayData": [],
+        "TotalBasePayAnnualizedAmount": null,
+        "EffectiveDate": null
+      },
+      "Biographic": {
+        "Genders": [
+          {
+            "GenderType": null,
+            "GenderCategory": null
+          }
+        ],
+        "Disabilities": [],
+        "LifeEvents": {
+          "BirthDate": null,
+          "BirthCountry": null,
+          "BirthCountryCode": null,
+          "BirthStateProvince": null,
+          "BirthStateProvinceCode": null,
+          "BirthPlace": null,
+          "DeathDate": null
+        }
+      },
+      "Visas": [],
+      "BenefitEnrollment": {
+        "HealthCareData": []
+      }
+    },
+    {
+      "Worker_id": "007601",
+      "Universal_id": "1670882",
+      "Legacy_Employee_ID": null,
+      "Memberships": {
+        "Affiliations": null
+      },
+      "GovernmentIDs": [],
+      "ExternalJobHistory": [],
+      "Certification": {
+        "ExamHistory": [],
+        "CertificationAchievements": []
+      },
+      "Name": {
+        "Prefix": null,
+        "FirstName": null,
+        "MiddleName": null,
+        "LastName": null,
+        "Suffix": null,
+        "PreferredPrefix": null,
+        "PreferredFirstName": null,
+        "PreferredMiddleName": null,
+        "PreferredLastName": null,
+        "PreferredSuffix": null,
+        "ReportingName": null,
+        "Pronunciation": null
+      },
+      "Contact": {
+        "Addresses": null,
+        "PhoneNumbers": null,
+        "EmailAddresses": null,
+        "SocialMedia": null,
+        "Websites": null
+      },
+      "Role": [],
+      "Photos": {
+        "SourcedPhotographs": [
+          {
+            "ImageIdentifier": null,
+            "Photo": null,
+            "PhotoType": null,
+            "PhotoUsage": null,
+            "PhotoUsageRelease": null
+          }
+        ]
+      },
+      "Demographic": {
+        "MaritalStatus": {
+          "MaritalStatus": null
+        },
+        "USCitizenship": {
+          "USCitizenship": false
+        },
+        "VeteranStatus": null,
+        "EthnicCategory": {
+          "EthnicCategory": null
+        },
+        "Ethnicities": [],
+        "MilitaryService": [],
+        "Citizenships": [],
+        "Nationality": {
+          "NationalityCountry": null
+        }
+      },
+      "Education": [],
+      "EmploymentProfile": {
+        "Status": "Retired",
+        "IsActiveStudent": null,
+        "Campus": null,
+        "CostCenterHierarchyRollup": null,
+        "TotalFTE": null,
+        "ContinuousServiceDate": null,
+        "OptOutWURecord": null,
+        "LocationHierarchy": null,
+        "OptOutTotalDirectoryInfo": null,
+        "EmploymentPosition": null,
+        "OrigHireDate": null,
+        "Terminationdate": null,
+        "WorkerType": "Employee",
+        "WorkerPrimaryPositionType": null,
+        "CampusMailStop": "8134-0181-03",
+        "HireDate": null,
+        "RetireeIndicator": null,
+        "IsManager": false
+      },
+      "Compensation": {
+        "BasePayData": [],
+        "TotalBasePayAnnualizedAmount": null,
+        "EffectiveDate": null
+      },
+      "Biographic": {
+        "Genders": [
+          {
+            "GenderType": null,
+            "GenderCategory": null
+          }
+        ],
+        "Disabilities": [],
+        "LifeEvents": {
+          "BirthDate": null,
+          "BirthCountry": null,
+          "BirthCountryCode": null,
+          "BirthStateProvince": null,
+          "BirthStateProvinceCode": null,
+          "BirthPlace": null,
+          "DeathDate": null
+        }
+      },
+      "Visas": [],
+      "BenefitEnrollment": {
+        "HealthCareData": []
+      }
+    },
+    {
+      "Worker_id": "007727",
+      "Universal_id": "1672264",
+      "Legacy_Employee_ID": null,
+      "Memberships": {
+        "Affiliations": null
+      },
+      "GovernmentIDs": [],
+      "ExternalJobHistory": [],
+      "Certification": {
+        "ExamHistory": [],
+        "CertificationAchievements": []
+      },
+      "Name": {
+        "Prefix": null,
+        "FirstName": null,
+        "MiddleName": null,
+        "LastName": null,
+        "Suffix": null,
+        "PreferredPrefix": null,
+        "PreferredFirstName": null,
+        "PreferredMiddleName": null,
+        "PreferredLastName": null,
+        "PreferredSuffix": null,
+        "ReportingName": null,
+        "Pronunciation": null
+      },
+      "Contact": {
+        "Addresses": null,
+        "PhoneNumbers": null,
+        "EmailAddresses": null,
+        "SocialMedia": null,
+        "Websites": null
+      },
+      "Role": [],
+      "Photos": {
+        "SourcedPhotographs": [
+          {
+            "ImageIdentifier": null,
+            "Photo": null,
+            "PhotoType": null,
+            "PhotoUsage": null,
+            "PhotoUsageRelease": null
+          }
+        ]
+      },
+      "Demographic": {
+        "MaritalStatus": {
+          "MaritalStatus": null
+        },
+        "USCitizenship": {
+          "USCitizenship": false
+        },
+        "VeteranStatus": null,
+        "EthnicCategory": {
+          "EthnicCategory": null
+        },
+        "Ethnicities": [],
+        "MilitaryService": [],
+        "Citizenships": [],
+        "Nationality": {
+          "NationalityCountry": null
+        }
+      },
+      "Education": [],
+      "EmploymentProfile": {
+        "Status": "Active",
+        "IsActiveStudent": null,
+        "Campus": "West Campus",
+        "CostCenterHierarchyRollup": null,
+        "TotalFTE": null,
+        "ContinuousServiceDate": null,
+        "OptOutWURecord": null,
+        "LocationHierarchy": "West Campus Main Bldg",
+        "OptOutTotalDirectoryInfo": null,
+        "EmploymentPosition": null,
+        "OrigHireDate": null,
+        "Terminationdate": null,
+        "WorkerType": "Employee",
+        "WorkerPrimaryPositionType": "STAF",
+        "CampusMailStop": "8502-9999-",
+        "HireDate": null,
+        "RetireeIndicator": null,
+        "IsManager": false
+      },
+      "Compensation": {
+        "BasePayData": [],
+        "TotalBasePayAnnualizedAmount": null,
+        "EffectiveDate": null
+      },
+      "Biographic": {
+        "Genders": [
+          {
+            "GenderType": null,
+            "GenderCategory": null
+          }
+        ],
+        "Disabilities": [],
+        "LifeEvents": {
+          "BirthDate": null,
+          "BirthCountry": null,
+          "BirthCountryCode": null,
+          "BirthStateProvince": null,
+          "BirthStateProvinceCode": null,
+          "BirthPlace": null,
+          "DeathDate": null
+        }
+      },
+      "Visas": [],
+      "BenefitEnrollment": {
+        "HealthCareData": []
+      }
+    },
+    {
+      "Worker_id": "009964",
+      "Universal_id": "1526181",
+      "Legacy_Employee_ID": null,
+      "Memberships": {
+        "Affiliations": null
+      },
+      "GovernmentIDs": [],
+      "ExternalJobHistory": [],
+      "Certification": {
+        "ExamHistory": [],
+        "CertificationAchievements": []
+      },
+      "Name": {
+        "Prefix": null,
+        "FirstName": null,
+        "MiddleName": null,
+        "LastName": null,
+        "Suffix": null,
+        "PreferredPrefix": null,
+        "PreferredFirstName": null,
+        "PreferredMiddleName": null,
+        "PreferredLastName": null,
+        "PreferredSuffix": null,
+        "ReportingName": null,
+        "Pronunciation": null
+      },
+      "Contact": {
+        "Addresses": null,
+        "PhoneNumbers": null,
+        "EmailAddresses": null,
+        "SocialMedia": null,
+        "Websites": null
+      },
+      "Role": [],
+      "Photos": {
+        "SourcedPhotographs": [
+          {
+            "ImageIdentifier": null,
+            "Photo": null,
+            "PhotoType": null,
+            "PhotoUsage": null,
+            "PhotoUsageRelease": null
+          }
+        ]
+      },
+      "Demographic": {
+        "MaritalStatus": {
+          "MaritalStatus": null
+        },
+        "USCitizenship": {
+          "USCitizenship": false
+        },
+        "VeteranStatus": null,
+        "EthnicCategory": {
+          "EthnicCategory": null
+        },
+        "Ethnicities": [],
+        "MilitaryService": [],
+        "Citizenships": [],
+        "Nationality": {
+          "NationalityCountry": null
+        }
+      },
+      "Education": [],
+      "EmploymentProfile": {
+        "Status": "Active",
+        "IsActiveStudent": null,
+        "Campus": "Med School",
+        "CostCenterHierarchyRollup": null,
+        "TotalFTE": null,
+        "ContinuousServiceDate": null,
+        "OptOutWURecord": null,
+        "LocationHierarchy": "CSRB North Tower Addition",
+        "OptOutTotalDirectoryInfo": null,
+        "EmploymentPosition": null,
+        "OrigHireDate": null,
+        "Terminationdate": null,
+        "WorkerType": "Employee",
+        "WorkerPrimaryPositionType": "EMPF",
+        "CampusMailStop": "8124-0086-09",
+        "HireDate": null,
+        "RetireeIndicator": null,
+        "IsManager": true
+      },
+      "Compensation": {
+        "BasePayData": [],
+        "TotalBasePayAnnualizedAmount": null,
+        "EffectiveDate": null
+      },
+      "Biographic": {
+        "Genders": [
+          {
+            "GenderType": null,
+            "GenderCategory": null
+          }
+        ],
+        "Disabilities": [],
+        "LifeEvents": {
+          "BirthDate": null,
+          "BirthCountry": null,
+          "BirthCountryCode": null,
+          "BirthStateProvince": null,
+          "BirthStateProvinceCode": null,
+          "BirthPlace": null,
+          "DeathDate": null
+        }
+      },
+      "Visas": [],
+      "BenefitEnrollment": {
+        "HealthCareData": []
+      }
+    },
+    {
+      "Worker_id": "013352",
+      "Universal_id": "1535327",
+      "Legacy_Employee_ID": null,
+      "Memberships": {
+        "Affiliations": null
+      },
+      "GovernmentIDs": [],
+      "ExternalJobHistory": [],
+      "Certification": {
+        "ExamHistory": [],
+        "CertificationAchievements": []
+      },
+      "Name": {
+        "Prefix": null,
+        "FirstName": null,
+        "MiddleName": null,
+        "LastName": null,
+        "Suffix": null,
+        "PreferredPrefix": null,
+        "PreferredFirstName": null,
+        "PreferredMiddleName": null,
+        "PreferredLastName": null,
+        "PreferredSuffix": null,
+        "ReportingName": null,
+        "Pronunciation": null
+      },
+      "Contact": {
+        "Addresses": null,
+        "PhoneNumbers": null,
+        "EmailAddresses": null,
+        "SocialMedia": null,
+        "Websites": null
+      },
+      "Role": [],
+      "Photos": {
+        "SourcedPhotographs": [
+          {
+            "ImageIdentifier": null,
+            "Photo": null,
+            "PhotoType": null,
+            "PhotoUsage": null,
+            "PhotoUsageRelease": null
+          }
+        ]
+      },
+      "Demographic": {
+        "MaritalStatus": {
+          "MaritalStatus": null
+        },
+        "USCitizenship": {
+          "USCitizenship": false
+        },
+        "VeteranStatus": null,
+        "EthnicCategory": {
+          "EthnicCategory": null
+        },
+        "Ethnicities": [],
+        "MilitaryService": [],
+        "Citizenships": [],
+        "Nationality": {
+          "NationalityCountry": null
+        }
+      },
+      "Education": [],
+      "EmploymentProfile": {
+        "Status": "Active",
+        "IsActiveStudent": null,
+        "Campus": "Danforth",
+        "CostCenterHierarchyRollup": null,
+        "TotalFTE": null,
+        "ContinuousServiceDate": null,
+        "OptOutWURecord": null,
+        "LocationHierarchy": "Misc-Danforth",
+        "OptOutTotalDirectoryInfo": null,
+        "EmploymentPosition": null,
+        "OrigHireDate": null,
+        "Terminationdate": null,
+        "WorkerType": "Employee",
+        "WorkerPrimaryPositionType": "STAF",
+        "CampusMailStop": null,
+        "HireDate": null,
+        "RetireeIndicator": null,
+        "IsManager": false
+      },
+      "Compensation": {
+        "BasePayData": [],
+        "TotalBasePayAnnualizedAmount": null,
+        "EffectiveDate": null
+      },
+      "Biographic": {
+        "Genders": [
+          {
+            "GenderType": null,
+            "GenderCategory": null
+          }
+        ],
+        "Disabilities": [],
+        "LifeEvents": {
+          "BirthDate": null,
+          "BirthCountry": null,
+          "BirthCountryCode": null,
+          "BirthStateProvince": null,
+          "BirthStateProvinceCode": null,
+          "BirthPlace": null,
+          "DeathDate": null
+        }
+      },
+      "Visas": [],
+      "BenefitEnrollment": {
+        "HealthCareData": []
+      }
+    },
+    {
+      "Worker_id": "013777",
+      "Universal_id": "1478234",
+      "Legacy_Employee_ID": null,
+      "Memberships": {
+        "Affiliations": null
+      },
+      "GovernmentIDs": [],
+      "ExternalJobHistory": [],
+      "Certification": {
+        "ExamHistory": [],
+        "CertificationAchievements": []
+      },
+      "Name": {
+        "Prefix": null,
+        "FirstName": null,
+        "MiddleName": null,
+        "LastName": null,
+        "Suffix": null,
+        "PreferredPrefix": null,
+        "PreferredFirstName": null,
+        "PreferredMiddleName": null,
+        "PreferredLastName": null,
+        "PreferredSuffix": null,
+        "ReportingName": null,
+        "Pronunciation": null
+      },
+      "Contact": {
+        "Addresses": null,
+        "PhoneNumbers": null,
+        "EmailAddresses": null,
+        "SocialMedia": null,
+        "Websites": null
+      },
+      "Role": [],
+      "Photos": {
+        "SourcedPhotographs": [
+          {
+            "ImageIdentifier": null,
+            "Photo": null,
+            "PhotoType": null,
+            "PhotoUsage": null,
+            "PhotoUsageRelease": null
+          }
+        ]
+      },
+      "Demographic": {
+        "MaritalStatus": {
+          "MaritalStatus": null
+        },
+        "USCitizenship": {
+          "USCitizenship": false
+        },
+        "VeteranStatus": null,
+        "EthnicCategory": {
+          "EthnicCategory": null
+        },
+        "Ethnicities": [],
+        "MilitaryService": [],
+        "Citizenships": [],
+        "Nationality": {
+          "NationalityCountry": null
+        }
+      },
+      "Education": [],
+      "EmploymentProfile": {
+        "Status": "Active",
+        "IsActiveStudent": null,
+        "Campus": "Danforth",
+        "CostCenterHierarchyRollup": "CH00284",
+        "TotalFTE": null,
+        "ContinuousServiceDate": null,
+        "OptOutWURecord": null,
+        "LocationHierarchy": "Scott Rudolph Hall",
+        "OptOutTotalDirectoryInfo": null,
+        "EmploymentPosition": null,
+        "OrigHireDate": null,
+        "Terminationdate": null,
+        "WorkerType": "Employee",
+        "WorkerPrimaryPositionType": "-",
+        "CampusMailStop": "1169-0204-02",
+        "HireDate": null,
+        "RetireeIndicator": null,
+        "IsManager": false
+      },
+      "Compensation": {
+        "BasePayData": [],
+        "TotalBasePayAnnualizedAmount": null,
+        "EffectiveDate": null
+      },
+      "Biographic": {
+        "Genders": [
+          {
+            "GenderType": null,
+            "GenderCategory": null
+          }
+        ],
+        "Disabilities": [],
+        "LifeEvents": {
+          "BirthDate": null,
+          "BirthCountry": null,
+          "BirthCountryCode": null,
+          "BirthStateProvince": null,
+          "BirthStateProvinceCode": null,
+          "BirthPlace": null,
+          "DeathDate": null
+        }
+      },
+      "Visas": [],
+      "BenefitEnrollment": {
+        "HealthCareData": []
+      }
+    },
+    {
+      "Worker_id": "016057",
+      "Universal_id": "1680582",
+      "Legacy_Employee_ID": null,
+      "Memberships": {
+        "Affiliations": null
+      },
+      "GovernmentIDs": [],
+      "ExternalJobHistory": [],
+      "Certification": {
+        "ExamHistory": [],
+        "CertificationAchievements": []
+      },
+      "Name": {
+        "Prefix": null,
+        "FirstName": null,
+        "MiddleName": null,
+        "LastName": null,
+        "Suffix": null,
+        "PreferredPrefix": null,
+        "PreferredFirstName": null,
+        "PreferredMiddleName": null,
+        "PreferredLastName": null,
+        "PreferredSuffix": null,
+        "ReportingName": null,
+        "Pronunciation": null
+      },
+      "Contact": {
+        "Addresses": null,
+        "PhoneNumbers": null,
+        "EmailAddresses": null,
+        "SocialMedia": null,
+        "Websites": null
+      },
+      "Role": [],
+      "Photos": {
+        "SourcedPhotographs": [
+          {
+            "ImageIdentifier": null,
+            "Photo": null,
+            "PhotoType": null,
+            "PhotoUsage": null,
+            "PhotoUsageRelease": null
+          }
+        ]
+      },
+      "Demographic": {
+        "MaritalStatus": {
+          "MaritalStatus": null
+        },
+        "USCitizenship": {
+          "USCitizenship": false
+        },
+        "VeteranStatus": null,
+        "EthnicCategory": {
+          "EthnicCategory": null
+        },
+        "Ethnicities": [],
+        "MilitaryService": [],
+        "Citizenships": [],
+        "Nationality": {
+          "NationalityCountry": null
+        }
+      },
+      "Education": [],
+      "EmploymentProfile": {
+        "Status": "Active",
+        "IsActiveStudent": null,
+        "Campus": "Med School",
+        "CostCenterHierarchyRollup": "CH01036",
+        "TotalFTE": null,
+        "ContinuousServiceDate": null,
+        "OptOutWURecord": null,
+        "LocationHierarchy": "4444 Forest Park Blvd",
+        "OptOutTotalDirectoryInfo": null,
+        "EmploymentPosition": null,
+        "OrigHireDate": null,
+        "Terminationdate": null,
+        "WorkerType": "Employee",
+        "WorkerPrimaryPositionType": "STAF",
+        "CampusMailStop": "8505-0066-01",
+        "HireDate": null,
+        "RetireeIndicator": null,
+        "IsManager": true
+      },
+      "Compensation": {
+        "BasePayData": [],
+        "TotalBasePayAnnualizedAmount": null,
+        "EffectiveDate": null
+      },
+      "Biographic": {
+        "Genders": [
+          {
+            "GenderType": null,
+            "GenderCategory": null
+          }
+        ],
+        "Disabilities": [],
+        "LifeEvents": {
+          "BirthDate": null,
+          "BirthCountry": null,
+          "BirthCountryCode": null,
+          "BirthStateProvince": null,
+          "BirthStateProvinceCode": null,
+          "BirthPlace": null,
+          "DeathDate": null
+        }
+      },
+      "Visas": [],
+      "BenefitEnrollment": {
+        "HealthCareData": []
+      }
+    },
+    {
+      "Worker_id": "016684",
+      "Universal_id": "1577275",
+      "Legacy_Employee_ID": null,
+      "Memberships": {
+        "Affiliations": null
+      },
+      "GovernmentIDs": [],
+      "ExternalJobHistory": [],
+      "Certification": {
+        "ExamHistory": [],
+        "CertificationAchievements": []
+      },
+      "Name": {
+        "Prefix": null,
+        "FirstName": null,
+        "MiddleName": null,
+        "LastName": null,
+        "Suffix": null,
+        "PreferredPrefix": null,
+        "PreferredFirstName": null,
+        "PreferredMiddleName": null,
+        "PreferredLastName": null,
+        "PreferredSuffix": null,
+        "ReportingName": null,
+        "Pronunciation": null
+      },
+      "Contact": {
+        "Addresses": null,
+        "PhoneNumbers": null,
+        "EmailAddresses": null,
+        "SocialMedia": null,
+        "Websites": null
+      },
+      "Role": [],
+      "Photos": {
+        "SourcedPhotographs": [
+          {
+            "ImageIdentifier": null,
+            "Photo": null,
+            "PhotoType": null,
+            "PhotoUsage": null,
+            "PhotoUsageRelease": null
+          }
+        ]
+      },
+      "Demographic": {
+        "MaritalStatus": {
+          "MaritalStatus": null
+        },
+        "USCitizenship": {
+          "USCitizenship": false
+        },
+        "VeteranStatus": null,
+        "EthnicCategory": {
+          "EthnicCategory": null
+        },
+        "Ethnicities": [],
+        "MilitaryService": [],
+        "Citizenships": [],
+        "Nationality": {
+          "NationalityCountry": null
+        }
+      },
+      "Education": [],
+      "EmploymentProfile": {
+        "Status": "Active",
+        "IsActiveStudent": null,
+        "Campus": "Danforth",
+        "CostCenterHierarchyRollup": null,
+        "TotalFTE": null,
+        "ContinuousServiceDate": null,
+        "OptOutWURecord": null,
+        "LocationHierarchy": "Scott Rudolph Hall",
+        "OptOutTotalDirectoryInfo": null,
+        "EmploymentPosition": null,
+        "OrigHireDate": null,
+        "Terminationdate": null,
+        "WorkerType": "Employee",
+        "WorkerPrimaryPositionType": "EMPF",
+        "CampusMailStop": "1169-0204-",
+        "HireDate": null,
+        "RetireeIndicator": null,
+        "IsManager": true
+      },
+      "Compensation": {
+        "BasePayData": [],
+        "TotalBasePayAnnualizedAmount": null,
+        "EffectiveDate": null
+      },
+      "Biographic": {
+        "Genders": [
+          {
+            "GenderType": null,
+            "GenderCategory": null
+          }
+        ],
+        "Disabilities": [],
+        "LifeEvents": {
+          "BirthDate": null,
+          "BirthCountry": null,
+          "BirthCountryCode": null,
+          "BirthStateProvince": null,
+          "BirthStateProvinceCode": null,
+          "BirthPlace": null,
+          "DeathDate": null
+        }
+      },
+      "Visas": [],
+      "BenefitEnrollment": {
+        "HealthCareData": []
+      }
+    },
+    {
+      "Worker_id": "017173",
+      "Universal_id": "1300809",
+      "Legacy_Employee_ID": null,
+      "Memberships": {
+        "Affiliations": null
+      },
+      "GovernmentIDs": [],
+      "ExternalJobHistory": [],
+      "Certification": {
+        "ExamHistory": [],
+        "CertificationAchievements": []
+      },
+      "Name": {
+        "Prefix": null,
+        "FirstName": null,
+        "MiddleName": null,
+        "LastName": null,
+        "Suffix": null,
+        "PreferredPrefix": null,
+        "PreferredFirstName": null,
+        "PreferredMiddleName": null,
+        "PreferredLastName": null,
+        "PreferredSuffix": null,
+        "ReportingName": null,
+        "Pronunciation": null
+      },
+      "Contact": {
+        "Addresses": null,
+        "PhoneNumbers": null,
+        "EmailAddresses": null,
+        "SocialMedia": null,
+        "Websites": null
+      },
+      "Role": [],
+      "Photos": {
+        "SourcedPhotographs": [
+          {
+            "ImageIdentifier": null,
+            "Photo": null,
+            "PhotoType": null,
+            "PhotoUsage": null,
+            "PhotoUsageRelease": null
+          }
+        ]
+      },
+      "Demographic": {
+        "MaritalStatus": {
+          "MaritalStatus": null
+        },
+        "USCitizenship": {
+          "USCitizenship": false
+        },
+        "VeteranStatus": null,
+        "EthnicCategory": {
+          "EthnicCategory": null
+        },
+        "Ethnicities": [],
+        "MilitaryService": [],
+        "Citizenships": [],
+        "Nationality": {
+          "NationalityCountry": null
+        }
+      },
+      "Education": [],
+      "EmploymentProfile": {
+        "Status": "Active",
+        "IsActiveStudent": null,
+        "Campus": "Med School",
+        "CostCenterHierarchyRollup": null,
+        "TotalFTE": null,
+        "ContinuousServiceDate": null,
+        "OptOutWURecord": null,
+        "LocationHierarchy": "Northwest Tower",
+        "OptOutTotalDirectoryInfo": null,
+        "EmploymentPosition": null,
+        "OrigHireDate": null,
+        "Terminationdate": null,
+        "WorkerType": "Employee",
+        "WorkerPrimaryPositionType": "STAF",
+        "CampusMailStop": "8116-0043-09",
+        "HireDate": null,
+        "RetireeIndicator": null,
+        "IsManager": false
+      },
+      "Compensation": {
+        "BasePayData": [],
+        "TotalBasePayAnnualizedAmount": null,
+        "EffectiveDate": null
+      },
+      "Biographic": {
+        "Genders": [
+          {
+            "GenderType": null,
+            "GenderCategory": null
+          }
+        ],
+        "Disabilities": [],
+        "LifeEvents": {
+          "BirthDate": null,
+          "BirthCountry": null,
+          "BirthCountryCode": null,
+          "BirthStateProvince": null,
+          "BirthStateProvinceCode": null,
+          "BirthPlace": null,
+          "DeathDate": null
+        }
+      },
+      "Visas": [],
+      "BenefitEnrollment": {
+        "HealthCareData": []
+      }
+    },
+    {
+      "Worker_id": "019886",
+      "Universal_id": "1550724",
+      "Legacy_Employee_ID": null,
+      "Memberships": {
+        "Affiliations": null
+      },
+      "GovernmentIDs": [],
+      "ExternalJobHistory": [],
+      "Certification": {
+        "ExamHistory": [],
+        "CertificationAchievements": []
+      },
+      "Name": {
+        "Prefix": null,
+        "FirstName": null,
+        "MiddleName": null,
+        "LastName": null,
+        "Suffix": null,
+        "PreferredPrefix": null,
+        "PreferredFirstName": null,
+        "PreferredMiddleName": null,
+        "PreferredLastName": null,
+        "PreferredSuffix": null,
+        "ReportingName": null,
+        "Pronunciation": null
+      },
+      "Contact": {
+        "Addresses": null,
+        "PhoneNumbers": null,
+        "EmailAddresses": null,
+        "SocialMedia": null,
+        "Websites": null
+      },
+      "Role": [],
+      "Photos": {
+        "SourcedPhotographs": [
+          {
+            "ImageIdentifier": null,
+            "Photo": null,
+            "PhotoType": null,
+            "PhotoUsage": null,
+            "PhotoUsageRelease": null
+          }
+        ]
+      },
+      "Demographic": {
+        "MaritalStatus": {
+          "MaritalStatus": null
+        },
+        "USCitizenship": {
+          "USCitizenship": false
+        },
+        "VeteranStatus": null,
+        "EthnicCategory": {
+          "EthnicCategory": null
+        },
+        "Ethnicities": [],
+        "MilitaryService": [],
+        "Citizenships": [],
+        "Nationality": {
+          "NationalityCountry": null
+        }
+      },
+      "Education": [],
+      "EmploymentProfile": {
+        "Status": "Active",
+        "IsActiveStudent": null,
+        "Campus": "Med School",
+        "CostCenterHierarchyRollup": null,
+        "TotalFTE": null,
+        "ContinuousServiceDate": null,
+        "OptOutWURecord": null,
+        "LocationHierarchy": "Northwest Tower",
+        "OptOutTotalDirectoryInfo": null,
+        "EmploymentPosition": null,
+        "OrigHireDate": null,
+        "Terminationdate": null,
+        "WorkerType": "Employee",
+        "WorkerPrimaryPositionType": "ADJT",
+        "CampusMailStop": "1067-0043-09",
+        "HireDate": null,
+        "RetireeIndicator": null,
+        "IsManager": true
+      },
+      "Compensation": {
+        "BasePayData": [],
+        "TotalBasePayAnnualizedAmount": null,
+        "EffectiveDate": null
+      },
+      "Biographic": {
+        "Genders": [
+          {
+            "GenderType": null,
+            "GenderCategory": null
+          }
+        ],
+        "Disabilities": [],
+        "LifeEvents": {
+          "BirthDate": null,
+          "BirthCountry": null,
+          "BirthCountryCode": null,
+          "BirthStateProvince": null,
+          "BirthStateProvinceCode": null,
+          "BirthPlace": null,
+          "DeathDate": null
+        }
+      },
+      "Visas": [],
+      "BenefitEnrollment": {
+        "HealthCareData": []
+      }
+    },
+    {
+      "Worker_id": "020057",
+      "Universal_id": "1629161",
+      "Legacy_Employee_ID": null,
+      "Memberships": {
+        "Affiliations": null
+      },
+      "GovernmentIDs": [],
+      "ExternalJobHistory": [],
+      "Certification": {
+        "ExamHistory": [],
+        "CertificationAchievements": []
+      },
+      "Name": {
+        "Prefix": null,
+        "FirstName": null,
+        "MiddleName": null,
+        "LastName": null,
+        "Suffix": null,
+        "PreferredPrefix": null,
+        "PreferredFirstName": null,
+        "PreferredMiddleName": null,
+        "PreferredLastName": null,
+        "PreferredSuffix": null,
+        "ReportingName": null,
+        "Pronunciation": null
+      },
+      "Contact": {
+        "Addresses": null,
+        "PhoneNumbers": null,
+        "EmailAddresses": null,
+        "SocialMedia": null,
+        "Websites": null
+      },
+      "Role": [],
+      "Photos": {
+        "SourcedPhotographs": [
+          {
+            "ImageIdentifier": null,
+            "Photo": null,
+            "PhotoType": null,
+            "PhotoUsage": null,
+            "PhotoUsageRelease": null
+          }
+        ]
+      },
+      "Demographic": {
+        "MaritalStatus": {
+          "MaritalStatus": null
+        },
+        "USCitizenship": {
+          "USCitizenship": false
+        },
+        "VeteranStatus": null,
+        "EthnicCategory": {
+          "EthnicCategory": null
+        },
+        "Ethnicities": [],
+        "MilitaryService": [],
+        "Citizenships": [],
+        "Nationality": {
+          "NationalityCountry": null
+        }
+      },
+      "Education": [],
+      "EmploymentProfile": {
+        "Status": "Active",
+        "IsActiveStudent": null,
+        "Campus": "Med School",
+        "CostCenterHierarchyRollup": "CH00160",
+        "TotalFTE": null,
+        "ContinuousServiceDate": null,
+        "OptOutWURecord": null,
+        "LocationHierarchy": "BJHN Center For Outpatient Health",
+        "OptOutTotalDirectoryInfo": null,
+        "EmploymentPosition": null,
+        "OrigHireDate": null,
+        "Terminationdate": null,
+        "WorkerType": "Employee",
+        "WorkerPrimaryPositionType": "EMPF",
+        "CampusMailStop": "8096-0037-06",
+        "HireDate": null,
+        "RetireeIndicator": null,
+        "IsManager": false
+      },
+      "Compensation": {
+        "BasePayData": [],
+        "TotalBasePayAnnualizedAmount": null,
+        "EffectiveDate": null
+      },
+      "Biographic": {
+        "Genders": [
+          {
+            "GenderType": null,
+            "GenderCategory": null
+          }
+        ],
+        "Disabilities": [],
+        "LifeEvents": {
+          "BirthDate": null,
+          "BirthCountry": null,
+          "BirthCountryCode": null,
+          "BirthStateProvince": null,
+          "BirthStateProvinceCode": null,
+          "BirthPlace": null,
+          "DeathDate": null
+        }
+      },
+      "Visas": [],
+      "BenefitEnrollment": {
+        "HealthCareData": []
+      }
+    },
+    {
+      "Worker_id": "020330",
+      "Universal_id": "1678897",
+      "Legacy_Employee_ID": null,
+      "Memberships": {
+        "Affiliations": null
+      },
+      "GovernmentIDs": [],
+      "ExternalJobHistory": [],
+      "Certification": {
+        "ExamHistory": [],
+        "CertificationAchievements": []
+      },
+      "Name": {
+        "Prefix": null,
+        "FirstName": null,
+        "MiddleName": null,
+        "LastName": null,
+        "Suffix": null,
+        "PreferredPrefix": null,
+        "PreferredFirstName": null,
+        "PreferredMiddleName": null,
+        "PreferredLastName": null,
+        "PreferredSuffix": null,
+        "ReportingName": null,
+        "Pronunciation": null
+      },
+      "Contact": {
+        "Addresses": null,
+        "PhoneNumbers": null,
+        "EmailAddresses": null,
+        "SocialMedia": null,
+        "Websites": null
+      },
+      "Role": [],
+      "Photos": {
+        "SourcedPhotographs": [
+          {
+            "ImageIdentifier": null,
+            "Photo": null,
+            "PhotoType": null,
+            "PhotoUsage": null,
+            "PhotoUsageRelease": null
+          }
+        ]
+      },
+      "Demographic": {
+        "MaritalStatus": {
+          "MaritalStatus": null
+        },
+        "USCitizenship": {
+          "USCitizenship": false
+        },
+        "VeteranStatus": null,
+        "EthnicCategory": {
+          "EthnicCategory": null
+        },
+        "Ethnicities": [],
+        "MilitaryService": [],
+        "Citizenships": [],
+        "Nationality": {
+          "NationalityCountry": null
+        }
+      },
+      "Education": [],
+      "EmploymentProfile": {
+        "Status": "Active",
+        "IsActiveStudent": null,
+        "Campus": "Med School",
+        "CostCenterHierarchyRollup": null,
+        "TotalFTE": null,
+        "ContinuousServiceDate": null,
+        "OptOutWURecord": null,
+        "LocationHierarchy": "BJH West County",
+        "OptOutTotalDirectoryInfo": null,
+        "EmploymentPosition": null,
+        "OrigHireDate": null,
+        "Terminationdate": null,
+        "WorkerType": "Employee",
+        "WorkerPrimaryPositionType": "EMPF",
+        "CampusMailStop": "8118-0579-",
+        "HireDate": null,
+        "RetireeIndicator": null,
+        "IsManager": false
+      },
+      "Compensation": {
+        "BasePayData": [],
+        "TotalBasePayAnnualizedAmount": null,
+        "EffectiveDate": null
+      },
+      "Biographic": {
+        "Genders": [
+          {
+            "GenderType": null,
+            "GenderCategory": null
+          }
+        ],
+        "Disabilities": [],
+        "LifeEvents": {
+          "BirthDate": null,
+          "BirthCountry": null,
+          "BirthCountryCode": null,
+          "BirthStateProvince": null,
+          "BirthStateProvinceCode": null,
+          "BirthPlace": null,
+          "DeathDate": null
+        }
+      },
+      "Visas": [],
+      "BenefitEnrollment": {
+        "HealthCareData": []
+      }
+    },
+    {
+      "Worker_id": "022727",
+      "Universal_id": "1600628",
+      "Legacy_Employee_ID": null,
+      "Memberships": {
+        "Affiliations": null
+      },
+      "GovernmentIDs": [],
+      "ExternalJobHistory": [],
+      "Certification": {
+        "ExamHistory": [],
+        "CertificationAchievements": []
+      },
+      "Name": {
+        "Prefix": null,
+        "FirstName": null,
+        "MiddleName": null,
+        "LastName": null,
+        "Suffix": null,
+        "PreferredPrefix": null,
+        "PreferredFirstName": null,
+        "PreferredMiddleName": null,
+        "PreferredLastName": null,
+        "PreferredSuffix": null,
+        "ReportingName": null,
+        "Pronunciation": null
+      },
+      "Contact": {
+        "Addresses": null,
+        "PhoneNumbers": null,
+        "EmailAddresses": null,
+        "SocialMedia": null,
+        "Websites": null
+      },
+      "Role": [],
+      "Photos": {
+        "SourcedPhotographs": [
+          {
+            "ImageIdentifier": null,
+            "Photo": null,
+            "PhotoType": null,
+            "PhotoUsage": null,
+            "PhotoUsageRelease": null
+          }
+        ]
+      },
+      "Demographic": {
+        "MaritalStatus": {
+          "MaritalStatus": null
+        },
+        "USCitizenship": {
+          "USCitizenship": false
+        },
+        "VeteranStatus": null,
+        "EthnicCategory": {
+          "EthnicCategory": null
+        },
+        "Ethnicities": [],
+        "MilitaryService": [],
+        "Citizenships": [],
+        "Nationality": {
+          "NationalityCountry": null
+        }
+      },
+      "Education": [],
+      "EmploymentProfile": {
+        "Status": "Active",
+        "IsActiveStudent": null,
+        "Campus": "Med School",
+        "CostCenterHierarchyRollup": null,
+        "TotalFTE": null,
+        "ContinuousServiceDate": null,
+        "OptOutWURecord": null,
+        "LocationHierarchy": "BJC Institute Of Health at WUSM",
+        "OptOutTotalDirectoryInfo": null,
+        "EmploymentPosition": null,
+        "OrigHireDate": null,
+        "Terminationdate": null,
+        "WorkerType": "Employee",
+        "WorkerPrimaryPositionType": "STAF",
+        "CampusMailStop": "8134-0004-09",
+        "HireDate": null,
+        "RetireeIndicator": null,
+        "IsManager": false
+      },
+      "Compensation": {
+        "BasePayData": [],
+        "TotalBasePayAnnualizedAmount": null,
+        "EffectiveDate": null
+      },
+      "Biographic": {
+        "Genders": [
+          {
+            "GenderType": null,
+            "GenderCategory": null
+          }
+        ],
+        "Disabilities": [],
+        "LifeEvents": {
+          "BirthDate": null,
+          "BirthCountry": null,
+          "BirthCountryCode": null,
+          "BirthStateProvince": null,
+          "BirthStateProvinceCode": null,
+          "BirthPlace": null,
+          "DeathDate": null
+        }
+      },
+      "Visas": [],
+      "BenefitEnrollment": {
+        "HealthCareData": []
+      }
+    },
+    {
+      "Worker_id": "023179",
+      "Universal_id": "1378178",
+      "Legacy_Employee_ID": null,
+      "Memberships": {
+        "Affiliations": null
+      },
+      "GovernmentIDs": [],
+      "ExternalJobHistory": [],
+      "Certification": {
+        "ExamHistory": [],
+        "CertificationAchievements": []
+      },
+      "Name": {
+        "Prefix": null,
+        "FirstName": null,
+        "MiddleName": null,
+        "LastName": null,
+        "Suffix": null,
+        "PreferredPrefix": null,
+        "PreferredFirstName": null,
+        "PreferredMiddleName": null,
+        "PreferredLastName": null,
+        "PreferredSuffix": null,
+        "ReportingName": null,
+        "Pronunciation": null
+      },
+      "Contact": {
+        "Addresses": null,
+        "PhoneNumbers": null,
+        "EmailAddresses": null,
+        "SocialMedia": null,
+        "Websites": null
+      },
+      "Role": [],
+      "Photos": {
+        "SourcedPhotographs": [
+          {
+            "ImageIdentifier": null,
+            "Photo": null,
+            "PhotoType": null,
+            "PhotoUsage": null,
+            "PhotoUsageRelease": null
+          }
+        ]
+      },
+      "Demographic": {
+        "MaritalStatus": {
+          "MaritalStatus": null
+        },
+        "USCitizenship": {
+          "USCitizenship": false
+        },
+        "VeteranStatus": null,
+        "EthnicCategory": {
+          "EthnicCategory": null
+        },
+        "Ethnicities": [],
+        "MilitaryService": [],
+        "Citizenships": [],
+        "Nationality": {
+          "NationalityCountry": null
+        }
+      },
+      "Education": [],
+      "EmploymentProfile": {
+        "Status": "Terminated",
+        "IsActiveStudent": null,
+        "Campus": null,
+        "CostCenterHierarchyRollup": null,
+        "TotalFTE": null,
+        "ContinuousServiceDate": null,
+        "OptOutWURecord": null,
+        "LocationHierarchy": null,
+        "OptOutTotalDirectoryInfo": null,
+        "EmploymentPosition": null,
+        "OrigHireDate": null,
+        "Terminationdate": null,
+        "WorkerType": "Employee",
+        "WorkerPrimaryPositionType": null,
+        "CampusMailStop": "8057-0001-",
+        "HireDate": null,
+        "RetireeIndicator": null,
+        "IsManager": false
+      },
+      "Compensation": {
+        "BasePayData": [],
+        "TotalBasePayAnnualizedAmount": null,
+        "EffectiveDate": null
+      },
+      "Biographic": {
+        "Genders": [
+          {
+            "GenderType": null,
+            "GenderCategory": null
+          }
+        ],
+        "Disabilities": [],
+        "LifeEvents": {
+          "BirthDate": null,
+          "BirthCountry": null,
+          "BirthCountryCode": null,
+          "BirthStateProvince": null,
+          "BirthStateProvinceCode": null,
+          "BirthPlace": null,
+          "DeathDate": null
+        }
+      },
+      "Visas": [],
+      "BenefitEnrollment": {
+        "HealthCareData": []
+      }
+    },
+    {
+      "Worker_id": "024518",
+      "Universal_id": "1302331",
+      "Legacy_Employee_ID": null,
+      "Memberships": {
+        "Affiliations": null
+      },
+      "GovernmentIDs": [],
+      "ExternalJobHistory": [],
+      "Certification": {
+        "ExamHistory": [],
+        "CertificationAchievements": []
+      },
+      "Name": {
+        "Prefix": null,
+        "FirstName": null,
+        "MiddleName": null,
+        "LastName": null,
+        "Suffix": null,
+        "PreferredPrefix": null,
+        "PreferredFirstName": null,
+        "PreferredMiddleName": null,
+        "PreferredLastName": null,
+        "PreferredSuffix": null,
+        "ReportingName": null,
+        "Pronunciation": null
+      },
+      "Contact": {
+        "Addresses": null,
+        "PhoneNumbers": null,
+        "EmailAddresses": null,
+        "SocialMedia": null,
+        "Websites": null
+      },
+      "Role": [],
+      "Photos": {
+        "SourcedPhotographs": [
+          {
+            "ImageIdentifier": null,
+            "Photo": null,
+            "PhotoType": null,
+            "PhotoUsage": null,
+            "PhotoUsageRelease": null
+          }
+        ]
+      },
+      "Demographic": {
+        "MaritalStatus": {
+          "MaritalStatus": null
+        },
+        "USCitizenship": {
+          "USCitizenship": false
+        },
+        "VeteranStatus": null,
+        "EthnicCategory": {
+          "EthnicCategory": null
+        },
+        "Ethnicities": [],
+        "MilitaryService": [],
+        "Citizenships": [],
+        "Nationality": {
+          "NationalityCountry": null
+        }
+      },
+      "Education": [],
+      "EmploymentProfile": {
+        "Status": "Active",
+        "IsActiveStudent": "Y",
+        "Campus": "Med School",
+        "CostCenterHierarchyRollup": null,
+        "TotalFTE": null,
+        "ContinuousServiceDate": null,
+        "OptOutWURecord": null,
+        "LocationHierarchy": "Biotechnology Center",
+        "OptOutTotalDirectoryInfo": null,
+        "EmploymentPosition": null,
+        "OrigHireDate": null,
+        "Terminationdate": null,
+        "WorkerType": "Employee",
+        "WorkerPrimaryPositionType": "STAF",
+        "CampusMailStop": "8134-0181-03",
+        "HireDate": null,
+        "RetireeIndicator": null,
+        "IsManager": false
+      },
+      "Compensation": {
+        "BasePayData": [],
+        "TotalBasePayAnnualizedAmount": null,
+        "EffectiveDate": null
+      },
+      "Biographic": {
+        "Genders": [
+          {
+            "GenderType": null,
+            "GenderCategory": null
+          }
+        ],
+        "Disabilities": [],
+        "LifeEvents": {
+          "BirthDate": null,
+          "BirthCountry": null,
+          "BirthCountryCode": null,
+          "BirthStateProvince": null,
+          "BirthStateProvinceCode": null,
+          "BirthPlace": null,
+          "DeathDate": null
+        }
+      },
+      "Visas": [],
+      "BenefitEnrollment": {
+        "HealthCareData": []
+      }
+    },
+    {
+      "Worker_id": "025583",
+      "Universal_id": "1588552",
+      "Legacy_Employee_ID": null,
+      "Memberships": {
+        "Affiliations": null
+      },
+      "GovernmentIDs": [],
+      "ExternalJobHistory": [],
+      "Certification": {
+        "ExamHistory": [],
+        "CertificationAchievements": []
+      },
+      "Name": {
+        "Prefix": null,
+        "FirstName": null,
+        "MiddleName": null,
+        "LastName": null,
+        "Suffix": null,
+        "PreferredPrefix": null,
+        "PreferredFirstName": null,
+        "PreferredMiddleName": null,
+        "PreferredLastName": null,
+        "PreferredSuffix": null,
+        "ReportingName": null,
+        "Pronunciation": null
+      },
+      "Contact": {
+        "Addresses": null,
+        "PhoneNumbers": null,
+        "EmailAddresses": null,
+        "SocialMedia": null,
+        "Websites": null
+      },
+      "Role": [],
+      "Photos": {
+        "SourcedPhotographs": [
+          {
+            "ImageIdentifier": null,
+            "Photo": null,
+            "PhotoType": null,
+            "PhotoUsage": null,
+            "PhotoUsageRelease": null
+          }
+        ]
+      },
+      "Demographic": {
+        "MaritalStatus": {
+          "MaritalStatus": null
+        },
+        "USCitizenship": {
+          "USCitizenship": false
+        },
+        "VeteranStatus": null,
+        "EthnicCategory": {
+          "EthnicCategory": null
+        },
+        "Ethnicities": [],
+        "MilitaryService": [],
+        "Citizenships": [],
+        "Nationality": {
+          "NationalityCountry": null
+        }
+      },
+      "Education": [],
+      "EmploymentProfile": {
+        "Status": "Active",
+        "IsActiveStudent": null,
+        "Campus": "Med School",
+        "CostCenterHierarchyRollup": null,
+        "TotalFTE": null,
+        "ContinuousServiceDate": null,
+        "OptOutWURecord": null,
+        "LocationHierarchy": "St Louis Childrens Hospital",
+        "OptOutTotalDirectoryInfo": null,
+        "EmploymentPosition": null,
+        "OrigHireDate": null,
+        "Terminationdate": null,
+        "WorkerType": "Employee",
+        "WorkerPrimaryPositionType": "EMPF",
+        "CampusMailStop": "8116-0049-02",
+        "HireDate": null,
+        "RetireeIndicator": null,
+        "IsManager": false
+      },
+      "Compensation": {
+        "BasePayData": [],
+        "TotalBasePayAnnualizedAmount": null,
+        "EffectiveDate": null
+      },
+      "Biographic": {
+        "Genders": [
+          {
+            "GenderType": null,
+            "GenderCategory": null
+          }
+        ],
+        "Disabilities": [],
+        "LifeEvents": {
+          "BirthDate": null,
+          "BirthCountry": null,
+          "BirthCountryCode": null,
+          "BirthStateProvince": null,
+          "BirthStateProvinceCode": null,
+          "BirthPlace": null,
+          "DeathDate": null
+        }
+      },
+      "Visas": [],
+      "BenefitEnrollment": {
+        "HealthCareData": []
+      }
+    },
+    {
+      "Worker_id": "026533",
+      "Universal_id": "1473674",
+      "Legacy_Employee_ID": null,
+      "Memberships": {
+        "Affiliations": null
+      },
+      "GovernmentIDs": [],
+      "ExternalJobHistory": [],
+      "Certification": {
+        "ExamHistory": [],
+        "CertificationAchievements": []
+      },
+      "Name": {
+        "Prefix": null,
+        "FirstName": null,
+        "MiddleName": null,
+        "LastName": null,
+        "Suffix": null,
+        "PreferredPrefix": null,
+        "PreferredFirstName": null,
+        "PreferredMiddleName": null,
+        "PreferredLastName": null,
+        "PreferredSuffix": null,
+        "ReportingName": null,
+        "Pronunciation": null
+      },
+      "Contact": {
+        "Addresses": null,
+        "PhoneNumbers": null,
+        "EmailAddresses": null,
+        "SocialMedia": null,
+        "Websites": null
+      },
+      "Role": [],
+      "Photos": {
+        "SourcedPhotographs": [
+          {
+            "ImageIdentifier": null,
+            "Photo": null,
+            "PhotoType": null,
+            "PhotoUsage": null,
+            "PhotoUsageRelease": null
+          }
+        ]
+      },
+      "Demographic": {
+        "MaritalStatus": {
+          "MaritalStatus": null
+        },
+        "USCitizenship": {
+          "USCitizenship": false
+        },
+        "VeteranStatus": null,
+        "EthnicCategory": {
+          "EthnicCategory": null
+        },
+        "Ethnicities": [],
+        "MilitaryService": [],
+        "Citizenships": [],
+        "Nationality": {
+          "NationalityCountry": null
+        }
+      },
+      "Education": [],
+      "EmploymentProfile": {
+        "Status": "Active",
+        "IsActiveStudent": null,
+        "Campus": "Danforth",
+        "CostCenterHierarchyRollup": null,
+        "TotalFTE": null,
+        "ContinuousServiceDate": null,
+        "OptOutWURecord": null,
+        "LocationHierarchy": "Goldfarb Hall",
+        "OptOutTotalDirectoryInfo": null,
+        "EmploymentPosition": null,
+        "OrigHireDate": null,
+        "Terminationdate": null,
+        "WorkerType": "Employee",
+        "WorkerPrimaryPositionType": "EMPF",
+        "CampusMailStop": "1196-0251-02",
+        "HireDate": null,
+        "RetireeIndicator": null,
+        "IsManager": false
+      },
+      "Compensation": {
+        "BasePayData": [],
+        "TotalBasePayAnnualizedAmount": null,
+        "EffectiveDate": null
+      },
+      "Biographic": {
+        "Genders": [
+          {
+            "GenderType": null,
+            "GenderCategory": null
+          }
+        ],
+        "Disabilities": [],
+        "LifeEvents": {
+          "BirthDate": null,
+          "BirthCountry": null,
+          "BirthCountryCode": null,
+          "BirthStateProvince": null,
+          "BirthStateProvinceCode": null,
+          "BirthPlace": null,
+          "DeathDate": null
+        }
+      },
+      "Visas": [],
+      "BenefitEnrollment": {
+        "HealthCareData": []
+      }
+    },
+    {
+      "Worker_id": "030788",
+      "Universal_id": "1684239",
+      "Legacy_Employee_ID": null,
+      "Memberships": {
+        "Affiliations": null
+      },
+      "GovernmentIDs": [],
+      "ExternalJobHistory": [],
+      "Certification": {
+        "ExamHistory": [],
+        "CertificationAchievements": []
+      },
+      "Name": {
+        "Prefix": null,
+        "FirstName": null,
+        "MiddleName": null,
+        "LastName": null,
+        "Suffix": null,
+        "PreferredPrefix": null,
+        "PreferredFirstName": null,
+        "PreferredMiddleName": null,
+        "PreferredLastName": null,
+        "PreferredSuffix": null,
+        "ReportingName": null,
+        "Pronunciation": null
+      },
+      "Contact": {
+        "Addresses": null,
+        "PhoneNumbers": null,
+        "EmailAddresses": null,
+        "SocialMedia": null,
+        "Websites": null
+      },
+      "Role": [],
+      "Photos": {
+        "SourcedPhotographs": [
+          {
+            "ImageIdentifier": null,
+            "Photo": null,
+            "PhotoType": null,
+            "PhotoUsage": null,
+            "PhotoUsageRelease": null
+          }
+        ]
+      },
+      "Demographic": {
+        "MaritalStatus": {
+          "MaritalStatus": null
+        },
+        "USCitizenship": {
+          "USCitizenship": false
+        },
+        "VeteranStatus": null,
+        "EthnicCategory": {
+          "EthnicCategory": null
+        },
+        "Ethnicities": [],
+        "MilitaryService": [],
+        "Citizenships": [],
+        "Nationality": {
+          "NationalityCountry": null
+        }
+      },
+      "Education": [],
+      "EmploymentProfile": {
+        "Status": "Active",
+        "IsActiveStudent": null,
+        "Campus": "Med School",
+        "CostCenterHierarchyRollup": null,
+        "TotalFTE": null,
+        "ContinuousServiceDate": null,
+        "OptOutWURecord": null,
+        "LocationHierarchy": "620 S Taylor",
+        "OptOutTotalDirectoryInfo": null,
+        "EmploymentPosition": null,
+        "OrigHireDate": null,
+        "Terminationdate": null,
+        "WorkerType": "Employee",
+        "WorkerPrimaryPositionType": "STAF",
+        "CampusMailStop": "8083-0505-02",
+        "HireDate": null,
+        "RetireeIndicator": null,
+        "IsManager": false
+      },
+      "Compensation": {
+        "BasePayData": [],
+        "TotalBasePayAnnualizedAmount": null,
+        "EffectiveDate": null
+      },
+      "Biographic": {
+        "Genders": [
+          {
+            "GenderType": null,
+            "GenderCategory": null
+          }
+        ],
+        "Disabilities": [],
+        "LifeEvents": {
+          "BirthDate": null,
+          "BirthCountry": null,
+          "BirthCountryCode": null,
+          "BirthStateProvince": null,
+          "BirthStateProvinceCode": null,
+          "BirthPlace": null,
+          "DeathDate": null
+        }
+      },
+      "Visas": [],
+      "BenefitEnrollment": {
+        "HealthCareData": []
+      }
+    },
+    {
+      "Worker_id": "028367",
+      "Universal_id": "1519076",
+      "Legacy_Employee_ID": null,
+      "Memberships": {
+        "Affiliations": null
+      },
+      "GovernmentIDs": [],
+      "ExternalJobHistory": [],
+      "Certification": {
+        "ExamHistory": [],
+        "CertificationAchievements": []
+      },
+      "Name": {
+        "Prefix": null,
+        "FirstName": null,
+        "MiddleName": null,
+        "LastName": null,
+        "Suffix": null,
+        "PreferredPrefix": null,
+        "PreferredFirstName": null,
+        "PreferredMiddleName": null,
+        "PreferredLastName": null,
+        "PreferredSuffix": null,
+        "ReportingName": null,
+        "Pronunciation": null
+      },
+      "Contact": {
+        "Addresses": null,
+        "PhoneNumbers": null,
+        "EmailAddresses": null,
+        "SocialMedia": null,
+        "Websites": null
+      },
+      "Role": [],
+      "Photos": {
+        "SourcedPhotographs": [
+          {
+            "ImageIdentifier": null,
+            "Photo": null,
+            "PhotoType": null,
+            "PhotoUsage": null,
+            "PhotoUsageRelease": null
+          }
+        ]
+      },
+      "Demographic": {
+        "MaritalStatus": {
+          "MaritalStatus": null
+        },
+        "USCitizenship": {
+          "USCitizenship": false
+        },
+        "VeteranStatus": null,
+        "EthnicCategory": {
+          "EthnicCategory": null
+        },
+        "Ethnicities": [],
+        "MilitaryService": [],
+        "Citizenships": [],
+        "Nationality": {
+          "NationalityCountry": null
+        }
+      },
+      "Education": [],
+      "EmploymentProfile": {
+        "Status": "Active",
+        "IsActiveStudent": null,
+        "Campus": "Med School",
+        "CostCenterHierarchyRollup": "CH00519",
+        "TotalFTE": null,
+        "ContinuousServiceDate": null,
+        "OptOutWURecord": null,
+        "LocationHierarchy": "BJH West County Pob #3",
+        "OptOutTotalDirectoryInfo": null,
+        "EmploymentPosition": null,
+        "OrigHireDate": null,
+        "Terminationdate": null,
+        "WorkerType": "Employee",
+        "WorkerPrimaryPositionType": "STAF",
+        "CampusMailStop": "8086-0522-01",
+        "HireDate": null,
+        "RetireeIndicator": null,
+        "IsManager": false
+      },
+      "Compensation": {
+        "BasePayData": [],
+        "TotalBasePayAnnualizedAmount": null,
+        "EffectiveDate": null
+      },
+      "Biographic": {
+        "Genders": [
+          {
+            "GenderType": null,
+            "GenderCategory": null
+          }
+        ],
+        "Disabilities": [],
+        "LifeEvents": {
+          "BirthDate": null,
+          "BirthCountry": null,
+          "BirthCountryCode": null,
+          "BirthStateProvince": null,
+          "BirthStateProvinceCode": null,
+          "BirthPlace": null,
+          "DeathDate": null
+        }
+      },
+      "Visas": [],
+      "BenefitEnrollment": {
+        "HealthCareData": []
+      }
+    },
+    {
+      "Worker_id": "029108",
+      "Universal_id": "1613441",
+      "Legacy_Employee_ID": null,
+      "Memberships": {
+        "Affiliations": null
+      },
+      "GovernmentIDs": [],
+      "ExternalJobHistory": [],
+      "Certification": {
+        "ExamHistory": [],
+        "CertificationAchievements": []
+      },
+      "Name": {
+        "Prefix": null,
+        "FirstName": null,
+        "MiddleName": null,
+        "LastName": null,
+        "Suffix": null,
+        "PreferredPrefix": null,
+        "PreferredFirstName": null,
+        "PreferredMiddleName": null,
+        "PreferredLastName": null,
+        "PreferredSuffix": null,
+        "ReportingName": null,
+        "Pronunciation": null
+      },
+      "Contact": {
+        "Addresses": null,
+        "PhoneNumbers": null,
+        "EmailAddresses": null,
+        "SocialMedia": null,
+        "Websites": null
+      },
+      "Role": [],
+      "Photos": {
+        "SourcedPhotographs": [
+          {
+            "ImageIdentifier": null,
+            "Photo": null,
+            "PhotoType": null,
+            "PhotoUsage": null,
+            "PhotoUsageRelease": null
+          }
+        ]
+      },
+      "Demographic": {
+        "MaritalStatus": {
+          "MaritalStatus": null
+        },
+        "USCitizenship": {
+          "USCitizenship": false
+        },
+        "VeteranStatus": null,
+        "EthnicCategory": {
+          "EthnicCategory": null
+        },
+        "Ethnicities": [],
+        "MilitaryService": [],
+        "Citizenships": [],
+        "Nationality": {
+          "NationalityCountry": null
+        }
+      },
+      "Education": [],
+      "EmploymentProfile": {
+        "Status": "Active",
+        "IsActiveStudent": null,
+        "Campus": "Med School",
+        "CostCenterHierarchyRollup": null,
+        "TotalFTE": null,
+        "ContinuousServiceDate": null,
+        "OptOutWURecord": null,
+        "LocationHierarchy": "Biotechnology Center",
+        "OptOutTotalDirectoryInfo": null,
+        "EmploymentPosition": null,
+        "OrigHireDate": null,
+        "Terminationdate": null,
+        "WorkerType": "Employee",
+        "WorkerPrimaryPositionType": "STAF",
+        "CampusMailStop": "8134-0181-03",
+        "HireDate": null,
+        "RetireeIndicator": null,
+        "IsManager": false
+      },
+      "Compensation": {
+        "BasePayData": [],
+        "TotalBasePayAnnualizedAmount": null,
+        "EffectiveDate": null
+      },
+      "Biographic": {
+        "Genders": [
+          {
+            "GenderType": null,
+            "GenderCategory": null
+          }
+        ],
+        "Disabilities": [],
+        "LifeEvents": {
+          "BirthDate": null,
+          "BirthCountry": null,
+          "BirthCountryCode": null,
+          "BirthStateProvince": null,
+          "BirthStateProvinceCode": null,
+          "BirthPlace": null,
+          "DeathDate": null
+        }
+      },
+      "Visas": [],
+      "BenefitEnrollment": {
+        "HealthCareData": []
+      }
+    },
+    {
+      "Worker_id": "030788",
+      "Universal_id": "1478922",
+      "Legacy_Employee_ID": null,
+      "Memberships": {
+        "Affiliations": null
+      },
+      "GovernmentIDs": [],
+      "ExternalJobHistory": [],
+      "Certification": {
+        "ExamHistory": [],
+        "CertificationAchievements": []
+      },
+      "Name": {
+        "Prefix": null,
+        "FirstName": null,
+        "MiddleName": null,
+        "LastName": null,
+        "Suffix": null,
+        "PreferredPrefix": null,
+        "PreferredFirstName": null,
+        "PreferredMiddleName": null,
+        "PreferredLastName": null,
+        "PreferredSuffix": null,
+        "ReportingName": null,
+        "Pronunciation": null
+      },
+      "Contact": {
+        "Addresses": null,
+        "PhoneNumbers": null,
+        "EmailAddresses": null,
+        "SocialMedia": null,
+        "Websites": null
+      },
+      "Role": [],
+      "Photos": {
+        "SourcedPhotographs": [
+          {
+            "ImageIdentifier": null,
+            "Photo": null,
+            "PhotoType": null,
+            "PhotoUsage": null,
+            "PhotoUsageRelease": null
+          }
+        ]
+      },
+      "Demographic": {
+        "MaritalStatus": {
+          "MaritalStatus": null
+        },
+        "USCitizenship": {
+          "USCitizenship": false
+        },
+        "VeteranStatus": null,
+        "EthnicCategory": {
+          "EthnicCategory": null
+        },
+        "Ethnicities": [],
+        "MilitaryService": [],
+        "Citizenships": [],
+        "Nationality": {
+          "NationalityCountry": null
+        }
+      },
+      "Education": [],
+      "EmploymentProfile": {
+        "Status": "Active",
+        "IsActiveStudent": null,
+        "Campus": "Danforth",
+        "CostCenterHierarchyRollup": null,
+        "TotalFTE": null,
+        "ContinuousServiceDate": null,
+        "OptOutWURecord": null,
+        "LocationHierarchy": "Urbauer Hall",
+        "OptOutTotalDirectoryInfo": null,
+        "EmploymentPosition": null,
+        "OrigHireDate": null,
+        "Terminationdate": null,
+        "WorkerType": "Employee",
+        "WorkerPrimaryPositionType": "EMPF",
+        "CampusMailStop": "1185-0116-",
+        "HireDate": null,
+        "RetireeIndicator": null,
+        "IsManager": false
+      },
+      "Compensation": {
+        "BasePayData": [],
+        "TotalBasePayAnnualizedAmount": null,
+        "EffectiveDate": null
+      },
+      "Biographic": {
+        "Genders": [
+          {
+            "GenderType": null,
+            "GenderCategory": null
+          }
+        ],
+        "Disabilities": [],
+        "LifeEvents": {
+          "BirthDate": null,
+          "BirthCountry": null,
+          "BirthCountryCode": null,
+          "BirthStateProvince": null,
+          "BirthStateProvinceCode": null,
+          "BirthPlace": null,
+          "DeathDate": null
+        }
+      },
+      "Visas": [],
+      "BenefitEnrollment": {
+        "HealthCareData": []
+      }
+    }
+  ]
+}

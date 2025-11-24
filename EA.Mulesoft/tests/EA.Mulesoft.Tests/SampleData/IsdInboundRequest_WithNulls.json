@@ -1,0 +1,37 @@
+{
+    "BusinessProcessComment": {
+        "Comment": "License Manager Testing 6",
+        "Worker_id": "336445"
+    },
+    "Autocomplete": false,
+    "IsdSubmit": true,
+    "InternalServiceDeliveryID": null,
+    "Company_id": "CP00001",
+    "InternalServiceProvider_id": "ISP0000084",
+    "CurrencyType": "USD",
+    "DocumentDate": "2019-09-11",
+    "Memo": "Testing 1,2,3",
+    "Worktags": null,
+    "InternalServiceDeliveryLines": [
+        {
+            "Line_id": null,
+            "LineNumber": 1,
+            "IntercompanyAffiliate": null,
+            "InternalCatalog_id": null,
+            "ItemDescription": "Testing License",
+            "SpendCategory_id": "SC180",
+            "RevenueCategory_id": "RC00314",
+            "ExtendedAmount": "100",
+            "Requester_id": null,
+            "Memo": "Testing 1,2,3",
+            "Worktags": [
+                {
+                    "WorktagType": "Cost_Center_Reference_ID",
+                    "Worktag_id": "CC0002198",
+                    "Id": 0
+                }
+            ],
+            "LineSplit": null
+        }
+    ]
+}

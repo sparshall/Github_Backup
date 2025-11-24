@@ -1,0 +1,444 @@
+<view version="2.0">
+<!-- @JLL - W4HSP2-18 - rename # Splits to Complete to Total # Splits, hide % Complete, 
+						Added 
+							Complete # Splits
+							In Review # Splits
+							Not Completed # Splits
+							Complete %
+							In Review %
+							Not Completed %
+			W4HSP2-22 - added buttons, Set Available, Mark Completed? Submit, Accepted to allow user to update status in bulk
+-->
+	<layout id="main_layout">
+		<north id="dpSelectRegion" initialSize="40%" split="true"/>
+		<center autoScroll="false" id="rmSelectRegion"/>
+	</layout>
+	<js file="jll-complete-survey-tabs-dp.js"/>
+	<js file="jll-complete-survey-common.js"/>
+	<message name="oneOcc" translatable="true" >Please select at least one record</message>  
+	<message name="completeSuccess" translatable="true" >The selected rooms have been marked completed</message>  
+	<message name="notComp" translatable="true" >The following rooms have not been completed as they have split records not in status Complete or the sum of the percentage is not 100: </message>
+	<message name="notReady" translatable="true" >The following rooms are not completed : </message> 
+	<message name="notReadyForReview" translatable="true" >The following rooms are not ready for review : </message> 	
+	<message name="isOcc" translatable="true" >You have selected rooms with existing Room Use or Account data, proceeding will overwrite that data.</message>  
+	<message name="selOne" translatable="true" >Please select at least one record</message>  
+	<message name="hasManySplits" translatable="true" >Some of the selected rooms have several splits. Please select only rooms having one split.</message>  
+	<message name="noDp" translatable="true" >The logged in user is not currently associated with any CCH Rollups with Valid Survey Records at this time</message>
+	<message name="noDpSelected" translatable="true" >Please select a CCH Rollup using the checkbox and then click SHOW SELECTED.</message>	
+	<message name="pleaseSelectDp" translatable="true" >Please select a CCH Rollup.</message>	
+	
+	<dataSource id="rmsurvey_status_by_dp_ds">
+		<sql dialect="generic">select survey_pct.*, md.md_id mdId, md.name mdName
+			,
+			(num_not_completed/convert(decimal(12,2),num_total))*100 pct_not_completed,
+			(num_completed/convert(decimal(12,2),num_total))*100 pct_completed,
+			(num_in_review/convert(decimal(12,2),num_total))*100 pct_in_review
+			 from 
+			( 
+			select survey_pct.survey_proj_id, survey_pct.dv_id, survey_pct.dp_id, survey_pct.pct_id, 
+			survey_pct.submitted * 100/pct_id submittedPct,
+             survey_pct.completed * 100/pct_id completedPct, dp.name surveyed_by, dv.bu_id rm_use, survey_type isBaseYear
+			 ,(select count(*) from survey_pct a where survey_pct.survey_proj_id=a.survey_proj_id and survey_pct.dv_id=a.dv_id and survey_pct.dp_id=a.dp_id and a.status not in ('Completed','Ready for Review','Accepted' )  ) num_not_completed
+			,(select count(*) from survey_pct a where survey_pct.survey_proj_id=a.survey_proj_id and survey_pct.dv_id=a.dv_id and survey_pct.dp_id=a.dp_id and a.status  in ('Completed' )  ) num_completed
+			,(select count(*) from survey_pct a where survey_pct.survey_proj_id=a.survey_proj_id and survey_pct.dv_id=a.dv_id and survey_pct.dp_id=a.dp_id and a.status  in ('Ready for Review','Accepted' )  ) num_in_review
+			,(select count(*) from survey_pct a where survey_pct.survey_proj_id=a.survey_proj_id and survey_pct.dv_id=a.dv_id and survey_pct.dp_id=a.dp_id  ) num_total
+			from (select survey_proj_id, dv_id, dp_id, count(*) pct_id, sum(submitted) submitted, sum(completed) completed,
+			(select count(*) from survey_rm c left join survey_pct d on (c.survey_proj_id = d.survey_proj_id and c.bl_id = d.bl_id and c.fl_id = d.fl_id and c.rm_id = d.rm_id) where c.status in ('Completed','Accepted','Submitted - Pending Approval') and c.survey_proj_id = survey_pct.survey_proj_id and d.dv_id = survey_pct.dv_id and d.dp_id = survey_pct.dp_id) closed from survey_pct group by survey_proj_id, dv_id, dp_id)
+			survey_pct left join dv on (survey_pct.dv_id = dv.dv_id) left join dp on (survey_pct.dp_id = dp.dp_id and survey_pct.dv_id = dp.dv_id) 
+			join survey_proj on survey_proj.survey_proj_id = survey_pct.survey_proj_id
+			) survey_pct join dv on survey_pct.dv_id = dv.dv_id join bu on bu.bu_id = dv.bu_id join md on md.md_id = bu.md_id
+			WHERE EXISTS (SELECT 1 FROM em_dp e WHERE e.em_id = '${user.employee.id}' and ((e.dv_id = survey_pct.dv_id and e.dp_id = survey_pct.dp_id) or (e.dp_id is null and e.dv_id = survey_pct.dv_id)))
+    	</sql>
+		<table name="survey_pct" role="main"/>
+		<field name="rm_use" table="survey_pct"/>
+		<field name="survey_proj_id" table="survey_pct"/>
+		<field name="dv_id" table="survey_pct"/>
+		<field name="dp_id" table="survey_pct"/>
+		<field name="surveyed_by" table="survey_pct"/>
+		<field name="pct_id" table="survey_pct"/>
+		<field name="submittedPct" table="survey_pct" dataType="number" decimals="0"/>
+		<field name="completedPct" table="survey_pct" dataType="number" decimals="0"/>
+		
+		<field name="num_not_completed" table="survey_pct" dataType="number" decimals="0"/>
+		<field name="num_completed" table="survey_pct" dataType="number" decimals="0"/>
+		<field name="num_in_review" table="survey_pct" dataType="number" decimals="0"/>
+		<field name="pct_not_completed" table="survey_pct" dataType="number" decimals="1"/>
+		<field name="pct_completed" table="survey_pct" dataType="number" decimals="1"/>
+		<field name="pct_in_review" table="survey_pct" dataType="number" decimals="1"/>
+		
+		<field dataType="text" name="mdName"/>
+		<field dataType="text" name="mdId"/>
+		<field dataType="text" name="isBaseYear"/>
+	</dataSource>
+	
+	<dataSource id="surveyProjDs">
+		<table name="survey_proj" role="main"/>
+		<field name="survey_proj_id" table="survey_proj"/>
+		<field name="survey_type" table="survey_proj"/>
+	</dataSource>
+	
+	<panel dataSource="rmsurvey_status_by_dp_ds" id="rmsurvey_grid" layoutRegion="dpSelectRegion" multipleSelectionEnabled="true" showOnLoad="true" type="grid" recordLimit="500">
+		<title>My Cost Center Hierarchy (CCH) Rollup List</title>
+		<action id="setAvailable" >
+			<command functionName="srvTabsDpCtrl.bulkUpdateSurveyRmStatus('setAvailable')" type="callFunction"/>
+			<title>Set Available</title>
+		</action>
+		<action id="markCompleted"  imageName="/schema/wu-hexsurvey/icons/ok.png">
+			<command functionName="srvTabsDpCtrl.bulkUpdateSurveyRmStatus('markCompleted')" type="callFunction"/>
+			<title>Mark Completed?</title>
+		</action>
+		<action id="submit" imageName="/schema/wu-hexsurvey/icons/submit.png">
+			<command functionName="srvTabsDpCtrl.bulkUpdateSurveyRmStatus('submit')" type="callFunction"/>
+			<title>Submit</title>
+		</action>
+		<action id="accept" imageName="/schema/wu-hexsurvey/icons/window.png">
+			<command functionName="srvTabsDpCtrl.bulkUpdateSurveyRmStatus('accept')" type="callFunction"/>
+			<title>Accept</title>
+		</action>
+		<action id="showSelected" imageName="/schema/wu-hexsurvey/icons/show.png">
+			<command functionName="srvTabsDpCtrl.showRmForDpButton()" type="callFunction"/>
+			<title>Show Selected</title>
+		</action>
+		<action id="exportXls" imageName="/schema/ab-core/graphics/icons/page_excel.png">
+			<title>XLS</title>
+			<command outputType="xls" panelId="rmsurvey_grid" type="exportPanel" recordLimit="0"/>
+		</action>
+		<field name="survey_proj_id" table="survey_pct" hidden="true" />
+		<field name="submitted" table="survey_pct" hidden="true"/>
+		<field controlType="link" name="rm_use" table="survey_pct" hidden="true">
+			<command functionName="srvTabsDpCtrl.showRmForDp()" type="callFunction"/>
+			<title>Business Unit</title>
+		</field>
+		<field controlType="link" name="dv_id" table="survey_pct" hidden="true" >
+			<command functionName="srvTabsDpCtrl.showRmForDp()" type="callFunction"/>
+		</field>
+		<field controlType="link" name="dp_id" table="survey_pct">
+			<command functionName="srvTabsDpCtrl.showRmForDp()" type="callFunction"/>
+		</field>
+		<field controlType="link" name="surveyed_by" table="survey_pct">
+			<command functionName="srvTabsDpCtrl.showRmForDp()" type="callFunction"/>
+			<title>CCH Rollup Name</title>
+		</field>
+		<field controlType="link" dataType="text" name="mdId">
+			<title>Main CCH</title>
+			<command functionName="srvTabsDpCtrl.showRmForDp()" type="callFunction"/>
+		</field>
+		<field controlType="link" dataType="text" name="mdName">
+			<title>Main CCH Name</title>
+			<command functionName="srvTabsDpCtrl.showRmForDp()" type="callFunction"/>
+		</field>
+		<field controlType="link" name="pct_id" table="survey_pct">
+			<command functionName="srvTabsDpCtrl.showRmForDp()" type="callFunction"/>
+			<title>Total # Splits</title>
+		</field>
+		<!-- 	Added dataType text removed dataType number --> 
+		<field controlType="link" name="completedPct" table="survey_pct" dataType="text" decimals="0" hidden="true">
+			<command functionName="srvTabsDpCtrl.showRmForDp()" type="callFunction"/>
+			<title>% Complete</title>
+		</field>
+		<field controlType="link" name="num_not_completed" table="survey_pct" dataType="text" decimals="0" >
+			<command functionName="srvTabsDpCtrl.showRmForDp()" type="callFunction"/>
+			<title>Not Complete # Splits</title>
+		</field>
+		<field controlType="link" name="num_completed" table="survey_pct" dataType="text" decimals="0" >
+			<command functionName="srvTabsDpCtrl.showRmForDp()" type="callFunction"/>
+			<title>Complete # Splits</title>
+		</field>
+		<field controlType="link" name="num_in_review" table="survey_pct" dataType="text" decimals="0" >
+			<command functionName="srvTabsDpCtrl.showRmForDp()" type="callFunction"/>
+			<title>In Review # Splits</title>
+		</field>
+
+		<field controlType="link" name="pct_not_completed" table="survey_pct" dataType="number" decimals="1" >
+			<command functionName="srvTabsDpCtrl.showRmForDp()" type="callFunction"/>
+			<title>Not Complete %</title>
+		</field>
+		<field controlType="link" name="pct_completed" table="survey_pct" dataType="number" decimals="1" >
+			<command functionName="srvTabsDpCtrl.showRmForDp()" type="callFunction"/>
+			<title>Complete %</title>
+		</field>
+		<field controlType="link" name="pct_in_review" table="survey_pct" dataType="number" decimals="1" >
+			<command functionName="srvTabsDpCtrl.showRmForDp()" type="callFunction"/>
+			<title>In Review %</title>
+		</field>
+	
+		
+		<field name="isBaseYear" dataType="text" hidden="true">
+			<title>Is Base Year</title>
+		</field>
+		<sortField ascending="true" name="dv_id" table="survey_pct"/>
+		<sortField ascending="true" name="dp_id" table="survey_pct"/>
+	</panel>
+	<!-- W4HSP2-44 - changed isService From: (CASE WHEN survey_rm.rm_type IN ('253','254','255','256','257','258','259','260','315','325','335','345','355','575','579','885') AND servrm.survey_rm IS NOT NULL THEN 1 ELSE 0 END) isService
+	To:  rmtype.service_rm_eligible as isService -->
+	<dataSource id="survey_rm_ds">
+
+		<!--Jira W23AU-28 : hide the access of a building in the Space Survey-->
+		<sql dialect="sqlserver">
+
+
+
+
+
+SELECT survey_rm.survey_proj_id,
+       survey_rm.bl_id, survey_rm.fl_id, survey_rm.rm_id, survey_rm.dv_id, survey_rm.dp_id, survey_rm.rm_cat, survey_rm.rm_type, proposed_rm_cat, survey_rm.proposed_rm_type, rm_use, rmtype.description rmtypeDesc,
+       rm_std, survey_rm.status, surveyed_by, date_surveyed, survey_rm.area, survey_rm.cap_em, bl.name blName, 
+       dpIds, ${parameters['replaceAmpersand']},rechargeCenterList, piIds, piNames, my_split_status,countSplits,
+       (SELECT top 1 CASE WHEN wusm_core = 'Y' THEN 1 ELSE 0 END FROM rmpct 
+       WHERE survey_rm.bl_id = rmpct.bl_id AND survey_rm.fl_id = rmpct.fl_id AND survey_rm.rm_id = rmpct.rm_id 
+     AND ((rmpct.date_start IS NULL OR rmpct.date_start &lt;= getdate()) AND (rmpct.date_end IS NULL OR rmpct.date_end &gt;= getdate())) 
+   ORDER BY wusm_core DESC) isCore,
+   rmtype.service_rm_eligible  isService,
+(select service_rm_eligible from rmtype where rmtype.rm_cat = survey_rm.rm_cat and rmtype.rm_type = survey_rm.rm_type) AS service_rm_eligible,
+(CASE WHEN EXISTS (SELECT 1 from survey_benefit_pct ben WHERE 
+ben.serv_rm_id = servrm.serv_rm_id) THEN 1 ELSE 0 END) benefit_room,
+(select TOP 1 recharge_center from rmpct where rmpct.bl_id = survey_rm.bl_id and rmpct.fl_id = survey_rm.fl_id and rmpct.rm_id = survey_rm.rm_id and rmpct.date_end is null) recharge_center,
+CASE WHEN EXISTS (SELECT 1 FROM survey_benefit_pct pct WHERE pct.benefit_bl  = survey_rm.bl_id and pct.benefit_fl = survey_rm.fl_id and pct.benefit_rm = survey_rm.rm_id) THEN 1 ELSE 0 END is_benefit_rm  
+FROM survey_rm 
+LEFT OUTER JOIN survey_serv_rm servrm ON survey_rm.bl_id = servrm.survey_bl and survey_rm.fl_id = servrm.survey_fl AND survey_rm.rm_id = servrm.survey_rm
+			LEFT OUTER JOIN bl ON survey_rm.bl_id=bl.bl_id 
+LEFT JOIN 
+
+(SELECT s.bl_id, s.fl_id, s.rm_id, s.survey_proj_id, count(*) countSplits,
+
+STUFF((SELECT DISTINCT '|' + rtrim(dp_id) FROM  survey_pct t WHERE t.bl_id = s.bl_id AND t.fl_id = s.fl_id AND t.rm_id = s.rm_id 
+          FOR XML PATH ('')), 1, 1, '')  AS dpIds,
+
+STUFF((SELECT DISTINCT '|' + rtrim(dp.name) FROM dp JOIN survey_pct t ON t.dp_id = dp.dp_id 
+		WHERE t.bl_id = s.bl_id AND t.fl_id = s.fl_id AND t.rm_id = s.rm_id 
+          FOR XML PATH ('')), 1, 1, '')  AS dpNames,
+		  
+STUFF((SELECT DISTINCT '|' + rtrim(recharge_center) FROM  survey_pct t WHERE t.bl_id = s.bl_id AND t.fl_id = s.fl_id AND t.rm_id = s.rm_id 
+          FOR XML PATH ('')), 1, 1, '')  AS rechargeCenterList,
+          
+STUFF((SELECT DISTINCT '|' + rtrim(em_id) FROM  survey_pct t WHERE t.bl_id = s.bl_id AND t.fl_id = s.fl_id AND t.rm_id = s.rm_id  
+          FOR XML PATH ('')), 1, 1, '')  AS piIds,          
+STUFF((SELECT DISTINCT '|' + rtrim(em.name_display) FROM em JOIN survey_pct t ON t.em_id = em.em_id 
+		WHERE t.bl_id = s.bl_id AND t.fl_id = s.fl_id AND t.rm_id = s.rm_id 
+          FOR XML PATH ('')), 1, 1, '')  AS piNames,
+(case when (STUFF((SELECT DISTINCT '|' + rtrim(status) FROM  survey_pct t WHERE t.bl_id = s.bl_id AND t.fl_id = s.fl_id AND t.rm_id = s.rm_id and ${parameters['departmentRestriction']}
+          FOR XML PATH ('')), 1, 1, '')) = 'Completed' THEN 'Completed' 
+	 when (STUFF((SELECT DISTINCT '|' + rtrim(status) FROM  survey_pct t WHERE t.bl_id = s.bl_id AND t.fl_id = s.fl_id AND t.rm_id = s.rm_id and ${parameters['departmentRestriction']}
+          FOR XML PATH ('')), 1, 1, '')) = 'Ready for Review' THEN 'Ready for Review'
+	 when (STUFF((SELECT DISTINCT '|' + rtrim(status) FROM  survey_pct t WHERE t.bl_id = s.bl_id AND t.fl_id = s.fl_id AND t.rm_id = s.rm_id and ${parameters['departmentRestriction']}
+          FOR XML PATH ('')), 1, 1, '')) = 'Accepted' THEN 'Accepted'
+		  ELSE 'Incomplete' END) as my_split_status	  
+
+FROM survey_pct s 
+GROUP BY s.bl_id, s.fl_id, s.rm_id, survey_proj_id) s 
+ON survey_rm.bl_id = s.bl_id AND survey_rm.fl_id = s.fl_id AND survey_rm.rm_id = s.rm_id AND survey_rm.survey_proj_id = s.survey_proj_id 
+LEFT JOIN rmtype on rmtype.rm_cat = survey_rm.rm_cat and rmtype.rm_type = survey_rm.rm_type 
+WHERE EXISTS (SELECT 1 FROM survey_pct WHERE survey_pct.survey_proj_id = survey_rm.survey_proj_id and survey_pct.bl_id = survey_rm.bl_id and survey_pct.fl_id = survey_rm.fl_id and survey_pct.rm_id = survey_rm.rm_id and EXISTS (SELECT 1 FROM em_dp e WHERE ${parameters['departmentRestriction']} AND ${parameters['activeBlClasue']} and e.em_id = '${user.employee.id}' and ((e.dv_id = survey_pct.dv_id and e.dp_id = survey_pct.dp_id) or (e.dp_id is null and e.dv_id = survey_pct.dv_id))))
+
+
+    	</sql>
+
+		<table name="survey_rm" role="main"/>
+		<field table="survey_rm" name="survey_proj_id" />
+		<field table="survey_rm" name="bl_id"/>
+		<field table="bl" name="name"/>
+		<field table="survey_rm" name="fl_id"/>
+		<field table="survey_rm" name="rm_id"/>
+		<field table="survey_rm" name="dv_id"/>
+		<field table="survey_rm" name="dp_id"/>
+		<field table="survey_rm" name="rm_cat"/>
+		<field table="survey_rm" name="rm_type"/>
+		<field table="survey_rm" name="proposed_rm_cat"/>
+		<field table="survey_rm" name="proposed_rm_type"/>
+		<field table="survey_rm" name="rm_use"/>
+		<field table="survey_rm" name="rm_std"/>
+		<field table="survey_rm" name="status"/>
+		<field table="survey_rm" name="surveyed_by"/>
+		<field table="survey_rm" name="date_surveyed"/>
+		<field table="survey_rm" name="area"/>
+		<field name="blName" dataType="text"/>
+		<field name="piIds" dataType="text"/>
+		<field name="dpIds" dataType="text"/>
+		<field name="dpNames" dataType="text"/>
+		<field name="piNames" dataType="text"/>
+		<field name="isService" dataType="number" decimals="0"/>
+		<field name="isCore" dataType="number" decimals="0"/>
+		<field name="countSplits" dataType="text" decimals="0"/>
+		<field table="survey_rm" name="service_rm_eligible" dataType="text"/>
+		<field table="survey_rm" name="benefit_room" dataType="text"/>
+		<field table="survey_rm" name="recharge_center" dataType="text"/>
+		<field name="rechargeCenterList" dataType="text"/>
+		<field table="survey_rm" name="rmtypeDesc" dataType="text"/>
+		<field table="survey_rm" name="is_benefit_rm" dataType="text"/>
+		<field table="survey_rm" name="my_split_status" dataType="text"/>
+    	<parameter dataType="verbatim" name="replaceAmpersand" value="dpNames"/>
+		<parameter dataType="verbatim" name="departmentRestriction" value="1=1"/>
+		<parameter dataType="verbatim" name="activeBlClasue" value="1=1"/>
+	</dataSource>
+	<panel dataSource="survey_rm_ds" id="survey_rm_grid" layoutRegion="rmSelectRegion" multipleSelectionEnabled="true" showOnLoad="false" type="grid">
+		<title translatable="true">My Room List</title>
+		<action id="bulkFunction" imageName="/schema/wu-hexsurvey/icons/function.png">
+			<title>Bulk Functionalize</title>
+		</action>
+		<action id="completeSelected" imageName="/schema/wu-hexsurvey/icons/ok.png">
+			<title>Mark Completed</title>
+		</action>
+		<action id="submit" imageName="/schema/wu-hexsurvey/icons/submit.png">
+			<title>Submit</title>
+		</action>
+		<action id="accept" imageName="/schema/wu-hexsurvey/icons/window.png" hidden="true">
+			<title>Accept</title>
+		</action>
+		<action id="refreshGrid" imageName="/schema/wu-hexsurvey/icons/refresh.png">
+			<title>Refresh</title>
+			<command type="showPanel" panelName="survey_rm_grid"/>
+		</action>
+		<action id="exportXls" imageName="/schema/ab-core/graphics/icons/page_excel.png">
+			<title>XLS</title>
+			<command outputType="xls" panelId="survey_rm_grid" type="exportPanel" recordLimit="0"/>
+		</action>
+		<action id="toolsMenu" imageName="/schema/ab-core/graphics/icons/view/gear.png" type="menu">
+			<action id="selectFieldsLocation">
+				<title>Select Fields</title>
+				<command panelId="survey_rm_grid" type="selectFields"/>
+			</action>
+		</action>
+		
+		<indexField table="survey_rm" name="rm_id"/>
+		<field table="survey_rm" name="status" controlType="link">
+			<command functionName="srvTabsDpCtrl.gotoDetailsTab()" type="callFunction"/>
+		</field>
+		<field table="survey_rm" name="my_split_status" controlType="link">
+			<title>My Split Status - BY</title>
+			<command functionName="srvTabsDpCtrl.gotoDetailsTab()" type="callFunction"/>
+		</field>
+		<field table="survey_rm" name="bl_id" controlType="link">
+			<command functionName="srvTabsDpCtrl.gotoDetailsTab()" type="callFunction"/>
+		</field>
+		<field table="survey_rm" name="rm_id" controlType="link">
+			<command functionName="srvTabsDpCtrl.gotoDetailsTab()" type="callFunction"/>
+		</field>
+		<field table="survey_rm" name="rm_type" controlType="link">
+			<title>Room Type</title>
+			<command functionName="srvTabsDpCtrl.gotoDetailsTab()" type="callFunction"/>
+		</field>
+		<field id="service_room_image" controlType="image" imageName="/schema/wu-hexsurvey/blank.png" enabled="${record['survey_rm.service_rm_eligible'] === '1'}">
+			<title translatable="true">Service Room</title>
+		</field>
+		<field id="benefit_room_image" controlType="image" imageName="/schema/wu-hexsurvey/blank.png" enabled="${record['survey_rm.is_benefit_rm'] === '1'}">
+			<title translatable="true">Benefiting Room</title>
+		</field>
+		<field name="rmtypeDesc" dataType="text">
+			<title>Room Type Description</title>
+			<command functionName="srvTabsDpCtrl.gotoDetailsTab()" type="callFunction"/>
+		</field>
+		<field name="piNames" dataType="text">
+			<title>Responsible Party Names</title>
+			<command functionName="srvTabsDpCtrl.gotoDetailsTab()" type="callFunction"/>
+		</field>
+		<field name="dpIds" controlType="link" dataType="text">
+			<title>CCH Rollup</title>
+			<command functionName="srvTabsDpCtrl.gotoDetailsTab()" type="callFunction"/>
+		</field>
+		<field name="dpNames" controlType="link" dataType="text">
+			<title>CCH Rollup Name</title>
+			<command functionName="srvTabsDpCtrl.gotoDetailsTab()" type="callFunction"/>
+		</field>
+		<field name="rechargeCenterList" controlType="link" dataType="text">
+			<title>Recharge Center in Room</title>
+			<command functionName="srvTabsDpCtrl.gotoDetailsTab()" type="callFunction"/>
+		</field>
+		<field name="blName" controlType="link" dataType="text">
+			<title translatable="true">Building Name</title>
+			<command functionName="srvTabsDpCtrl.gotoDetailsTab()" type="callFunction"/>
+		</field>
+		<field name="countSplits" dataType="text" decimals="0">
+			<title># of Splits</title>
+		</field>	
+		<field id="core_image" controlType="image" imageName="/schema/wu-hexsurvey/icons/core.png" enabled="${record['survey_rm.isCore'] === '1'}" >
+			<title translatable="true">Core Room</title>
+		</field>
+		<field controlType="image" id="fdShowDrawing" imageName="/schema/wu-hexsurvey/icons/fpicon.gif" >
+			<title translatable="true">Floor Plan</title>
+			<command functionName="showFloorPlans('survey_rm_grid')" type="callFunction"/>
+		</field>
+		<field table="survey_rm" name="fl_id" controlType="link">
+			<command functionName="srvTabsDpCtrl.gotoDetailsTab()" type="callFunction"/>
+		</field>
+		<field name="isCore" hidden="true" dataType="number" decimals="0">
+			<title>Is Core</title>
+		</field> 
+		<field name="isService" hidden="true" dataType="number" decimals="0">
+			<title>Is Service Eligible</title>
+		</field>
+		<field name="is_benefit_rm" hidden="true" dataType="number" decimals="0">
+			<title>Is Benefit</title>
+		</field>
+		<field name="benefit_room" hidden="true" dataType="number" decimals="0">
+			<title>Is Active Service</title>
+		</field>
+
+		<field table="survey_rm" name="survey_proj_id" controlType="link" hidden="true"/>
+		<sortField ascending="true" name="survey_proj_id" table="survey_rm"/>
+		<sortField ascending="true" name="bl_id" table="survey_rm"/>
+		<sortField ascending="true" name="fl_id" table="survey_rm"/>
+		<sortField ascending="true" name="rm_id" table="survey_rm"/>
+	</panel>
+
+	<dataSource id="sum100Ds">
+		<sql dialect="sqlserver">
+			select case when sm = 100 then 100 else 0 end survey_pct_id from (
+		SELECT bl_id, fl_id, rm_id, survey_proj_id, sum(pct_space) sm from survey_pct  
+		where ${parameters['rest']} AND survey_state != 'D'
+		group by bl_id, fl_id, rm_id, survey_proj_id) survey_pct 
+    	</sql>
+
+		<table name="survey_pct" role="main"/>
+		<field name="survey_pct_id" />
+		<parameter name="rest" dataType="verbatim" value="1=1"/>
+	</dataSource>
+	
+	<dataSource id="rmpctDs">
+		<table name="rmpct" role="main"/>
+		<field table="rmpct" name="rmpct_id"/>
+		<field table="rmpct" name="bl_id"/>
+		<field table="rmpct" name="fl_id"/>
+		<field table="rmpct" name="rm_id"/>
+		<field table="rmpct" name="date_start"/>
+		<field table="rmpct" name="date_end"/>
+	</dataSource>
+	
+	<dataSource id="surveyRmDs">
+		<table name="survey_rm" role="main"/>
+		<field table="survey_rm" name="survey_proj_id"/>
+		<field table="survey_rm" name="bl_id"/>
+		<field table="survey_rm" name="fl_id"/>
+		<field table="survey_rm" name="rm_id"/>
+		<field table="survey_rm" name="status"/>
+	</dataSource>
+	<!-- W4HSP2-57 - added dv_id and dp_id for checking access level -->
+	<dataSource id="surveyPctDs">
+		<table name="survey_pct" role="main"/>
+		<field table="survey_pct" name="survey_pct_id"/>
+		<field table="survey_pct" name="status"/>
+		<field table="survey_pct" name="state"/>
+		<field table="survey_pct" name="pct_id"/>
+		<field table="survey_pct" name="dv_id"/>
+		<field table="survey_pct" name="dp_id"/>
+	</dataSource>
+	
+	<dataSource id="sumFC100Ds">
+		<sql dialect="sqlserver">
+			select a.bl_id, a.fl_id, a.rm_id, a.survey_proj_id,a.survey_pct_id, a.dv_id, a.dp_id,sum(ISNULL(b.pct_space,0)) as total_space, count(1) as num_fc, sum(ISNULL(b.saved,0))  as saved_status 
+			from survey_pct a
+			left outer join survey_rmuse b on a.bl_id = b.bl_id and a.fl_id = a.fl_id and a.rm_id = b.rm_id and a.survey_pct_id = b.survey_pct_id
+			group by a.bl_id, a.fl_id, a.rm_id, a.survey_proj_id,a.survey_pct_id,a.dv_id, a.dp_id
+    	</sql>
+		<table name="survey_pct" role="main"/>
+		<field name="bl_id" dataType="text"/>
+		<field name="fl_id" dataType="text"/>
+		<field name="rm_id" dataType="text"/>
+		<field name="survey_proj_id" dataType="text"/>
+		<field name="survey_pct_id" dataType="text"/>
+		<field name="dv_id" dataType="text"/>
+		<field name="dp_id" dataType="text"/>
+		<field name="total_space" dataType="number" decimals="0"/>
+		<field name="num_fc" dataType="number" decimals="0"/>
+		<field name="saved_status" dataType="number" decimals="0"/>
+	</dataSource>
+</view>

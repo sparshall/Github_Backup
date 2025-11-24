@@ -1,0 +1,2130 @@
+{
+  "meta": {
+    "TotalRecords": 166,
+    "TotalPages": 2,
+    "RecordsPerPage": 100,
+    "PageNumber": 1,
+    "ActualRecordsThisRequest": 0
+  },
+  "links": {
+    "prev": null,
+    "next": "https://test.wuapi.wustl.edu/v1/financial/journals?Acct_date_from=2020-05-19&Acct_date_through=2020-05-20&entry_date=2020-05-28T15:35:20.695Z&page=2"
+  },
+  "journals": [
+    {
+      "Journal_id": "JR00001134",
+      "JournalEntry_id": "ACCOUNTING_JOURNAL-6-1424",
+      "JournalEntry": "JR00001134 - CP00001 Washington University in St Louis - 05/20/2020 - INT256 EPIC Journals | 2020-05-21 | 7:37:47 A.M. MST",
+      "JournalSequenceNumber": null,
+      "Status": "Posted",
+      "AccountingDate": "2020-05-20",
+      "TransactionDate": null,
+      "OperationalTransaction_id": null,
+      "OperationalTransactionType": null,
+      "OperationalTransaction": null,
+      "CreationDate": "2020-05-21T07:39:02.481-07:00",
+      "LastUpdatedDate": "2020-05-21T07:40:35.778-07:00",
+      "Company_id": "CP00001",
+      "Company": "CP00001 Washington University in St Louis",
+      "CurrencyType": "USD",
+      "LedgerReference_id": "CP00001_Actuals",
+      "LedgerReference": "CP00001 Washington University in St Louis : Actuals",
+      "BookCode_id": null,
+      "BookCode": null,
+      "JournalSource_id": "EPIC",
+      "JournalSource": "EPIC",
+      "BalancingWorktag": {
+        "Worktag_id": null,
+        "WorktagType": null,
+        "Worktag": null
+      },
+      "RecordQuantity": false,
+      "TotalLedgerDebits": 2529801.78,
+      "TotalLedgerCredits": 2529801.78,
+      "Memo": "INT256 EPIC Journals | 2020-05-21 | 7:37:47 A.M. MST",
+      "ExternalReference_id": null,
+      "LedgerPeriod": "May-FY 2020 Actuals (CP00001 Washington University in St Louis)",
+      "OriginatedBy": {
+        "Name": "ISU_INT256"
+      },
+      "ApprovedBy": [
+        
+      ],
+      "CancelReversedByJournalEntry": "JR00001135 - CP00001 Washington University in St Louis - 05/20/2020 - INT256 EPIC Journals | 2020-05-21 | 7:37:47 A.M. MST (Reversal)",
+      "JournalEntryLineData": [
+        {
+          "JournalLineNumber": "1287",
+          "ExcludeFromSpendReport": false,
+          "LineCompany": "CP00001 Washington University in St Louis",
+          "LineCompanyReference": [
+            {
+              "Id": "CP00001",
+              "IdType": "Organization_Reference_ID"
+            },
+            {
+              "Id": "CP00001",
+              "IdType": "Company_Reference_ID"
+            }
+          ],
+          "BudgetDate": "2020-05-20",
+          "AmountDebit": 130,
+          "AmountCredit": 0,
+          "CurrencyType": "USD",
+          "CurrencyRate": 1,
+          "LedgerAmountDebit": 130,
+          "LedgerAmountCredit": 0,
+          "Quantity": null,
+          "UnitOfMeasure": null,
+          "Quantity2": null,
+          "UnitOfMeasure2": null,
+          "Memo": null,
+          "ExternalReference_id": null,
+          "LedgerAccount": "45100:Patient Services Income - Gross Charges",
+          "LedgerAccount_id": "45100",
+          "LedgerAccountParent_id": "WashU",
+          "LedgerAccountParentType": "Account_Set_ID",
+          "Worktags": [
+            {
+              "Worktag": "CC0000350 Ophthalmology and Visual Sciences - Clinical - Optom Adults",
+              "Worktag_id": "CC0000350",
+              "WorktagType": "Cost_Center_Reference_ID"
+            },
+            {
+              "Worktag": "RG90179 CAM So Co Suite 2500",
+              "Worktag_id": "RG90179",
+              "WorktagType": "Region_Reference_ID"
+            },
+            {
+              "Worktag": "RC90210 Gross Charges - Ancillary - Off Campus",
+              "Worktag_id": "RC90210",
+              "WorktagType": "Revenue_Category_ID"
+            },
+            {
+              "Worktag": "PG00030 Medicare",
+              "Worktag_id": "PG00030",
+              "WorktagType": "Program_ID"
+            },
+            {
+              "Worktag": "FN00016 Direct Clinical with Units Generated",
+              "Worktag_id": "FN00016",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "AS0369850 Doorman, Kate Darlae",
+              "Worktag_id": "AS0369850",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "FD003 WUSM Accrual Fund",
+              "Worktag_id": "FD003",
+              "WorktagType": "Fund_ID"
+            },
+            {
+              "Worktag": "BU00162 Department of Ophthalmology Reserves",
+              "Worktag_id": "BU00162",
+              "WorktagType": "Business_Unit_ID"
+            }
+          ]
+        },
+        {
+          "JournalLineNumber": "1286",
+          "ExcludeFromSpendReport": false,
+          "LineCompany": "CP00001 Washington University in St Louis",
+          "LineCompanyReference": [
+            {
+              "Id": "CP00001",
+              "IdType": "Organization_Reference_ID"
+            },
+            {
+              "Id": "CP00001",
+              "IdType": "Company_Reference_ID"
+            }
+          ],
+          "BudgetDate": "2020-05-20",
+          "AmountDebit": 130,
+          "AmountCredit": 0,
+          "CurrencyType": "USD",
+          "CurrencyRate": 1,
+          "LedgerAmountDebit": 130,
+          "LedgerAmountCredit": 0,
+          "Quantity": null,
+          "UnitOfMeasure": null,
+          "Quantity2": null,
+          "UnitOfMeasure2": null,
+          "Memo": null,
+          "ExternalReference_id": null,
+          "LedgerAccount": "45100:Patient Services Income - Gross Charges",
+          "LedgerAccount_id": "45100",
+          "LedgerAccountParent_id": "WashU",
+          "LedgerAccountParentType": "Account_Set_ID",
+          "Worktags": [
+            {
+              "Worktag": "RG80081 Center for Outpatient Health Suite 600",
+              "Worktag_id": "RG80081",
+              "WorktagType": "Region_Reference_ID"
+            },
+            {
+              "Worktag": "AS0391617 Brentwood, Mark R",
+              "Worktag_id": "AS0391617",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "CC0000737 Ophthalmology and Visual Sciences - Clinical - Comprehensive",
+              "Worktag_id": "CC0000737",
+              "WorktagType": "Cost_Center_Reference_ID"
+            },
+            {
+              "Worktag": "PG00026 Managed Care",
+              "Worktag_id": "PG00026",
+              "WorktagType": "Program_ID"
+            },
+            {
+              "Worktag": "FN00016 Direct Clinical with Units Generated",
+              "Worktag_id": "FN00016",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "FD003 WUSM Accrual Fund",
+              "Worktag_id": "FD003",
+              "WorktagType": "Fund_ID"
+            },
+            {
+              "Worktag": "RC80210 Gross Charges - Ancillary - On Campus",
+              "Worktag_id": "RC80210",
+              "WorktagType": "Revenue_Category_ID"
+            },
+            {
+              "Worktag": "BU00162 Department of Ophthalmology Reserves",
+              "Worktag_id": "BU00162",
+              "WorktagType": "Business_Unit_ID"
+            }
+          ]
+        },
+        {
+          "JournalLineNumber": "1285",
+          "ExcludeFromSpendReport": false,
+          "LineCompany": "CP00001 Washington University in St Louis",
+          "LineCompanyReference": [
+            {
+              "Id": "CP00001",
+              "IdType": "Organization_Reference_ID"
+            },
+            {
+              "Id": "CP00001",
+              "IdType": "Company_Reference_ID"
+            }
+          ],
+          "BudgetDate": "2020-05-20",
+          "AmountDebit": 129,
+          "AmountCredit": 0,
+          "CurrencyType": "USD",
+          "CurrencyRate": 1,
+          "LedgerAmountDebit": 129,
+          "LedgerAmountCredit": 0,
+          "Quantity": null,
+          "UnitOfMeasure": null,
+          "Quantity2": null,
+          "UnitOfMeasure2": null,
+          "Memo": null,
+          "ExternalReference_id": null,
+          "LedgerAccount": "45100:Patient Services Income - Gross Charges",
+          "LedgerAccount_id": "45100",
+          "LedgerAccountParent_id": "WashU",
+          "LedgerAccountParentType": "Account_Set_ID",
+          "Worktags": [
+            {
+              "Worktag": "PG00021 Commercial",
+              "Worktag_id": "PG00021",
+              "WorktagType": "Program_ID"
+            },
+            {
+              "Worktag": "BU00109 Department of Medicine Reserves",
+              "Worktag_id": "BU00109",
+              "WorktagType": "Business_Unit_ID"
+            },
+            {
+              "Worktag": "RG80026 Barnes Jewish Hospital Inpatient",
+              "Worktag_id": "RG80026",
+              "WorktagType": "Region_Reference_ID"
+            },
+            {
+              "Worktag": "CC0003703 DOM - Cardiology - Clinical - Cardiology Consultants",
+              "Worktag_id": "CC0003703",
+              "WorktagType": "Cost_Center_Reference_ID"
+            },
+            {
+              "Worktag": "FN00016 Direct Clinical with Units Generated",
+              "Worktag_id": "FN00016",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "FD003 WUSM Accrual Fund",
+              "Worktag_id": "FD003",
+              "WorktagType": "Fund_ID"
+            },
+            {
+              "Worktag": "RC80210 Gross Charges - Ancillary - On Campus",
+              "Worktag_id": "RC80210",
+              "WorktagType": "Revenue_Category_ID"
+            },
+            {
+              "Worktag": "AS0009845 Kovincski, Sandorov J",
+              "Worktag_id": "AS0009845",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            }
+          ]
+        },
+        {
+          "JournalLineNumber": "1284",
+          "ExcludeFromSpendReport": false,
+          "LineCompany": "CP00001 Washington University in St Louis",
+          "LineCompanyReference": [
+            {
+              "Id": "CP00001",
+              "IdType": "Organization_Reference_ID"
+            },
+            {
+              "Id": "CP00001",
+              "IdType": "Company_Reference_ID"
+            }
+          ],
+          "BudgetDate": "2020-05-20",
+          "AmountDebit": 128,
+          "AmountCredit": 0,
+          "CurrencyType": "USD",
+          "CurrencyRate": 1,
+          "LedgerAmountDebit": 128,
+          "LedgerAmountCredit": 0,
+          "Quantity": null,
+          "UnitOfMeasure": null,
+          "Quantity2": null,
+          "UnitOfMeasure2": null,
+          "Memo": null,
+          "ExternalReference_id": null,
+          "LedgerAccount": "45100:Patient Services Income - Gross Charges",
+          "LedgerAccount_id": "45100",
+          "LedgerAccountParent_id": "WashU",
+          "LedgerAccountParentType": "Account_Set_ID",
+          "Worktags": [
+            {
+              "Worktag": "AS0025077 Fry, Philip J",
+              "Worktag_id": "AS0025077",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "BU00109 Department of Medicine Reserves",
+              "Worktag_id": "BU00109",
+              "WorktagType": "Business_Unit_ID"
+            },
+            {
+              "Worktag": "RC80810 Gross Charges - Visits - On Campus",
+              "Worktag_id": "RC80810",
+              "WorktagType": "Revenue_Category_ID"
+            },
+            {
+              "Worktag": "RG80026 Barnes Jewish Hospital Inpatient",
+              "Worktag_id": "RG80026",
+              "WorktagType": "Region_Reference_ID"
+            },
+            {
+              "Worktag": "PG00030 Medicare",
+              "Worktag_id": "PG00030",
+              "WorktagType": "Program_ID"
+            },
+            {
+              "Worktag": "CC0003703 DOM - Cardiology - Clinical - Cardiology Consultants",
+              "Worktag_id": "CC0003703",
+              "WorktagType": "Cost_Center_Reference_ID"
+            },
+            {
+              "Worktag": "FN00016 Direct Clinical with Units Generated",
+              "Worktag_id": "FN00016",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "FD003 WUSM Accrual Fund",
+              "Worktag_id": "FD003",
+              "WorktagType": "Fund_ID"
+            }
+          ]
+        },
+        {
+          "JournalLineNumber": "1283",
+          "ExcludeFromSpendReport": false,
+          "LineCompany": "CP00001 Washington University in St Louis",
+          "LineCompanyReference": [
+            {
+              "Id": "CP00001",
+              "IdType": "Organization_Reference_ID"
+            },
+            {
+              "Id": "CP00001",
+              "IdType": "Company_Reference_ID"
+            }
+          ],
+          "BudgetDate": "2020-05-20",
+          "AmountDebit": 125,
+          "AmountCredit": 0,
+          "CurrencyType": "USD",
+          "CurrencyRate": 1,
+          "LedgerAmountDebit": 125,
+          "LedgerAmountCredit": 0,
+          "Quantity": null,
+          "UnitOfMeasure": null,
+          "Quantity2": null,
+          "UnitOfMeasure2": null,
+          "Memo": null,
+          "ExternalReference_id": null,
+          "LedgerAccount": "45100:Patient Services Income - Gross Charges",
+          "LedgerAccount_id": "45100",
+          "LedgerAccountParent_id": "WashU",
+          "LedgerAccountParentType": "Account_Set_ID",
+          "Worktags": [
+            {
+              "Worktag": "AS0329169 Burner, Dro G",
+              "Worktag_id": "AS0329169",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "BU00262 Department of Emergency Medicine BJH Reserve",
+              "Worktag_id": "BU00262",
+              "WorktagType": "Business_Unit_ID"
+            },
+            {
+              "Worktag": "RC80810 Gross Charges - Visits - On Campus",
+              "Worktag_id": "RC80810",
+              "WorktagType": "Revenue_Category_ID"
+            },
+            {
+              "Worktag": "RG80026 Barnes Jewish Hospital Inpatient",
+              "Worktag_id": "RG80026",
+              "WorktagType": "Region_Reference_ID"
+            },
+            {
+              "Worktag": "CC0001287 Emergency Medicine - Barnes Jewish Hospital - Main/Division - Boarder",
+              "Worktag_id": "CC0001287",
+              "WorktagType": "Cost_Center_Reference_ID"
+            },
+            {
+              "Worktag": "PG00026 Managed Care",
+              "Worktag_id": "PG00026",
+              "WorktagType": "Program_ID"
+            },
+            {
+              "Worktag": "FN00016 Direct Clinical with Units Generated",
+              "Worktag_id": "FN00016",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "FD003 WUSM Accrual Fund",
+              "Worktag_id": "FD003",
+              "WorktagType": "Fund_ID"
+            }
+          ]
+        },
+        {
+          "JournalLineNumber": "1282",
+          "ExcludeFromSpendReport": false,
+          "LineCompany": "CP00001 Washington University in St Louis",
+          "LineCompanyReference": [
+            {
+              "Id": "CP00001",
+              "IdType": "Organization_Reference_ID"
+            },
+            {
+              "Id": "CP00001",
+              "IdType": "Company_Reference_ID"
+            }
+          ],
+          "BudgetDate": "2020-05-20",
+          "AmountDebit": 125,
+          "AmountCredit": 0,
+          "CurrencyType": "USD",
+          "CurrencyRate": 1,
+          "LedgerAmountDebit": 125,
+          "LedgerAmountCredit": 0,
+          "Quantity": null,
+          "UnitOfMeasure": null,
+          "Quantity2": null,
+          "UnitOfMeasure2": null,
+          "Memo": null,
+          "ExternalReference_id": null,
+          "LedgerAccount": "45100:Patient Services Income - Gross Charges",
+          "LedgerAccount_id": "45100",
+          "LedgerAccountParent_id": "WashU",
+          "LedgerAccountParentType": "Account_Set_ID",
+          "Worktags": [
+            {
+              "Worktag": "RC80810 Gross Charges - Visits - On Campus",
+              "Worktag_id": "RC80810",
+              "WorktagType": "Revenue_Category_ID"
+            },
+            {
+              "Worktag": "CC0001058 Surgery - Pediatrics - Clinical",
+              "Worktag_id": "CC0001058",
+              "WorktagType": "Cost_Center_Reference_ID"
+            },
+            {
+              "Worktag": "AS0321243 Seger, Jen H",
+              "Worktag_id": "AS0321243",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "BU00271 Department of Surgery Pediatric Surgery Reserve",
+              "Worktag_id": "BU00271",
+              "WorktagType": "Business_Unit_ID"
+            },
+            {
+              "Worktag": "RG80228 St. Louis Children's Hospital - Inpatient",
+              "Worktag_id": "RG80228",
+              "WorktagType": "Region_Reference_ID"
+            },
+            {
+              "Worktag": "PG00026 Managed Care",
+              "Worktag_id": "PG00026",
+              "WorktagType": "Program_ID"
+            },
+            {
+              "Worktag": "FN00016 Direct Clinical with Units Generated",
+              "Worktag_id": "FN00016",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "FD003 WUSM Accrual Fund",
+              "Worktag_id": "FD003",
+              "WorktagType": "Fund_ID"
+            }
+          ]
+        },
+        {
+          "JournalLineNumber": "1281",
+          "ExcludeFromSpendReport": false,
+          "LineCompany": "CP00001 Washington University in St Louis",
+          "LineCompanyReference": [
+            {
+              "Id": "CP00001",
+              "IdType": "Organization_Reference_ID"
+            },
+            {
+              "Id": "CP00001",
+              "IdType": "Company_Reference_ID"
+            }
+          ],
+          "BudgetDate": "2020-05-20",
+          "AmountDebit": 125,
+          "AmountCredit": 0,
+          "CurrencyType": "USD",
+          "CurrencyRate": 1,
+          "LedgerAmountDebit": 125,
+          "LedgerAmountCredit": 0,
+          "Quantity": null,
+          "UnitOfMeasure": null,
+          "Quantity2": null,
+          "UnitOfMeasure2": null,
+          "Memo": null,
+          "ExternalReference_id": null,
+          "LedgerAccount": "45100:Patient Services Income - Gross Charges",
+          "LedgerAccount_id": "45100",
+          "LedgerAccountParent_id": "WashU",
+          "LedgerAccountParentType": "Account_Set_ID",
+          "Worktags": [
+            {
+              "Worktag": "RC80810 Gross Charges - Visits - On Campus",
+              "Worktag_id": "RC80810",
+              "WorktagType": "Revenue_Category_ID"
+            },
+            {
+              "Worktag": "RG80026 Barnes Jewish Hospital Inpatient",
+              "Worktag_id": "RG80026",
+              "WorktagType": "Region_Reference_ID"
+            },
+            {
+              "Worktag": "PG00029 Medicaid",
+              "Worktag_id": "PG00029",
+              "WorktagType": "Program_ID"
+            },
+            {
+              "Worktag": "AS0381221 Stewart, Melvin J",
+              "Worktag_id": "AS0381221",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "CC0001527 Surgery - Acute Critical Care  - Clinical - Faculty Clinical",
+              "Worktag_id": "CC0001527",
+              "WorktagType": "Cost_Center_Reference_ID"
+            },
+            {
+              "Worktag": "BU00276 Department of Surgery Acute Critical Care  Surgery Reserve",
+              "Worktag_id": "BU00276",
+              "WorktagType": "Business_Unit_ID"
+            },
+            {
+              "Worktag": "FN00016 Direct Clinical with Units Generated",
+              "Worktag_id": "FN00016",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "FD003 WUSM Accrual Fund",
+              "Worktag_id": "FD003",
+              "WorktagType": "Fund_ID"
+            }
+          ]
+        },
+        {
+          "JournalLineNumber": "1280",
+          "ExcludeFromSpendReport": false,
+          "LineCompany": "CP00001 Washington University in St Louis",
+          "LineCompanyReference": [
+            {
+              "Id": "CP00001",
+              "IdType": "Organization_Reference_ID"
+            },
+            {
+              "Id": "CP00001",
+              "IdType": "Company_Reference_ID"
+            }
+          ],
+          "BudgetDate": "2020-05-20",
+          "AmountDebit": 125,
+          "AmountCredit": 0,
+          "CurrencyType": "USD",
+          "CurrencyRate": 1,
+          "LedgerAmountDebit": 125,
+          "LedgerAmountCredit": 0,
+          "Quantity": null,
+          "UnitOfMeasure": null,
+          "Quantity2": null,
+          "UnitOfMeasure2": null,
+          "Memo": null,
+          "ExternalReference_id": null,
+          "LedgerAccount": "45100:Patient Services Income - Gross Charges",
+          "LedgerAccount_id": "45100",
+          "LedgerAccountParent_id": "WashU",
+          "LedgerAccountParentType": "Account_Set_ID",
+          "Worktags": [
+            {
+              "Worktag": "RC80810 Gross Charges - Visits - On Campus",
+              "Worktag_id": "RC80810",
+              "WorktagType": "Revenue_Category_ID"
+            },
+            {
+              "Worktag": "RG80026 Barnes Jewish Hospital Inpatient",
+              "Worktag_id": "RG80026",
+              "WorktagType": "Region_Reference_ID"
+            },
+            {
+              "Worktag": "PG00029 Medicaid",
+              "Worktag_id": "PG00029",
+              "WorktagType": "Program_ID"
+            },
+            {
+              "Worktag": "CC0001527 Surgery - Acute Critical Care  - Clinical - Faculty Clinical",
+              "Worktag_id": "CC0001527",
+              "WorktagType": "Cost_Center_Reference_ID"
+            },
+            {
+              "Worktag": "BU00276 Department of Surgery Acute Critical Care  Surgery Reserve",
+              "Worktag_id": "BU00276",
+              "WorktagType": "Business_Unit_ID"
+            },
+            {
+              "Worktag": "FN00016 Direct Clinical with Units Generated",
+              "Worktag_id": "FN00016",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "FD003 WUSM Accrual Fund",
+              "Worktag_id": "FD003",
+              "WorktagType": "Fund_ID"
+            },
+            {
+              "Worktag": "AS0367744 Snyder, Andrew S",
+              "Worktag_id": "AS0367744",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            }
+          ]
+        },
+        {
+          "JournalLineNumber": "1279",
+          "ExcludeFromSpendReport": false,
+          "LineCompany": "CP00001 Washington University in St Louis",
+          "LineCompanyReference": [
+            {
+              "Id": "CP00001",
+              "IdType": "Organization_Reference_ID"
+            },
+            {
+              "Id": "CP00001",
+              "IdType": "Company_Reference_ID"
+            }
+          ],
+          "BudgetDate": "2020-05-20",
+          "AmountDebit": 125,
+          "AmountCredit": 0,
+          "CurrencyType": "USD",
+          "CurrencyRate": 1,
+          "LedgerAmountDebit": 125,
+          "LedgerAmountCredit": 0,
+          "Quantity": null,
+          "UnitOfMeasure": null,
+          "Quantity2": null,
+          "UnitOfMeasure2": null,
+          "Memo": null,
+          "ExternalReference_id": null,
+          "LedgerAccount": "45100:Patient Services Income - Gross Charges",
+          "LedgerAccount_id": "45100",
+          "LedgerAccountParent_id": "WashU",
+          "LedgerAccountParentType": "Account_Set_ID",
+          "Worktags": [
+            {
+              "Worktag": "PG00036 Self-Pay",
+              "Worktag_id": "PG00036",
+              "WorktagType": "Program_ID"
+            },
+            {
+              "Worktag": "RG90240 Christian Hospital - Inpatient",
+              "Worktag_id": "RG90240",
+              "WorktagType": "Region_Reference_ID"
+            },
+            {
+              "Worktag": "CC0001527 Surgery - Acute Critical Care  - Clinical - Faculty Clinical",
+              "Worktag_id": "CC0001527",
+              "WorktagType": "Cost_Center_Reference_ID"
+            },
+            {
+              "Worktag": "AS0022452 Freeman, Riley P.",
+              "Worktag_id": "AS0022452",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "BU00276 Department of Surgery Acute Critical Care  Surgery Reserve",
+              "Worktag_id": "BU00276",
+              "WorktagType": "Business_Unit_ID"
+            },
+            {
+              "Worktag": "FN00016 Direct Clinical with Units Generated",
+              "Worktag_id": "FN00016",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "FD003 WUSM Accrual Fund",
+              "Worktag_id": "FD003",
+              "WorktagType": "Fund_ID"
+            },
+            {
+              "Worktag": "RC90810 Gross Charges - Visits - Off Campus",
+              "Worktag_id": "RC90810",
+              "WorktagType": "Revenue_Category_ID"
+            }
+          ]
+        },
+        {
+          "JournalLineNumber": "1278",
+          "ExcludeFromSpendReport": false,
+          "LineCompany": "CP00001 Washington University in St Louis",
+          "LineCompanyReference": [
+            {
+              "Id": "CP00001",
+              "IdType": "Organization_Reference_ID"
+            },
+            {
+              "Id": "CP00001",
+              "IdType": "Company_Reference_ID"
+            }
+          ],
+          "BudgetDate": "2020-05-20",
+          "AmountDebit": 125,
+          "AmountCredit": 0,
+          "CurrencyType": "USD",
+          "CurrencyRate": 1,
+          "LedgerAmountDebit": 125,
+          "LedgerAmountCredit": 0,
+          "Quantity": null,
+          "UnitOfMeasure": null,
+          "Quantity2": null,
+          "UnitOfMeasure2": null,
+          "Memo": null,
+          "ExternalReference_id": null,
+          "LedgerAccount": "45100:Patient Services Income - Gross Charges",
+          "LedgerAccount_id": "45100",
+          "LedgerAccountParent_id": "WashU",
+          "LedgerAccountParentType": "Account_Set_ID",
+          "Worktags": [
+            {
+              "Worktag": "BU00282 Department of Surgery Colon Rectal Surgery Reserve",
+              "Worktag_id": "BU00282",
+              "WorktagType": "Business_Unit_ID"
+            },
+            {
+              "Worktag": "RC80810 Gross Charges - Visits - On Campus",
+              "Worktag_id": "RC80810",
+              "WorktagType": "Revenue_Category_ID"
+            },
+            {
+              "Worktag": "RG80026 Barnes Jewish Hospital Inpatient",
+              "Worktag_id": "RG80026",
+              "WorktagType": "Region_Reference_ID"
+            },
+            {
+              "Worktag": "CC0001168 Surgery - General Surgery - Colon Rectal Surgery - Clinical",
+              "Worktag_id": "CC0001168",
+              "WorktagType": "Cost_Center_Reference_ID"
+            },
+            {
+              "Worktag": "PG00026 Managed Care",
+              "Worktag_id": "PG00026",
+              "WorktagType": "Program_ID"
+            },
+            {
+              "Worktag": "FN00016 Direct Clinical with Units Generated",
+              "Worktag_id": "FN00016",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "FD003 WUSM Accrual Fund",
+              "Worktag_id": "FD003",
+              "WorktagType": "Fund_ID"
+            },
+            {
+              "Worktag": "AS0346389 O'Connor, Paul B",
+              "Worktag_id": "AS0346389",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            }
+          ]
+        },
+        {
+          "JournalLineNumber": "1277",
+          "ExcludeFromSpendReport": false,
+          "LineCompany": "CP00001 Washington University in St Louis",
+          "LineCompanyReference": [
+            {
+              "Id": "CP00001",
+              "IdType": "Organization_Reference_ID"
+            },
+            {
+              "Id": "CP00001",
+              "IdType": "Company_Reference_ID"
+            }
+          ],
+          "BudgetDate": "2020-05-20",
+          "AmountDebit": 124,
+          "AmountCredit": 0,
+          "CurrencyType": "USD",
+          "CurrencyRate": 1,
+          "LedgerAmountDebit": 124,
+          "LedgerAmountCredit": 0,
+          "Quantity": null,
+          "UnitOfMeasure": null,
+          "Quantity2": null,
+          "UnitOfMeasure2": null,
+          "Memo": null,
+          "ExternalReference_id": null,
+          "LedgerAccount": "45100:Patient Services Income - Gross Charges",
+          "LedgerAccount_id": "45100",
+          "LedgerAccountParent_id": "WashU",
+          "LedgerAccountParentType": "Account_Set_ID",
+          "Worktags": [
+            {
+              "Worktag": "RC90210 Gross Charges - Ancillary - Off Campus",
+              "Worktag_id": "RC90210",
+              "WorktagType": "Revenue_Category_ID"
+            },
+            {
+              "Worktag": "RG90287 Progress West Hospital - Outpatient",
+              "Worktag_id": "RG90287",
+              "WorktagType": "Region_Reference_ID"
+            },
+            {
+              "Worktag": "CC0002157 Radiology - Main - Clinical - Diagnostic - Community - Progress West Local",
+              "Worktag_id": "CC0002157",
+              "WorktagType": "Cost_Center_Reference_ID"
+            },
+            {
+              "Worktag": "BU00311 Department of Radiology Reserve",
+              "Worktag_id": "BU00311",
+              "WorktagType": "Business_Unit_ID"
+            },
+            {
+              "Worktag": "PG00029 Medicaid",
+              "Worktag_id": "PG00029",
+              "WorktagType": "Program_ID"
+            },
+            {
+              "Worktag": "FN00016 Direct Clinical with Units Generated",
+              "Worktag_id": "FN00016",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "FD003 WUSM Accrual Fund",
+              "Worktag_id": "FD003",
+              "WorktagType": "Fund_ID"
+            },
+            {
+              "Worktag": "AS0080003 Shu, Fly G",
+              "Worktag_id": "AS0080003",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            }
+          ]
+        },
+        {
+          "JournalLineNumber": "1276",
+          "ExcludeFromSpendReport": false,
+          "LineCompany": "CP00001 Washington University in St Louis",
+          "LineCompanyReference": [
+            {
+              "Id": "CP00001",
+              "IdType": "Organization_Reference_ID"
+            },
+            {
+              "Id": "CP00001",
+              "IdType": "Company_Reference_ID"
+            }
+          ],
+          "BudgetDate": "2020-05-20",
+          "AmountDebit": 124,
+          "AmountCredit": 0,
+          "CurrencyType": "USD",
+          "CurrencyRate": 1,
+          "LedgerAmountDebit": 124,
+          "LedgerAmountCredit": 0,
+          "Quantity": null,
+          "UnitOfMeasure": null,
+          "Quantity2": null,
+          "UnitOfMeasure2": null,
+          "Memo": null,
+          "ExternalReference_id": null,
+          "LedgerAccount": "45100:Patient Services Income - Gross Charges",
+          "LedgerAccount_id": "45100",
+          "LedgerAccountParent_id": "WashU",
+          "LedgerAccountParentType": "Account_Set_ID",
+          "Worktags": [
+            {
+              "Worktag": "BU00109 Department of Medicine Reserves",
+              "Worktag_id": "BU00109",
+              "WorktagType": "Business_Unit_ID"
+            },
+            {
+              "Worktag": "RG80063 Siteman Center for Advanced Medicine Suite 7 D",
+              "Worktag_id": "RG80063",
+              "WorktagType": "Region_Reference_ID"
+            },
+            {
+              "Worktag": "PG00030 Medicare",
+              "Worktag_id": "PG00030",
+              "WorktagType": "Program_ID"
+            },
+            {
+              "Worktag": "RC80610 Gross Charges - Procedures - On Campus",
+              "Worktag_id": "RC80610",
+              "WorktagType": "Revenue_Category_ID"
+            },
+            {
+              "Worktag": "AS0031894 Giovanni, Payroll",
+              "Worktag_id": "AS0031894",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "CC0002386 DOM - Oncology and Bone Marrow Transplant - Medical Oncology - Clinical - CAM - IP/OP",
+              "Worktag_id": "CC0002386",
+              "WorktagType": "Cost_Center_Reference_ID"
+            },
+            {
+              "Worktag": "FN00016 Direct Clinical with Units Generated",
+              "Worktag_id": "FN00016",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "FD003 WUSM Accrual Fund",
+              "Worktag_id": "FD003",
+              "WorktagType": "Fund_ID"
+            }
+          ]
+        },
+        {
+          "JournalLineNumber": "1275",
+          "ExcludeFromSpendReport": false,
+          "LineCompany": "CP00001 Washington University in St Louis",
+          "LineCompanyReference": [
+            {
+              "Id": "CP00001",
+              "IdType": "Organization_Reference_ID"
+            },
+            {
+              "Id": "CP00001",
+              "IdType": "Company_Reference_ID"
+            }
+          ],
+          "BudgetDate": "2020-05-20",
+          "AmountDebit": 124,
+          "AmountCredit": 0,
+          "CurrencyType": "USD",
+          "CurrencyRate": 1,
+          "LedgerAmountDebit": 124,
+          "LedgerAmountCredit": 0,
+          "Quantity": null,
+          "UnitOfMeasure": null,
+          "Quantity2": null,
+          "UnitOfMeasure2": null,
+          "Memo": null,
+          "ExternalReference_id": null,
+          "LedgerAccount": "45100:Patient Services Income - Gross Charges",
+          "LedgerAccount_id": "45100",
+          "LedgerAccountParent_id": "WashU",
+          "LedgerAccountParentType": "Account_Set_ID",
+          "Worktags": [
+            {
+              "Worktag": "BU00109 Department of Medicine Reserves",
+              "Worktag_id": "BU00109",
+              "WorktagType": "Business_Unit_ID"
+            },
+            {
+              "Worktag": "RG80063 Siteman Center for Advanced Medicine Suite 7 D",
+              "Worktag_id": "RG80063",
+              "WorktagType": "Region_Reference_ID"
+            },
+            {
+              "Worktag": "RC80610 Gross Charges - Procedures - On Campus",
+              "Worktag_id": "RC80610",
+              "WorktagType": "Revenue_Category_ID"
+            },
+            {
+              "Worktag": "AS0031894 Dan, Rama",
+              "Worktag_id": "AS0031894",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "CC0002386 DOM - Oncology and Bone Marrow Transplant - Medical Oncology - Clinical - CAM - IP/OP",
+              "Worktag_id": "CC0002386",
+              "WorktagType": "Cost_Center_Reference_ID"
+            },
+            {
+              "Worktag": "PG00026 Managed Care",
+              "Worktag_id": "PG00026",
+              "WorktagType": "Program_ID"
+            },
+            {
+              "Worktag": "FN00016 Direct Clinical with Units Generated",
+              "Worktag_id": "FN00016",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "FD003 WUSM Accrual Fund",
+              "Worktag_id": "FD003",
+              "WorktagType": "Fund_ID"
+            }
+          ]
+        },
+        {
+          "JournalLineNumber": "1274",
+          "ExcludeFromSpendReport": false,
+          "LineCompany": "CP00001 Washington University in St Louis",
+          "LineCompanyReference": [
+            {
+              "Id": "CP00001",
+              "IdType": "Organization_Reference_ID"
+            },
+            {
+              "Id": "CP00001",
+              "IdType": "Company_Reference_ID"
+            }
+          ],
+          "BudgetDate": "2020-05-20",
+          "AmountDebit": 123,
+          "AmountCredit": 0,
+          "CurrencyType": "USD",
+          "CurrencyRate": 1,
+          "LedgerAmountDebit": 123,
+          "LedgerAmountCredit": 0,
+          "Quantity": null,
+          "UnitOfMeasure": null,
+          "Quantity2": null,
+          "UnitOfMeasure2": null,
+          "Memo": null,
+          "ExternalReference_id": null,
+          "LedgerAccount": "45100:Patient Services Income - Gross Charges",
+          "LedgerAccount_id": "45100",
+          "LedgerAccountParent_id": "WashU",
+          "LedgerAccountParentType": "Account_Set_ID",
+          "Worktags": [
+            {
+              "Worktag": "BU00109 Department of Medicine Reserves",
+              "Worktag_id": "BU00109",
+              "WorktagType": "Business_Unit_ID"
+            },
+            {
+              "Worktag": "AS0082533 Fletcher, Jake F",
+              "Worktag_id": "AS0082533",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "RC80610 Gross Charges - Procedures - On Campus",
+              "Worktag_id": "RC80610",
+              "WorktagType": "Revenue_Category_ID"
+            },
+            {
+              "Worktag": "RG80060 Center for Advanced Medicine Suite 8c",
+              "Worktag_id": "RG80060",
+              "WorktagType": "Region_Reference_ID"
+            },
+            {
+              "Worktag": "PG00026 Managed Care",
+              "Worktag_id": "PG00026",
+              "WorktagType": "Program_ID"
+            },
+            {
+              "Worktag": "FN00016 Direct Clinical with Units Generated",
+              "Worktag_id": "FN00016",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "FD003 WUSM Accrual Fund",
+              "Worktag_id": "FD003",
+              "WorktagType": "Fund_ID"
+            },
+            {
+              "Worktag": "CC0000975 DOM - Gastroenterology - Clinical - Clinical",
+              "Worktag_id": "CC0000975",
+              "WorktagType": "Cost_Center_Reference_ID"
+            }
+          ]
+        },
+        {
+          "JournalLineNumber": "1273",
+          "ExcludeFromSpendReport": false,
+          "LineCompany": "CP00001 Washington University in St Louis",
+          "LineCompanyReference": [
+            {
+              "Id": "CP00001",
+              "IdType": "Organization_Reference_ID"
+            },
+            {
+              "Id": "CP00001",
+              "IdType": "Company_Reference_ID"
+            }
+          ],
+          "BudgetDate": "2020-05-20",
+          "AmountDebit": 121,
+          "AmountCredit": 0,
+          "CurrencyType": "USD",
+          "CurrencyRate": 1,
+          "LedgerAmountDebit": 121,
+          "LedgerAmountCredit": 0,
+          "Quantity": null,
+          "UnitOfMeasure": null,
+          "Quantity2": null,
+          "UnitOfMeasure2": null,
+          "Memo": null,
+          "ExternalReference_id": null,
+          "LedgerAccount": "45100:Patient Services Income - Gross Charges",
+          "LedgerAccount_id": "45100",
+          "LedgerAccountParent_id": "WashU",
+          "LedgerAccountParentType": "Account_Set_ID",
+          "Worktags": [
+            {
+              "Worktag": "BU00109 Department of Medicine Reserves",
+              "Worktag_id": "BU00109",
+              "WorktagType": "Business_Unit_ID"
+            },
+            {
+              "Worktag": "AS0112377 Schilds, Joe F.",
+              "Worktag_id": "AS0112377",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "RC80810 Gross Charges - Visits - On Campus",
+              "Worktag_id": "RC80810",
+              "WorktagType": "Revenue_Category_ID"
+            },
+            {
+              "Worktag": "RG80026 Barnes Jewish Hospital Inpatient",
+              "Worktag_id": "RG80026",
+              "WorktagType": "Region_Reference_ID"
+            },
+            {
+              "Worktag": "PG00029 Medicaid",
+              "Worktag_id": "PG00029",
+              "WorktagType": "Program_ID"
+            },
+            {
+              "Worktag": "CC0003703 DOM - Cardiology - Clinical - Cardiology Consultants",
+              "Worktag_id": "CC0003703",
+              "WorktagType": "Cost_Center_Reference_ID"
+            },
+            {
+              "Worktag": "FN00016 Direct Clinical with Units Generated",
+              "Worktag_id": "FN00016",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "FD003 WUSM Accrual Fund",
+              "Worktag_id": "FD003",
+              "WorktagType": "Fund_ID"
+            }
+          ]
+        },
+        {
+          "JournalLineNumber": "1272",
+          "ExcludeFromSpendReport": false,
+          "LineCompany": "CP00001 Washington University in St Louis",
+          "LineCompanyReference": [
+            {
+              "Id": "CP00001",
+              "IdType": "Organization_Reference_ID"
+            },
+            {
+              "Id": "CP00001",
+              "IdType": "Company_Reference_ID"
+            }
+          ],
+          "BudgetDate": "2020-05-20",
+          "AmountDebit": 121,
+          "AmountCredit": 0,
+          "CurrencyType": "USD",
+          "CurrencyRate": 1,
+          "LedgerAmountDebit": 121,
+          "LedgerAmountCredit": 0,
+          "Quantity": null,
+          "UnitOfMeasure": null,
+          "Quantity2": null,
+          "UnitOfMeasure2": null,
+          "Memo": null,
+          "ExternalReference_id": null,
+          "LedgerAccount": "45100:Patient Services Income - Gross Charges",
+          "LedgerAccount_id": "45100",
+          "LedgerAccountParent_id": "WashU",
+          "LedgerAccountParentType": "Account_Set_ID",
+          "Worktags": [
+            {
+              "Worktag": "PG00034 EPIC Other",
+              "Worktag_id": "PG00034",
+              "WorktagType": "Program_ID"
+            },
+            {
+              "Worktag": "BU00109 Department of Medicine Reserves",
+              "Worktag_id": "BU00109",
+              "WorktagType": "Business_Unit_ID"
+            },
+            {
+              "Worktag": "RG90240 Christian Hospital - Inpatient",
+              "Worktag_id": "RG90240",
+              "WorktagType": "Region_Reference_ID"
+            },
+            {
+              "Worktag": "CC0002386 DOM - Oncology and Bone Marrow Transplant - Medical Oncology - Clinical - CAM - IP/OP",
+              "Worktag_id": "CC0002386",
+              "WorktagType": "Cost_Center_Reference_ID"
+            },
+            {
+              "Worktag": "AS0371899 West, Stephan A",
+              "Worktag_id": "AS0371899",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "FN00016 Direct Clinical with Units Generated",
+              "Worktag_id": "FN00016",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "FD003 WUSM Accrual Fund",
+              "Worktag_id": "FD003",
+              "WorktagType": "Fund_ID"
+            },
+            {
+              "Worktag": "RC90810 Gross Charges - Visits - Off Campus",
+              "Worktag_id": "RC90810",
+              "WorktagType": "Revenue_Category_ID"
+            }
+          ]
+        },
+        {
+          "JournalLineNumber": "1271",
+          "ExcludeFromSpendReport": false,
+          "LineCompany": "CP00001 Washington University in St Louis",
+          "LineCompanyReference": [
+            {
+              "Id": "CP00001",
+              "IdType": "Organization_Reference_ID"
+            },
+            {
+              "Id": "CP00001",
+              "IdType": "Company_Reference_ID"
+            }
+          ],
+          "BudgetDate": "2020-05-20",
+          "AmountDebit": 121,
+          "AmountCredit": 0,
+          "CurrencyType": "USD",
+          "CurrencyRate": 1,
+          "LedgerAmountDebit": 121,
+          "LedgerAmountCredit": 0,
+          "Quantity": null,
+          "UnitOfMeasure": null,
+          "Quantity2": null,
+          "UnitOfMeasure2": null,
+          "Memo": null,
+          "ExternalReference_id": null,
+          "LedgerAccount": "45100:Patient Services Income - Gross Charges",
+          "LedgerAccount_id": "45100",
+          "LedgerAccountParent_id": "WashU",
+          "LedgerAccountParentType": "Account_Set_ID",
+          "Worktags": [
+            {
+              "Worktag": "CC0000135 DOM - Hematology - Clinical",
+              "Worktag_id": "CC0000135",
+              "WorktagType": "Cost_Center_Reference_ID"
+            },
+            {
+              "Worktag": "BU00109 Department of Medicine Reserves",
+              "Worktag_id": "BU00109",
+              "WorktagType": "Business_Unit_ID"
+            },
+            {
+              "Worktag": "AS0377006 savage, Adel",
+              "Worktag_id": "AS0377006",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "RC80810 Gross Charges - Visits - On Campus",
+              "Worktag_id": "RC80810",
+              "WorktagType": "Revenue_Category_ID"
+            },
+            {
+              "Worktag": "RG80026 Barnes Jewish Hospital Inpatient",
+              "Worktag_id": "RG80026",
+              "WorktagType": "Region_Reference_ID"
+            },
+            {
+              "Worktag": "PG00028 Managed Medicare",
+              "Worktag_id": "PG00028",
+              "WorktagType": "Program_ID"
+            },
+            {
+              "Worktag": "FN00016 Direct Clinical with Units Generated",
+              "Worktag_id": "FN00016",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "FD003 WUSM Accrual Fund",
+              "Worktag_id": "FD003",
+              "WorktagType": "Fund_ID"
+            }
+          ]
+        },
+        {
+          "JournalLineNumber": "1270",
+          "ExcludeFromSpendReport": false,
+          "LineCompany": "CP00001 Washington University in St Louis",
+          "LineCompanyReference": [
+            {
+              "Id": "CP00001",
+              "IdType": "Organization_Reference_ID"
+            },
+            {
+              "Id": "CP00001",
+              "IdType": "Company_Reference_ID"
+            }
+          ],
+          "BudgetDate": "2020-05-20",
+          "AmountDebit": 121,
+          "AmountCredit": 0,
+          "CurrencyType": "USD",
+          "CurrencyRate": 1,
+          "LedgerAmountDebit": 121,
+          "LedgerAmountCredit": 0,
+          "Quantity": null,
+          "UnitOfMeasure": null,
+          "Quantity2": null,
+          "UnitOfMeasure2": null,
+          "Memo": null,
+          "ExternalReference_id": null,
+          "LedgerAccount": "45100:Patient Services Income - Gross Charges",
+          "LedgerAccount_id": "45100",
+          "LedgerAccountParent_id": "WashU",
+          "LedgerAccountParentType": "Account_Set_ID",
+          "Worktags": [
+            {
+              "Worktag": "PG00021 Commercial",
+              "Worktag_id": "PG00021",
+              "WorktagType": "Program_ID"
+            },
+            {
+              "Worktag": "BU00109 Department of Medicine Reserves",
+              "Worktag_id": "BU00109",
+              "WorktagType": "Business_Unit_ID"
+            },
+            {
+              "Worktag": "AS0342641 Bryant, Nathan C.",
+              "Worktag_id": "AS0342641",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "RC80810 Gross Charges - Visits - On Campus",
+              "Worktag_id": "RC80810",
+              "WorktagType": "Revenue_Category_ID"
+            },
+            {
+              "Worktag": "RG80026 Barnes Jewish Hospital Inpatient",
+              "Worktag_id": "RG80026",
+              "WorktagType": "Region_Reference_ID"
+            },
+            {
+              "Worktag": "CC0003703 DOM - Cardiology - Clinical - Cardiology Consultants",
+              "Worktag_id": "CC0003703",
+              "WorktagType": "Cost_Center_Reference_ID"
+            },
+            {
+              "Worktag": "FN00016 Direct Clinical with Units Generated",
+              "Worktag_id": "FN00016",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "FD003 WUSM Accrual Fund",
+              "Worktag_id": "FD003",
+              "WorktagType": "Fund_ID"
+            }
+          ]
+        },
+        {
+          "JournalLineNumber": "1269",
+          "ExcludeFromSpendReport": false,
+          "LineCompany": "CP00001 Washington University in St Louis",
+          "LineCompanyReference": [
+            {
+              "Id": "CP00001",
+              "IdType": "Organization_Reference_ID"
+            },
+            {
+              "Id": "CP00001",
+              "IdType": "Company_Reference_ID"
+            }
+          ],
+          "BudgetDate": "2020-05-20",
+          "AmountDebit": 120,
+          "AmountCredit": 0,
+          "CurrencyType": "USD",
+          "CurrencyRate": 1,
+          "LedgerAmountDebit": 120,
+          "LedgerAmountCredit": 0,
+          "Quantity": null,
+          "UnitOfMeasure": null,
+          "Quantity2": null,
+          "UnitOfMeasure2": null,
+          "Memo": null,
+          "ExternalReference_id": null,
+          "LedgerAccount": "45100:Patient Services Income - Gross Charges",
+          "LedgerAccount_id": "45100",
+          "LedgerAccountParent_id": "WashU",
+          "LedgerAccountParentType": "Account_Set_ID",
+          "Worktags": [
+            {
+              "Worktag": "CC0001451 Surgery - General Surgery - Vascular Surgery - Clinical - Vasular Lab - Barnes",
+              "Worktag_id": "CC0001451",
+              "WorktagType": "Cost_Center_Reference_ID"
+            },
+            {
+              "Worktag": "BU00280 Department of Surgery Vascular Surgery Reserve",
+              "Worktag_id": "BU00280",
+              "WorktagType": "Business_Unit_ID"
+            },
+            {
+              "Worktag": "AS0008222 Rubio, Brianna F",
+              "Worktag_id": "AS0008222",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "PG00029 Medicaid",
+              "Worktag_id": "PG00029",
+              "WorktagType": "Program_ID"
+            },
+            {
+              "Worktag": "RG80243 Barnes Jewish Hospital Service Building Suite 200",
+              "Worktag_id": "RG80243",
+              "WorktagType": "Region_Reference_ID"
+            },
+            {
+              "Worktag": "FN00016 Direct Clinical with Units Generated",
+              "Worktag_id": "FN00016",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "FD003 WUSM Accrual Fund",
+              "Worktag_id": "FD003",
+              "WorktagType": "Fund_ID"
+            },
+            {
+              "Worktag": "RC80210 Gross Charges - Ancillary - On Campus",
+              "Worktag_id": "RC80210",
+              "WorktagType": "Revenue_Category_ID"
+            }
+          ]
+        },
+        {
+          "JournalLineNumber": "1268",
+          "ExcludeFromSpendReport": false,
+          "LineCompany": "CP00001 Washington University in St Louis",
+          "LineCompanyReference": [
+            {
+              "Id": "CP00001",
+              "IdType": "Organization_Reference_ID"
+            },
+            {
+              "Id": "CP00001",
+              "IdType": "Company_Reference_ID"
+            }
+          ],
+          "BudgetDate": "2020-05-20",
+          "AmountDebit": 120,
+          "AmountCredit": 0,
+          "CurrencyType": "USD",
+          "CurrencyRate": 1,
+          "LedgerAmountDebit": 120,
+          "LedgerAmountCredit": 0,
+          "Quantity": null,
+          "UnitOfMeasure": null,
+          "Quantity2": null,
+          "UnitOfMeasure2": null,
+          "Memo": null,
+          "ExternalReference_id": null,
+          "LedgerAccount": "45100:Patient Services Income - Gross Charges",
+          "LedgerAccount_id": "45100",
+          "LedgerAccountParent_id": "WashU",
+          "LedgerAccountParentType": "Account_Set_ID",
+          "Worktags": [
+            {
+              "Worktag": "PG00021 Commercial",
+              "Worktag_id": "PG00021",
+              "WorktagType": "Program_ID"
+            },
+            {
+              "Worktag": "AS0336161 Sheetrock, Ana S.",
+              "Worktag_id": "AS0336161",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "CC0000434 Radiology - Main - Clinical - Diagnostic - Abdominal - Ultrasound",
+              "Worktag_id": "CC0000434",
+              "WorktagType": "Cost_Center_Reference_ID"
+            },
+            {
+              "Worktag": "BU00311 Department of Radiology Reserve",
+              "Worktag_id": "BU00311",
+              "WorktagType": "Business_Unit_ID"
+            },
+            {
+              "Worktag": "RG80024 Barnes Jewish Hospital Inpatient Emergency",
+              "Worktag_id": "RG80024",
+              "WorktagType": "Region_Reference_ID"
+            },
+            {
+              "Worktag": "FN00016 Direct Clinical with Units Generated",
+              "Worktag_id": "FN00016",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "FD003 WUSM Accrual Fund",
+              "Worktag_id": "FD003",
+              "WorktagType": "Fund_ID"
+            },
+            {
+              "Worktag": "RC80210 Gross Charges - Ancillary - On Campus",
+              "Worktag_id": "RC80210",
+              "WorktagType": "Revenue_Category_ID"
+            }
+          ]
+        },
+        {
+          "JournalLineNumber": "1267",
+          "ExcludeFromSpendReport": false,
+          "LineCompany": "CP00001 Washington University in St Louis",
+          "LineCompanyReference": [
+            {
+              "Id": "CP00001",
+              "IdType": "Organization_Reference_ID"
+            },
+            {
+              "Id": "CP00001",
+              "IdType": "Company_Reference_ID"
+            }
+          ],
+          "BudgetDate": "2020-05-20",
+          "AmountDebit": 118,
+          "AmountCredit": 0,
+          "CurrencyType": "USD",
+          "CurrencyRate": 1,
+          "LedgerAmountDebit": 118,
+          "LedgerAmountCredit": 0,
+          "Quantity": null,
+          "UnitOfMeasure": null,
+          "Quantity2": null,
+          "UnitOfMeasure2": null,
+          "Memo": null,
+          "ExternalReference_id": null,
+          "LedgerAccount": "45100:Patient Services Income - Gross Charges",
+          "LedgerAccount_id": "45100",
+          "LedgerAccountParent_id": "WashU",
+          "LedgerAccountParentType": "Account_Set_ID",
+          "Worktags": [
+            {
+              "Worktag": "RC90710 Gross Charges - Supplies/DME - Off Campus",
+              "Worktag_id": "RC90710",
+              "WorktagType": "Revenue_Category_ID"
+            },
+            {
+              "Worktag": "BU00109 Department of Medicine Reserves",
+              "Worktag_id": "BU00109",
+              "WorktagType": "Business_Unit_ID"
+            },
+            {
+              "Worktag": "PG00030 Medicare",
+              "Worktag_id": "PG00030",
+              "WorktagType": "Program_ID"
+            },
+            {
+              "Worktag": "CC0002386 DOM - Oncology and Bone Marrow Transplant - Medical Oncology - Clinical - CAM - IP/OP",
+              "Worktag_id": "CC0002386",
+              "WorktagType": "Cost_Center_Reference_ID"
+            },
+            {
+              "Worktag": "AS0003011 Parker Peter",
+              "Worktag_id": "AS0003011",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "FN00016 Direct Clinical with Units Generated",
+              "Worktag_id": "FN00016",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "FD003 WUSM Accrual Fund",
+              "Worktag_id": "FD003",
+              "WorktagType": "Fund_ID"
+            },
+            {
+              "Worktag": "RG90042 Siteman BJWCH MOB 2 Suite 100",
+              "Worktag_id": "RG90042",
+              "WorktagType": "Region_Reference_ID"
+            }
+          ]
+        },
+        {
+          "JournalLineNumber": "1266",
+          "ExcludeFromSpendReport": false,
+          "LineCompany": "CP00001 Washington University in St Louis",
+          "LineCompanyReference": [
+            {
+              "Id": "CP00001",
+              "IdType": "Organization_Reference_ID"
+            },
+            {
+              "Id": "CP00001",
+              "IdType": "Company_Reference_ID"
+            }
+          ],
+          "BudgetDate": "2020-05-20",
+          "AmountDebit": 116,
+          "AmountCredit": 0,
+          "CurrencyType": "USD",
+          "CurrencyRate": 1,
+          "LedgerAmountDebit": 116,
+          "LedgerAmountCredit": 0,
+          "Quantity": null,
+          "UnitOfMeasure": null,
+          "Quantity2": null,
+          "UnitOfMeasure2": null,
+          "Memo": null,
+          "ExternalReference_id": null,
+          "LedgerAccount": "45100:Patient Services Income - Gross Charges",
+          "LedgerAccount_id": "45100",
+          "LedgerAccountParent_id": "WashU",
+          "LedgerAccountParentType": "Account_Set_ID",
+          "Worktags": [
+            {
+              "Worktag": "RG90033 Siteman Barnes Jewish St. Peters Hospital",
+              "Worktag_id": "RG90033",
+              "WorktagType": "Region_Reference_ID"
+            },
+            {
+              "Worktag": "AS0308116 Dipset, Camron E",
+              "Worktag_id": "AS0308116",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "CC0002681 DOM - Oncology and Bone Marrow Transplant - Bone Marrow Transplant - Clinical - IP/OP",
+              "Worktag_id": "CC0002681",
+              "WorktagType": "Cost_Center_Reference_ID"
+            },
+            {
+              "Worktag": "BU00109 Department of Medicine Reserves",
+              "Worktag_id": "BU00109",
+              "WorktagType": "Business_Unit_ID"
+            },
+            {
+              "Worktag": "PG00030 Medicare",
+              "Worktag_id": "PG00030",
+              "WorktagType": "Program_ID"
+            },
+            {
+              "Worktag": "FN00016 Direct Clinical with Units Generated",
+              "Worktag_id": "FN00016",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "FD003 WUSM Accrual Fund",
+              "Worktag_id": "FD003",
+              "WorktagType": "Fund_ID"
+            },
+            {
+              "Worktag": "RC90810 Gross Charges - Visits - Off Campus",
+              "Worktag_id": "RC90810",
+              "WorktagType": "Revenue_Category_ID"
+            }
+          ]
+        },
+        {
+          "JournalLineNumber": "1265",
+          "ExcludeFromSpendReport": false,
+          "LineCompany": "CP00001 Washington University in St Louis",
+          "LineCompanyReference": [
+            {
+              "Id": "CP00001",
+              "IdType": "Organization_Reference_ID"
+            },
+            {
+              "Id": "CP00001",
+              "IdType": "Company_Reference_ID"
+            }
+          ],
+          "BudgetDate": "2020-05-20",
+          "AmountDebit": 116,
+          "AmountCredit": 0,
+          "CurrencyType": "USD",
+          "CurrencyRate": 1,
+          "LedgerAmountDebit": 116,
+          "LedgerAmountCredit": 0,
+          "Quantity": null,
+          "UnitOfMeasure": null,
+          "Quantity2": null,
+          "UnitOfMeasure2": null,
+          "Memo": null,
+          "ExternalReference_id": null,
+          "LedgerAccount": "45100:Patient Services Income - Gross Charges",
+          "LedgerAccount_id": "45100",
+          "LedgerAccountParent_id": "WashU",
+          "LedgerAccountParentType": "Account_Set_ID",
+          "Worktags": [
+            {
+              "Worktag": "AS0367097 Meta, Mark",
+              "Worktag_id": "AS0367097",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "BU00109 Department of Medicine Reserves",
+              "Worktag_id": "BU00109",
+              "WorktagType": "Business_Unit_ID"
+            },
+            {
+              "Worktag": "RG80063 Siteman Center for Advanced Medicine Suite 7 D",
+              "Worktag_id": "RG80063",
+              "WorktagType": "Region_Reference_ID"
+            },
+            {
+              "Worktag": "PG00029 Medicaid",
+              "Worktag_id": "PG00029",
+              "WorktagType": "Program_ID"
+            },
+            {
+              "Worktag": "RC80610 Gross Charges - Procedures - On Campus",
+              "Worktag_id": "RC80610",
+              "WorktagType": "Revenue_Category_ID"
+            },
+            {
+              "Worktag": "CC0002386 DOM - Oncology and Bone Marrow Transplant - Medical Oncology - Clinical - CAM - IP/OP",
+              "Worktag_id": "CC0002386",
+              "WorktagType": "Cost_Center_Reference_ID"
+            },
+            {
+              "Worktag": "FN00016 Direct Clinical with Units Generated",
+              "Worktag_id": "FN00016",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "FD003 WUSM Accrual Fund",
+              "Worktag_id": "FD003",
+              "WorktagType": "Fund_ID"
+            }
+          ]
+        },
+        {
+          "JournalLineNumber": "1264",
+          "ExcludeFromSpendReport": false,
+          "LineCompany": "CP00001 Washington University in St Louis",
+          "LineCompanyReference": [
+            {
+              "Id": "CP00001",
+              "IdType": "Organization_Reference_ID"
+            },
+            {
+              "Id": "CP00001",
+              "IdType": "Company_Reference_ID"
+            }
+          ],
+          "BudgetDate": "2020-05-20",
+          "AmountDebit": 115,
+          "AmountCredit": 0,
+          "CurrencyType": "USD",
+          "CurrencyRate": 1,
+          "LedgerAmountDebit": 115,
+          "LedgerAmountCredit": 0,
+          "Quantity": null,
+          "UnitOfMeasure": null,
+          "Quantity2": null,
+          "UnitOfMeasure2": null,
+          "Memo": null,
+          "ExternalReference_id": null,
+          "LedgerAccount": "45100:Patient Services Income - Gross Charges",
+          "LedgerAccount_id": "45100",
+          "LedgerAccountParent_id": "WashU",
+          "LedgerAccountParentType": "Account_Set_ID",
+          "Worktags": [
+            {
+              "Worktag": "BU00262 Department of Emergency Medicine BJH Reserve",
+              "Worktag_id": "BU00262",
+              "WorktagType": "Business_Unit_ID"
+            },
+            {
+              "Worktag": "PG00030 Medicare",
+              "Worktag_id": "PG00030",
+              "WorktagType": "Program_ID"
+            },
+            {
+              "Worktag": "RG80024 Barnes Jewish Hospital Inpatient Emergency",
+              "Worktag_id": "RG80024",
+              "WorktagType": "Region_Reference_ID"
+            },
+            {
+              "Worktag": "FN00016 Direct Clinical with Units Generated",
+              "Worktag_id": "FN00016",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "AS0064542 Fitzgerald, Sean D.",
+              "Worktag_id": "AS0064542",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "FD003 WUSM Accrual Fund",
+              "Worktag_id": "FD003",
+              "WorktagType": "Fund_ID"
+            },
+            {
+              "Worktag": "CC0001469 Emergency Medicine - Barnes Jewish Hospital - Main/Division - Clinical",
+              "Worktag_id": "CC0001469",
+              "WorktagType": "Cost_Center_Reference_ID"
+            },
+            {
+              "Worktag": "RC80210 Gross Charges - Ancillary - On Campus",
+              "Worktag_id": "RC80210",
+              "WorktagType": "Revenue_Category_ID"
+            }
+          ]
+        },
+        {
+          "JournalLineNumber": "1263",
+          "ExcludeFromSpendReport": false,
+          "LineCompany": "CP00001 Washington University in St Louis",
+          "LineCompanyReference": [
+            {
+              "Id": "CP00001",
+              "IdType": "Organization_Reference_ID"
+            },
+            {
+              "Id": "CP00001",
+              "IdType": "Company_Reference_ID"
+            }
+          ],
+          "BudgetDate": "2020-05-20",
+          "AmountDebit": 111,
+          "AmountCredit": 0,
+          "CurrencyType": "USD",
+          "CurrencyRate": 1,
+          "LedgerAmountDebit": 111,
+          "LedgerAmountCredit": 0,
+          "Quantity": null,
+          "UnitOfMeasure": null,
+          "Quantity2": null,
+          "UnitOfMeasure2": null,
+          "Memo": null,
+          "ExternalReference_id": null,
+          "LedgerAccount": "45100:Patient Services Income - Gross Charges",
+          "LedgerAccount_id": "45100",
+          "LedgerAccountParent_id": "WashU",
+          "LedgerAccountParentType": "Account_Set_ID",
+          "Worktags": [
+            {
+              "Worktag": "BU00109 Department of Medicine Reserves",
+              "Worktag_id": "BU00109",
+              "WorktagType": "Business_Unit_ID"
+            },
+            {
+              "Worktag": "PG00030 Medicare",
+              "Worktag_id": "PG00030",
+              "WorktagType": "Program_ID"
+            },
+            {
+              "Worktag": "FN00016 Direct Clinical with Units Generated",
+              "Worktag_id": "FN00016",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "AS0340086 Gonzalez, Speedy",
+              "Worktag_id": "AS0340086",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "FD003 WUSM Accrual Fund",
+              "Worktag_id": "FD003",
+              "WorktagType": "Fund_ID"
+            },
+            {
+              "Worktag": "CC0002416 DOM - Rheumatology - Clinical",
+              "Worktag_id": "CC0002416",
+              "WorktagType": "Cost_Center_Reference_ID"
+            },
+            {
+              "Worktag": "RC80210 Gross Charges - Ancillary - On Campus",
+              "Worktag_id": "RC80210",
+              "WorktagType": "Revenue_Category_ID"
+            },
+            {
+              "Worktag": "RG80056 Center for Advanced Medicine Suite 5c",
+              "Worktag_id": "RG80056",
+              "WorktagType": "Region_Reference_ID"
+            }
+          ]
+        },
+        {
+          "JournalLineNumber": "1262",
+          "ExcludeFromSpendReport": false,
+          "LineCompany": "CP00001 Washington University in St Louis",
+          "LineCompanyReference": [
+            {
+              "Id": "CP00001",
+              "IdType": "Organization_Reference_ID"
+            },
+            {
+              "Id": "CP00001",
+              "IdType": "Company_Reference_ID"
+            }
+          ],
+          "BudgetDate": "2020-05-20",
+          "AmountDebit": 111,
+          "AmountCredit": 0,
+          "CurrencyType": "USD",
+          "CurrencyRate": 1,
+          "LedgerAmountDebit": 111,
+          "LedgerAmountCredit": 0,
+          "Quantity": null,
+          "UnitOfMeasure": null,
+          "Quantity2": null,
+          "UnitOfMeasure2": null,
+          "Memo": null,
+          "ExternalReference_id": null,
+          "LedgerAccount": "45100:Patient Services Income - Gross Charges",
+          "LedgerAccount_id": "45100",
+          "LedgerAccountParent_id": "WashU",
+          "LedgerAccountParentType": "Account_Set_ID",
+          "Worktags": [
+            {
+              "Worktag": "AS0112430 Parks, Rosa B",
+              "Worktag_id": "AS0112430",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "BU00109 Department of Medicine Reserves",
+              "Worktag_id": "BU00109",
+              "WorktagType": "Business_Unit_ID"
+            },
+            {
+              "Worktag": "PG00030 Medicare",
+              "Worktag_id": "PG00030",
+              "WorktagType": "Program_ID"
+            },
+            {
+              "Worktag": "FN00016 Direct Clinical with Units Generated",
+              "Worktag_id": "FN00016",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "FD003 WUSM Accrual Fund",
+              "Worktag_id": "FD003",
+              "WorktagType": "Fund_ID"
+            },
+            {
+              "Worktag": "CC0002416 DOM - Rheumatology - Clinical",
+              "Worktag_id": "CC0002416",
+              "WorktagType": "Cost_Center_Reference_ID"
+            },
+            {
+              "Worktag": "RC80210 Gross Charges - Ancillary - On Campus",
+              "Worktag_id": "RC80210",
+              "WorktagType": "Revenue_Category_ID"
+            },
+            {
+              "Worktag": "RG80056 Center for Advanced Medicine Suite 5c",
+              "Worktag_id": "RG80056",
+              "WorktagType": "Region_Reference_ID"
+            }
+          ]
+        },
+        {
+          "JournalLineNumber": "1261",
+          "ExcludeFromSpendReport": false,
+          "LineCompany": "CP00001 Washington University in St Louis",
+          "LineCompanyReference": [
+            {
+              "Id": "CP00001",
+              "IdType": "Organization_Reference_ID"
+            },
+            {
+              "Id": "CP00001",
+              "IdType": "Company_Reference_ID"
+            }
+          ],
+          "BudgetDate": "2020-05-20",
+          "AmountDebit": 109,
+          "AmountCredit": 0,
+          "CurrencyType": "USD",
+          "CurrencyRate": 1,
+          "LedgerAmountDebit": 109,
+          "LedgerAmountCredit": 0,
+          "Quantity": null,
+          "UnitOfMeasure": null,
+          "Quantity2": null,
+          "UnitOfMeasure2": null,
+          "Memo": null,
+          "ExternalReference_id": null,
+          "LedgerAccount": "45100:Patient Services Income - Gross Charges",
+          "LedgerAccount_id": "45100",
+          "LedgerAccountParent_id": "WashU",
+          "LedgerAccountParentType": "Account_Set_ID",
+          "Worktags": [
+            {
+              "Worktag": "RG80239 Center for Outpatient Health",
+              "Worktag_id": "RG80239",
+              "WorktagType": "Region_Reference_ID"
+            },
+            {
+              "Worktag": "CC0000914 DOM - General Medicine - Clinical",
+              "Worktag_id": "CC0000914",
+              "WorktagType": "Cost_Center_Reference_ID"
+            },
+            {
+              "Worktag": "BU00109 Department of Medicine Reserves",
+              "Worktag_id": "BU00109",
+              "WorktagType": "Business_Unit_ID"
+            },
+            {
+              "Worktag": "RC80810 Gross Charges - Visits - On Campus",
+              "Worktag_id": "RC80810",
+              "WorktagType": "Revenue_Category_ID"
+            },
+            {
+              "Worktag": "PG00029 Medicaid",
+              "Worktag_id": "PG00029",
+              "WorktagType": "Program_ID"
+            },
+            {
+              "Worktag": "AS0066733 Carr, Brandon B",
+              "Worktag_id": "AS0066733",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "FN00016 Direct Clinical with Units Generated",
+              "Worktag_id": "FN00016",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "FD003 WUSM Accrual Fund",
+              "Worktag_id": "FD003",
+              "WorktagType": "Fund_ID"
+            }
+          ]
+        },
+        {
+          "JournalLineNumber": "1260",
+          "ExcludeFromSpendReport": false,
+          "LineCompany": "CP00001 Washington University in St Louis",
+          "LineCompanyReference": [
+            {
+              "Id": "CP00001",
+              "IdType": "Organization_Reference_ID"
+            },
+            {
+              "Id": "CP00001",
+              "IdType": "Company_Reference_ID"
+            }
+          ],
+          "BudgetDate": "2020-05-20",
+          "AmountDebit": 109,
+          "AmountCredit": 0,
+          "CurrencyType": "USD",
+          "CurrencyRate": 1,
+          "LedgerAmountDebit": 109,
+          "LedgerAmountCredit": 0,
+          "Quantity": null,
+          "UnitOfMeasure": null,
+          "Quantity2": null,
+          "UnitOfMeasure2": null,
+          "Memo": null,
+          "ExternalReference_id": null,
+          "LedgerAccount": "45100:Patient Services Income - Gross Charges",
+          "LedgerAccount_id": "45100",
+          "LedgerAccountParent_id": "WashU",
+          "LedgerAccountParentType": "Account_Set_ID",
+          "Worktags": [
+            {
+              "Worktag": "RG80239 Center for Outpatient Health",
+              "Worktag_id": "RG80239",
+              "WorktagType": "Region_Reference_ID"
+            },
+            {
+              "Worktag": "AS0033103 Winters, Jon",
+              "Worktag_id": "AS0033103",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "CC0000914 DOM - General Medicine - Clinical",
+              "Worktag_id": "CC0000914",
+              "WorktagType": "Cost_Center_Reference_ID"
+            },
+            {
+              "Worktag": "BU00109 Department of Medicine Reserves",
+              "Worktag_id": "BU00109",
+              "WorktagType": "Business_Unit_ID"
+            },
+            {
+              "Worktag": "RC80810 Gross Charges - Visits - On Campus",
+              "Worktag_id": "RC80810",
+              "WorktagType": "Revenue_Category_ID"
+            },
+            {
+              "Worktag": "PG00029 Medicaid",
+              "Worktag_id": "PG00029",
+              "WorktagType": "Program_ID"
+            },
+            {
+              "Worktag": "FN00016 Direct Clinical with Units Generated",
+              "Worktag_id": "FN00016",
+              "WorktagType": "Custom_Organization_Reference_ID"
+            },
+            {
+              "Worktag": "FD003 WUSM Accrual Fund",
+              "Worktag_id": "FD003",
+              "WorktagType": "Fund_ID"
+            }
+          ]
+        }
+       ]
+      }
+    ]
+}
